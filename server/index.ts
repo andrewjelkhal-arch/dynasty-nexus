@@ -42,7 +42,7 @@ import {
   pickProvenance,
   draftWhatIf,
 } from "../shared/trades.ts";
-import { memberPrompt } from "../shared/prompt.ts";
+import { memberPrompt, PUBLIC_REPOSITORY_REFERENCE } from "../shared/prompt.ts";
 import { publicSnapshot, publicView, publicHtml } from "../shared/public.ts";
 const app = express();
 app.disable("x-powered-by");
@@ -113,6 +113,15 @@ function season(value: unknown): Season {
 }
 async function rules(s: Season) {
   return await setting("rules:" + s.league.season, DEFAULT_RULES);
+}
+async function visibleRules(s: Season, authenticated: boolean) {
+  const value = await rules(s);
+  return authenticated
+    ? value
+    : {
+        ...value,
+        note: "Administrator free-text notes are private. Confirm custom seeding before definitive clinch claims.",
+      };
 }
 const id = z.coerce.number().int().min(1).max(100);
 const week = z.coerce.number().int().min(1).max(18);
@@ -195,6 +204,11 @@ app.get("/api/auth/me", async (req, res) =>
       : null,
   ),
 );
+app.get("/api/access", async (_req, res) =>
+  res.json({
+    dashboardPublic: await setting("dashboardPublic", true),
+  }),
+);
 app.post("/api/auth/logout", async (req, res) => {
   if (req.account)
     await db
@@ -214,12 +228,10 @@ app.get(
   rateLimit({ windowMs: 60000, limit: 30 }),
   async (req, res) => {
     if (!(await setting("publicEnabled", false))) {
-      res
-        .status(404)
-        .json({
-          error:
-            "Public league sharing is disabled. A copied prompt cannot grant private data access.",
-        });
+      res.status(404).json({
+        error:
+          "Public league sharing is disabled. A copied prompt cannot grant private data access.",
+      });
       return;
     }
     const selected = season(req.query.season);
@@ -242,7 +254,38 @@ app.get(
     );
   },
 );
-app.use("/api", requireAuth);
+// Only league facts and stateless calculations are public. Accounts, writes,
+// private scenarios and administrative settings still require real sessions.
+const publicReads = new Set([
+  "/snapshot",
+  "/standings",
+  "/provenance",
+  "/model",
+  "/lineup",
+  "/replay",
+  "/source",
+  "/export",
+  "/settings",
+]);
+const publicCalculations = new Set([
+  "/simulate",
+  "/lottery",
+  "/trade",
+  "/draft",
+  "/prompt",
+]);
+app.use("/api", async (req, res, next) => {
+  if (
+    req.account ||
+    ((await setting("dashboardPublic", true)) &&
+      ((req.method === "GET" && publicReads.has(req.path)) ||
+        (req.method === "POST" && publicCalculations.has(req.path))))
+  ) {
+    next();
+    return;
+  }
+  requireAuth(req, res, next);
+});
 app.get("/api/snapshot", async (_req, res) => res.json(snapshot()));
 app.get("/api/standings", async (req, res) =>
   res.json(standings(season(req.query.season))),
@@ -257,7 +300,7 @@ app.get("/api/provenance", async (_req, res) =>
 const models = new Map<string, unknown>();
 app.get("/api/model", async (req, res) => {
   const s = season(req.query.season),
-    r = await rules(s),
+    r = await visibleRules(s, !!req.account),
     key = snapshot().contentHash + s.league.season + JSON.stringify(r);
   if (!models.has(key)) {
     if (models.size > 10) models.clear();
@@ -270,7 +313,7 @@ app.post("/api/simulate", async (req, res) => {
   res.json(
     simulateSeason(
       season(b.season),
-      await rules(season(b.season)),
+      await visibleRules(season(b.season), !!req.account),
       b.n,
       b.seed,
       b.scenarios,
@@ -324,17 +367,14 @@ app.post("/api/draft", async (req, res) => {
 app.post("/api/prompt", async (req, res) => {
   const ss = season(req.body?.season);
   const publicUrl = await setting<string | null>("verifiedPublicUrl", null);
+  const reference =
+    ((await setting("publicEnabled", false)) && publicUrl) ||
+    PUBLIC_REPOSITORY_REFERENCE;
   res.json({
-    prompt: memberPrompt(
-      snapshot(),
-      ss,
-      req.body?.context || {},
-      (await setting("publicEnabled", false)) && publicUrl
-        ? publicUrl
-        : undefined,
-    ),
+    prompt: memberPrompt(snapshot(), ss, req.body?.context || {}, reference),
     publicEnabled: await setting("publicEnabled", false),
     verifiedPublicUrl: publicUrl,
+    referenceUrl: reference,
   });
 });
 app.get("/api/source", async (req, res) => {
@@ -437,12 +477,20 @@ app.get("/api/settings", async (req, res) =>
   res.json({
     publicEnabled: await setting("publicEnabled", false),
     verifiedPublicUrl: await setting("verifiedPublicUrl", null),
-    rules: await rules(season(req.query.season)),
-    sync: fs.existsSync(path.join(dataDir, "sync-status.json"))
-      ? JSON.parse(
-          fs.readFileSync(path.join(dataDir, "sync-status.json"), "utf8"),
-        )
-      : null,
+    referenceUrl: PUBLIC_REPOSITORY_REFERENCE,
+    dashboardPublic: await setting("dashboardPublic", true),
+    rules: req.account
+      ? await rules(season(req.query.season))
+      : {
+          ...(await rules(season(req.query.season))),
+          note: "Administrator free-text notes are private. Confirm custom seeding before definitive clinch claims.",
+        },
+    sync:
+      req.account && fs.existsSync(path.join(dataDir, "sync-status.json"))
+        ? JSON.parse(
+            fs.readFileSync(path.join(dataDir, "sync-status.json"), "utf8"),
+          )
+        : null,
   }),
 );
 app.use("/api/admin", requireAdmin);
@@ -791,7 +839,7 @@ const host = process.env.HOST || "127.0.0.1",
 if (process.env.NETLIFY !== "true" && process.env.NODE_ENV !== "test")
   app.listen(port, host, () =>
     console.log(
-      `Dynasty Nexus ready at http://${host}:${port} (private; authentication required)`,
+      `Dynasty Nexus ready at http://${host}:${port} (member actions require authentication)`,
     ),
   );
 export default app;

@@ -1,10 +1,13 @@
 # v4 capability coverage
 
+**Publication update:** The owner subsequently authorized the full repository to become public. The dashboard now opens without sign-in for league facts and calculations. Member accounts, administrative actions and saved scenarios remain protected. Hosting is still local; older private-delivery descriptions below are historical. The optional anonymous gateway is separate from the public GitHub reference. See reports/DELIVERY_DECISIONS.md.
+
+
 This file deliberately distinguishes working capabilities, conditional analysis, external blockers and unimplemented extensions. This build is a working system with gaps; it is not a claim that every aspirational v4 feature is complete.
 
 | Capability | State and limit |
 |---|---|
-| Authenticated responsive dashboard | Working locally; desktop 1440×1050 and mobile 390×844 browser checks; private accounts/roles/invites/revocation; no client secrets. |
+| Public responsive dashboard with protected member accounts | Working locally without sign-in for browsing; desktop 1440×1050 and mobile 390×844 browser checks; private accounts/roles/invites/revocation; no client secrets. |
 | Actual weekly scoreboard and matchup detail | Working with 12 real teams, ordered starters, bench points, season/week selectors, audit/export, last-sync state. Actual snapshots, not an NFL event feed. |
 | Standings, all-play, Max PF, power lenses | Working. Official roster record/PF/PA/Max PF; derived all-play, luck, recent form and market coverage separate. One-cent source discrepancy exposed in reports. |
 | Live win probability / players remaining | **Unavailable upstream**: no permitted player finalization/game clock/bye feed or licensed projections. No guessed percentages or progress-as-odds. |
@@ -18,8 +21,8 @@ This file deliberately distinguishes working capabilities, conditional analysis,
 | League history | Working seasons, actual champion/brackets, score summary, rivalry, searchable transactions, pick chains and stable-ID owner mapping. Full player-week combined search, historical intra-season ownership and transaction-derived IR/taxi lineage incomplete. |
 | Share cards | Weekly scoreboard PNG download implemented/tested. Probability/rivalry/trade-specific image templates not yet implemented. |
 | Market values | Licensed attributed TheTradeCalc adapter, explicit baseline/date; KTC/FantasyCalc/FantasyPros/Dynasty Daddy links only. No fake external grades. |
-| GitHub synchronization | Private repository, immutable archives, manifests, season snapshots, manual/scheduled Actions with minimum scopes, content-change detection and last-good safety. See TEST_RESULTS for actual remote verification. |
-| Member ChatGPT handoff | Working impartial self-contained league/team/matchup/trade copy, export fallback, no credentials/placeholder URLs. Public reference intentionally disabled. No clean member ChatGPT account access test authorized. |
+| GitHub synchronization | Public repository with explicit full-publication approval, immutable archives, manifests, season snapshots, manual/scheduled Actions with minimum scopes, content-change detection and last-good safety. See TEST_RESULTS for actual remote verification. |
+| Member ChatGPT handoff | Working impartial self-contained league/team/matchup/trade copy, export fallback, no credentials/placeholder URLs. Public GitHub reference included and unauthenticated retrieval verified. No clean member ChatGPT account access test authorized. |
 | Read-only MCP | Implemented allowlisted JSON-RPC initialize/tools/list/tools/call, private bearer auth, validation/rate limit. Compatible manual-token clients only; OAuth/ordinary ChatGPT connector and directory submission not implemented. |
 | Public sharing | Explicitly allowlisted anonymous JSON gateway, HTML report and small standings/team/week views implemented and tested with ordinary unauthenticated fetch in an isolated local instance, including revocation and identity exclusion. Disabled in the delivered app pending future deployment and URL verification; anonymous subset consent is already recorded. |
 | Cloud deployment | Deployable Netlify Server/Postgres package and tested DB adapter. User chose to defer hosting. Upload/sign-in, metered-credit authorization and production verification remain outstanding for any future deployment. |

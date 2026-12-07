@@ -1,4 +1,6 @@
 import type { Snapshot, Season } from "./types.ts";
+export const PUBLIC_REPOSITORY_REFERENCE =
+  "https://raw.githubusercontent.com/andrewjelkhal-arch/dynasty-nexus/main/START_HERE_FOR_CHATGPT.md";
 export function memberPrompt(
   snapshot: Snapshot,
   s: Season,

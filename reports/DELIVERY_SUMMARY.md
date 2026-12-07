@@ -1,5 +1,8 @@
 # Dynasty Nexus delivery
 
+**Publication update:** The owner subsequently authorized the full repository to become public. The dashboard now opens without sign-in for league facts and calculations. Member accounts, administrative actions and saved scenarios remain protected. Hosting is still local; older private-delivery descriptions below are historical. The optional anonymous gateway is separate from the public GitHub reference. See reports/DELIVERY_DECISIONS.md.
+
+
 ## Open the system
 
 - Local dashboard: http://127.0.0.1:4173 on the build workstation. This address is not reachable by remote league members.

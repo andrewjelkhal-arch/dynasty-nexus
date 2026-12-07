@@ -13,7 +13,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   collect:
-    if: github.event.repository.private == true
+    # Full repository publication explicitly authorized by its owner.
+    if: github.repository == 'andrewjelkhal-arch/dynasty-nexus'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

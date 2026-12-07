@@ -83,8 +83,11 @@ const nav = [
   ["chatgpt", "Your ChatGPT", Sparkles],
   ["admin", "Settings & sources", Settings],
 ] as const;
+const guest = { id: null, username: "Guest", role: "guest", roster_id: null };
 export default function App() {
   const [user, setUser] = useState<any>(undefined),
+    [dashboardPublic, setDashboardPublic] = useState(false),
+    [showLogin, setShowLogin] = useState(false),
     [snapshot, setSnapshot] = useState<Snapshot | null>(null),
     [seasonYear, setSeasonYear] = useState("2026"),
     [week, setWeek] = useState(13),
@@ -105,8 +108,11 @@ export default function App() {
     }
   }
   useEffect(() => {
-    api("/api/auth/me")
-      .then(setUser)
+    Promise.all([api("/api/auth/me"), api("/api/access")])
+      .then(([account, access]) => {
+        setDashboardPublic(access.dashboardPublic);
+        setUser(account || (access.dashboardPublic ? guest : null));
+      })
       .catch((e) => setError(String(e)));
   }, []);
   useEffect(() => {
@@ -127,11 +133,27 @@ export default function App() {
     return (
       <div className="loading">
         <span className="brand-mark">N</span>
-        <p>Connecting to your private league…</p>
+        <p>Connecting to your league…</p>
         {error && <p>{error}</p>}
       </div>
     );
-  if (!user) return <Login onLogin={setUser} />;
+  if (!user || showLogin)
+    return (
+      <Login
+        onLogin={(account) => {
+          setUser(account);
+          setShowLogin(false);
+        }}
+        onCancel={
+          dashboardPublic
+            ? () => {
+                setShowLogin(false);
+                setUser(guest);
+              }
+            : undefined
+        }
+      />
+    );
   if (!snapshot)
     return (
       <div className="loading">
@@ -157,7 +179,9 @@ export default function App() {
         </a>
         <div className="league-label">
           <span className="live-dot" /> DYNASTY WARRIORS{" "}
-          <span>PRIVATE LEAGUE</span>
+          <span>
+            {dashboardPublic ? "OPEN LEAGUE DASHBOARD" : "MEMBER WORKSPACE"}
+          </span>
         </div>
         <nav aria-label="Main navigation">
           {nav.map(([key, label, Icon]) => (
@@ -181,9 +205,14 @@ export default function App() {
           </div>
           <button
             className="user-pill"
+            aria-label={user.role === "guest" ? "Member sign in" : "Sign out"}
             onClick={async () => {
+              if (user.role === "guest") {
+                setShowLogin(true);
+                return;
+              }
               await api("/api/auth/logout", {});
-              setUser(null);
+              setUser(dashboardPublic ? guest : null);
               setSnapshot(null);
             }}
           >
@@ -191,8 +220,12 @@ export default function App() {
               {user.username[0].toUpperCase()}
             </span>
             <span>
-              {user.username}
-              <small>{user.role}</small>
+              {user.role === "guest" ? "Member sign in" : user.username}
+              <small>
+                {user.role === "guest"
+                  ? "Browsing without an account"
+                  : user.role}
+              </small>
             </span>
             <LogOut size={15} />
           </button>
@@ -241,11 +274,15 @@ export default function App() {
               ))}
             </select>
             <button
-              aria-label="Sign out"
+              aria-label={user.role === "guest" ? "Member sign in" : "Sign out"}
               className="icon-btn mobile-signout"
               onClick={async () => {
+                if (user.role === "guest") {
+                  setShowLogin(true);
+                  return;
+                }
                 await api("/api/auth/logout", {});
-                setUser(null);
+                setUser(dashboardPublic ? guest : null);
                 setSnapshot(null);
               }}
             >
@@ -328,7 +365,13 @@ export default function App() {
     </div>
   );
 }
-function Login({ onLogin }: { onLogin: (u: any) => void }) {
+function Login({
+  onLogin,
+  onCancel,
+}: {
+  onLogin: (u: any) => void;
+  onCancel?: () => void;
+}) {
   const [username, setUsername] = useState(""),
     [password, setPassword] = useState(""),
     [token, setToken] = useState(""),
@@ -338,7 +381,7 @@ function Login({ onLogin }: { onLogin: (u: any) => void }) {
     <div className="login-page">
       <div className="login-story">
         <span className="brand-mark">N</span>
-        <p className="eyebrow">DYNASTY NEXUS / PRIVATE LEAGUE INTELLIGENCE</p>
+        <p className="eyebrow">DYNASTY NEXUS / MEMBER SIGN IN</p>
         <h1>
           The league.
           <br />
@@ -369,7 +412,8 @@ function Login({ onLogin }: { onLogin: (u: any) => void }) {
           {joining ? "Join your league workspace" : "Welcome to your league"}
         </h2>
         <p className="muted">
-          Invitation-only access. Your Sleeper display name is not a login.
+          Sign in to save private scenarios or manage the league. Browsing the
+          dashboard does not require an account.
         </p>
         <form
           onSubmit={async (e) => {
@@ -432,9 +476,14 @@ function Login({ onLogin }: { onLogin: (u: any) => void }) {
           {joining ? "Back to sign in" : "Have an invite? Join the league"}
         </button>
         <p className="privacy-small">
-          League data is protected on the server. Public sharing is disabled
-          until explicitly authorized by an administrator.
+          League records are public. Passwords, invitations, member settings and
+          saved scenarios remain protected.
         </p>
+        {onCancel && (
+          <button className="secondary wide" onClick={onCancel}>
+            Continue without signing in
+          </button>
+        )}
       </div>
     </div>
   );
@@ -1206,6 +1255,7 @@ function Playoffs(p: ViewProps) {
           </div>
           <button
             className="text-btn"
+            disabled={!["admin", "manager"].includes(p.user.role)}
             onClick={async () => {
               try {
                 await api("/api/scenarios", {
@@ -1218,7 +1268,9 @@ function Playoffs(p: ViewProps) {
               }
             }}
           >
-            Save this private scenario
+            {p.user.role === "guest"
+              ? "Sign in to save scenarios"
+              : "Save this private scenario"}
           </button>
         </section>
         <section className="panel">
@@ -1468,6 +1520,7 @@ function TeamLab(p: ViewProps) {
         </p>
         <button
           className="secondary"
+          disabled={!["admin", "manager"].includes(p.user.role)}
           onClick={async () => {
             try {
               await api("/api/scenarios", {
@@ -1480,7 +1533,9 @@ function TeamLab(p: ViewProps) {
             }
           }}
         >
-          Save selected watchlist
+          {p.user.role === "guest"
+            ? "Sign in to save a watchlist"
+            : "Save selected watchlist"}
         </button>
       </section>
       <section className="panel">

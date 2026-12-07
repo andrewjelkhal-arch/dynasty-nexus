@@ -1,8 +1,8 @@
 {
   "repository": "https://github.com/andrewjelkhal-arch/dynasty-nexus",
-  "visibility": "private",
+  "visibility": "public",
   "defaultBranch": "main",
-  "verifiedAt": "2026-12-07T06:17:35.292Z",
+  "verifiedAt": "2026-12-07T06:23:33.609Z",
   "ci": {
     "runId": 47761865532,
     "url": "https://github.com/andrewjelkhal-arch/dynasty-nexus/actions/runs/47761865532",
@@ -46,5 +46,13 @@
     "skipReason": "Duplicate viewport-independent HTTP authorization check",
     "productionBuild": "passed",
     "database": "PostgreSQL 17"
+  },
+  "publicationChange": {
+    "authorization": "User explicitly approved making the full GitHub repository public after disclosure of owner identities and raw league history.",
+    "unauthenticatedManifestStatus": 200,
+    "dashboard": "Open without sign-in for allowlisted league reads and stateless calculations",
+    "memberAccounts": "Authentication still required; no public scenario/account/admin access",
+    "localTests": "32 tests passed; desktop and mobile guest/member flows passed",
+    "ci": "Pending new public-access commit verification"
   }
 }

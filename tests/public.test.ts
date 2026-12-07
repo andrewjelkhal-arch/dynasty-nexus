@@ -60,8 +60,58 @@ test("ordinary unauthenticated fetch reads only opted-in JSON/HTML views; revoca
     `week?season=${season}&week=1`,
   ];
   try {
+    await setSetting("dashboardPublic", false);
     for (const endpoint of endpoints)
       assert.equal((await fetch(`${origin}/public/${endpoint}`)).status, 404);
+    await setSetting("dashboardPublic", true);
+    assert.equal((await fetch(`${origin}/api/snapshot`)).status, 200);
+    for (const endpoint of ["scenarios", "admin/members", "admin/audit"])
+      assert.equal((await fetch(`${origin}/api/${endpoint}`)).status, 401);
+    for (const endpoint of [
+      "scenarios",
+      "admin/invite",
+      "admin/rules",
+      "admin/sync",
+      "admin/public",
+      "admin/mcp-token",
+    ])
+      assert.equal(
+        (
+          await fetch(`${origin}/api/${endpoint}`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: "{}",
+          })
+        ).status,
+        401,
+      );
+    const prompt = await fetch(`${origin}/api/prompt`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ season }),
+    });
+    assert.equal(prompt.status, 200);
+    assert.ok(
+      (await prompt.json()).prompt.includes(
+        "raw.githubusercontent.com/andrewjelkhal-arch/dynasty-nexus",
+      ),
+    );
+    await setSetting(`rules:${season}`, {
+      ...DEFAULT_RULES,
+      note: "private-rule-canary",
+    });
+    assert.ok(
+      !(
+        await (await fetch(`${origin}/api/model?season=${season}`)).text()
+      ).includes("private-rule-canary"),
+    );
+    assert.ok(
+      !(
+        await (await fetch(`${origin}/api/settings?season=${season}`)).text()
+      ).includes("private-rule-canary"),
+    );
+    await setSetting("dashboardPublic", false);
+    assert.equal((await fetch(`${origin}/api/snapshot`)).status, 401);
     await setSetting("publicEnabled", true); // isolated temporary test DB only; never changes the delivered app.
     for (const endpoint of endpoints) {
       const response = await fetch(`${origin}/public/${endpoint}`);

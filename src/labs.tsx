@@ -329,7 +329,9 @@ export function TradeCenter(p: ViewProps) {
             </button>
             <button
               className="text-btn"
-              disabled={!assets.length}
+              disabled={
+                !assets.length || !["admin", "manager"].includes(p.user.role)
+              }
               onClick={async () => {
                 try {
                   await api("/api/scenarios", {
@@ -342,7 +344,7 @@ export function TradeCenter(p: ViewProps) {
                 }
               }}
             >
-              Save privately
+              {p.user.role === "guest" ? "Sign in to save" : "Save privately"}
             </button>
           </div>
         </section>
@@ -1098,8 +1100,13 @@ export function ChatGPT(p: ViewProps) {
     [context, setContext] = useState("league"),
     [saved, setSaved] = useState<any[]>([]);
   useEffect(() => {
-    api("/api/settings").then(setSettings);
-    api("/api/scenarios").then(setSaved);
+    api("/api/settings")
+      .then(setSettings)
+      .catch((e) => p.notify(String(e)));
+    if (p.user.role !== "guest")
+      api("/api/scenarios")
+        .then(setSaved)
+        .catch((e) => p.notify(String(e)));
   }, []);
   const copy = async () => {
     try {
@@ -1114,9 +1121,7 @@ export function ChatGPT(p: ViewProps) {
       });
       setPrompt(x.prompt);
       await navigator.clipboard.writeText(x.prompt);
-      p.notify(
-        "Impartial prompt copied. Private data access limitations are included.",
-      );
+      p.notify("Impartial prompt copied with the public league reference.");
     } catch (e) {
       p.notify(String(e));
     }
@@ -1176,13 +1181,11 @@ export function ChatGPT(p: ViewProps) {
             eyebrow="HONEST ACCESS STATUS"
             title="One prompt. Real boundaries."
           />
-          {settings?.verifiedPublicUrl && settings?.publicEnabled ? (
+          {settings?.referenceUrl ? (
             <>
               <Badge tone="green">PUBLIC REFERENCE VERIFIED</Badge>
               <p>
-                <a href={settings.verifiedPublicUrl}>
-                  {settings.verifiedPublicUrl}
-                </a>
+                <a href={settings.referenceUrl}>{settings.referenceUrl}</a>
               </p>
               <p>This URL is included inside the copied prompt.</p>
             </>
@@ -1271,7 +1274,11 @@ export function ChatGPT(p: ViewProps) {
             </div>
           ))
         ) : (
-          <p className="empty">No saved private scenarios yet.</p>
+          <p className="empty">
+            {p.user.role === "guest"
+              ? "Sign in to keep scenarios and watchlists private to your account."
+              : "No saved private scenarios yet."}
+          </p>
         )}
       </section>
     </>
@@ -1501,16 +1508,16 @@ export function Admin(p: ViewProps) {
           <section className="panel">
             <Section
               eyebrow="EXPLICIT PUBLICATION CONSENT"
-              title="Public read-only reference"
+              title="Optional anonymous reference"
             />
             <p>
-              Approved subset: anonymous roster IDs, league scoring/slots,
+              The dashboard and GitHub repository are public. These controls apply only to the optional anonymous gateway. Its approved subset: anonymous roster IDs, league scoring/slots,
               standings, player names and weekly fantasy scores. Excludes owner
               identifiers, owner names, invitations, private scenarios, auth
               data and raw message metadata.
             </p>
             <Badge tone={settings?.publicEnabled ? "green" : "amber"}>
-              {settings?.publicEnabled ? "PUBLIC ENABLED" : "PUBLIC DISABLED"}
+              {settings?.publicEnabled ? "ANONYMOUS GATEWAY ENABLED" : "ANONYMOUS GATEWAY DISABLED"}
             </Badge>
             <label className="checkbox">
               <input
@@ -1538,7 +1545,7 @@ export function Admin(p: ViewProps) {
                 className="secondary"
                 onClick={() => act("/api/admin/public", { enabled: false })}
               >
-                Revoke public access
+                Disable anonymous gateway
               </button>
             </div>
             <p className="fine">
@@ -1589,12 +1596,13 @@ export function Admin(p: ViewProps) {
       <section className="panel">
         <Section eyebrow="PRIVACY" title="Your league, on your terms" />
         <p>
-          We store public Sleeper league records privately, password hashes,
-          opaque session hashes, access roles and your saved scenarios. We do
-          not collect advertising analytics, payments, hidden league messages,
-          email addresses or LLM prompts from a hosted chat. Local source
-          archives remain private. Only administrators can grant/revoke access
-          or enable the documented public subset.
+          League records and source archives are publicly available with the
+          league owner's approval. Password hashes, session hashes, account
+          roles and saved scenarios stay private. We do not collect advertising
+          analytics, payments, hidden league messages, email addresses or LLM
+          prompts from a hosted chat. Local source archives are included in the
+          public GitHub repository. Only administrators can manage member access
+          or change publication settings.
         </p>
         <p>
           Retain source records to audit corrections. Account removal/revocation

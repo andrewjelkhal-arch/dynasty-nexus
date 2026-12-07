@@ -1,5 +1,8 @@
 # Deployment and costs
 
+**Publication update:** The owner subsequently authorized the full repository to become public. The dashboard now opens without sign-in for league facts and calculations. Member accounts, administrative actions and saved scenarios remain protected. Hosting is still local; older private-delivery descriptions below are historical. The optional anonymous gateway is separate from the public GitHub reference. See reports/DELIVERY_DECISIONS.md.
+
+
 ## Confirmed delivery choice
 
 The user selected **local app and private GitHub for now**, and separately approved the anonymous public subset for a future hosted reference. Hosting is deliberately deferred, not a pending request to deploy. See `reports/DELIVERY_DECISIONS.md`. No new paid resources will be activated.

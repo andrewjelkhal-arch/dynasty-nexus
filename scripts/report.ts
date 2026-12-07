@@ -8,7 +8,7 @@ import {
 } from "../shared/analytics.ts";
 import { DEFAULT_RULES, simulateSeason } from "../shared/probability.ts";
 import { pickProvenance } from "../shared/trades.ts";
-import { memberPrompt } from "../shared/prompt.ts";
+import { memberPrompt, PUBLIC_REPOSITORY_REFERENCE } from "../shared/prompt.ts";
 import type { Snapshot } from "../shared/types.ts";
 const s: Snapshot = JSON.parse(fs.readFileSync("data/snapshot.json", "utf8"));
 fs.mkdirSync("reports", { recursive: true });
@@ -97,7 +97,10 @@ fs.writeFileSync(
   "reports/probability-baseline.json",
   JSON.stringify(odds, null, 2),
 );
-fs.writeFileSync("MEMBER_CHATGPT_PROMPT.md", memberPrompt(s, current));
+fs.writeFileSync(
+  "MEMBER_CHATGPT_PROMPT.md",
+  memberPrompt(s, current, {}, PUBLIC_REPOSITORY_REFERENCE),
+);
 const prev = s.seasons.find((y) => y.league.season === "2025")!;
 const gibbs = prev.transactions.find(
   (t) => t.transaction_id === "1296360546240598016",

@@ -1,4 +1,4 @@
-name: Verify private league workspace
+name: Verify league workspace and private member boundaries
 on:
   push:
     branches: [main, "codex/**"]
@@ -42,8 +42,7 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: private-qa-evidence
+          name: qa-evidence
           path: |
             reports/
-            playwright-report/
           retention-days: 7

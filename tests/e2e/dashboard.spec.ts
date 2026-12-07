@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 import fs from "node:fs";
 const credentials = fs.readFileSync("data/bootstrap-admin.txt", "utf8");
 const password = credentials.match(/Password: (.+)/)![1];
-test("private access, live scoreboard, all tabs, trade, draft, prompt and responsive layout", async ({
+test("public guest dashboard, all tabs, trade, draft, prompt and member sign-in", async ({
   page,
   context,
 }, testInfo) => {
@@ -11,18 +11,14 @@ test("private access, live scoreboard, all tabs, trade, draft, prompt and respon
   page.on("request", (r) => requests.push(r.url()));
   page.on("pageerror", (e) => errors.push(e.message));
   const unauth = await page.request.get("/api/snapshot");
-  expect(unauth.status()).toBe(401);
+  expect(unauth.status()).toBe(200);
+  expect((await page.request.get("/api/scenarios")).status()).toBe(401);
+  expect((await page.request.get("/api/admin/members")).status()).toBe(401);
   const pub = await page.request.get("/public/league");
   expect(pub.status()).toBe(404);
   const raw = await page.request.get("/data/snapshot.json");
   expect((await raw.text()).includes("players_points")).toBe(false);
   await page.goto("/");
-  await expect(
-    page.getByRole("heading", { name: "Welcome to your league" }),
-  ).toBeVisible();
-  await page.getByLabel("Username", { exact: true }).fill("admin");
-  await page.getByLabel("Password", { exact: true }).fill(password);
-  await page.getByRole("button", { name: "Enter workspace" }).click();
   await expect(
     page.getByRole("heading", { name: "Every edge. In one place." }),
   ).toBeVisible();
@@ -125,7 +121,9 @@ test("private access, live scoreboard, all tabs, trade, draft, prompt and respon
     .getByLabel("Generated impartial prompt")
     .inputValue();
   expect(prompt).toContain("independent, evidence-based");
-  expect(prompt).toContain("No public Dynasty Nexus");
+  expect(prompt).toContain(
+    "https://raw.githubusercontent.com/andrewjelkhal-arch/dynasty-nexus/main/START_HERE_FOR_CHATGPT.md",
+  );
   expect(prompt).not.toContain(password);
   expect(prompt).not.toContain("{{");
   expect(
@@ -136,11 +134,28 @@ test("private access, live scoreboard, all tabs, trade, draft, prompt and respon
   ).toBe(prompt);
   await nav("Settings & sources");
   await expect(
-    page.getByText("PUBLIC DISABLED", { exact: true }),
+    page.getByRole("button", { name: "Publish & verify reference" }),
+  ).toHaveCount(0);
+  await page
+    .getByRole("button", { name: "Member sign in", exact: true })
+    .first()
+    .click();
+  await expect(
+    page.getByRole("heading", { name: "Welcome to your league" }),
   ).toBeVisible();
+  await page.getByLabel("Username", { exact: true }).fill("admin");
+  await page.getByLabel("Password", { exact: true }).fill(password);
+  await page.getByRole("button", { name: "Enter workspace" }).click();
   await expect(
     page.getByRole("button", { name: "Publish & verify reference" }),
-  ).toBeDisabled();
+  ).toBeVisible();
+  await page
+    .getByRole("button", { name: "Sign out", exact: true })
+    .first()
+    .click();
+  await expect(
+    page.getByRole("button", { name: "Member sign in", exact: true }).first(),
+  ).toBeVisible();
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= window.innerWidth + 1,
