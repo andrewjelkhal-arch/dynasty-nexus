@@ -2,7 +2,7 @@
   "repository": "https://github.com/andrewjelkhal-arch/dynasty-nexus",
   "visibility": "private",
   "defaultBranch": "main",
-  "verifiedAt": "2026-12-07T06:15:22.987Z",
+  "verifiedAt": "2026-12-07T06:17:35.292Z",
   "ci": {
     "runId": 47761865532,
     "url": "https://github.com/andrewjelkhal-arch/dynasty-nexus/actions/runs/47761865532",
@@ -35,5 +35,16 @@
     "localIsolatedHttpTests": "passed",
     "publicInternetAccess": "Not deployed"
   },
-  "finalCi": "Pending verification of final public-gateway privacy hardening"
+  "finalCi": {
+    "runId": 47762343332,
+    "url": "https://github.com/andrewjelkhal-arch/dynasty-nexus/actions/runs/47762343332",
+    "commit": "c23dd8b8e96f0319649f9aa90018cc23aad897d4",
+    "conclusion": "success",
+    "engineDatabaseAndPublicAccessTests": 32,
+    "browserTestsPassed": 3,
+    "browserTestsSkipped": 1,
+    "skipReason": "Duplicate viewport-independent HTTP authorization check",
+    "productionBuild": "passed",
+    "database": "PostgreSQL 17"
+  }
 }
