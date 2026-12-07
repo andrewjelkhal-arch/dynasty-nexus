@@ -43,6 +43,7 @@ import {
   draftWhatIf,
 } from "../shared/trades.ts";
 import { memberPrompt } from "../shared/prompt.ts";
+import { publicSnapshot, publicView, publicHtml } from "../shared/public.ts";
 const app = express();
 app.disable("x-powered-by");
 app.use(
@@ -203,7 +204,13 @@ app.post("/api/auth/logout", async (req, res) => {
   res.json({ ok: true });
 });
 app.get(
-  "/public/league",
+  [
+    "/public/league",
+    "/public/report",
+    "/public/standings",
+    "/public/team",
+    "/public/week",
+  ],
   rateLimit({ windowMs: 60000, limit: 30 }),
   async (req, res) => {
     if (!(await setting("publicEnabled", false))) {
@@ -215,45 +222,24 @@ app.get(
         });
       return;
     }
-    const ss = season(req.query.season);
-    const s = snapshot();
-    const result = {
-      schemaVersion: 1,
-      updatedAt: s.updatedAt,
-      source: "Sleeper documented API",
-      league: {
-        id: ss.league.league_id,
-        season: ss.league.season,
-        scoring: ss.league.scoring_settings,
-        slots: ss.league.roster_positions,
-        playoffTeams: ss.league.settings.playoff_teams,
-        playoffStart: ss.league.settings.playoff_week_start,
-      },
-      rules: await rules(ss),
-      standings: standings(ss).map((r) => ({ ...r, name: `Roster ${r.id}` })),
-      teams: ss.rosters.map((r) => ({
-        rosterId: r.roster_id,
-        players: r.players,
-        starters: r.starters,
-      })),
-      weeks: ss.weeks,
-      players: Object.fromEntries(
-        [
-          ...new Set(
-            Object.values(ss.weeks).flatMap((ms) =>
-              ms.flatMap((m) => m.players),
-            ),
-          ),
-        ].map((id) => [
-          id,
-          {
-            name: s.players[id]?.full_name,
-            positions: s.players[id]?.fantasy_positions,
-          },
-        ]),
-      ),
-    };
-    res.json(result);
+    const selected = season(req.query.season);
+    const data = publicSnapshot(snapshot(), selected, await rules(selected));
+    res.setHeader("X-Robots-Tag", "noindex, nofollow");
+    const view = req.path.split("/").at(-1)!;
+    if (view === "report") {
+      res.type("html").send(publicHtml(data));
+      return;
+    }
+    res.json(
+      publicView(data, view, {
+        rosterId:
+          req.query.rosterId === undefined
+            ? undefined
+            : id.parse(req.query.rosterId),
+        week:
+          req.query.week === undefined ? undefined : week.parse(req.query.week),
+      }),
+    );
   },
 );
 app.use("/api", requireAuth);
@@ -399,22 +385,20 @@ app.get("/api/export", async (req, res) => {
         ].join("\n"),
       );
   } else
-    res
-      .attachment("nexus-context-" + s.league.season + ".json")
-      .json({
-        updatedAt: snapshot().updatedAt,
-        league: s.league,
-        standings: standings(s),
-        rosters: s.rosters.map((r) => ({
-          roster_id: r.roster_id,
-          players: r.players,
-          starters: r.starters,
-          reserve: r.reserve,
-          taxi: r.taxi,
-        })),
-        players: snapshot().players,
-        coverage: snapshot().coverage,
-      });
+    res.attachment("nexus-context-" + s.league.season + ".json").json({
+      updatedAt: snapshot().updatedAt,
+      league: s.league,
+      standings: standings(s),
+      rosters: s.rosters.map((r) => ({
+        roster_id: r.roster_id,
+        players: r.players,
+        starters: r.starters,
+        reserve: r.reserve,
+        taxi: r.taxi,
+      })),
+      players: snapshot().players,
+      coverage: snapshot().coverage,
+    });
 });
 app.get("/api/scenarios", async (req, res) =>
   res.json(
@@ -563,12 +547,10 @@ let syncing = false;
 app.post("/api/admin/sync", async (_req, res) => {
   if (process.env.NETLIFY === "true") {
     if (!process.env.NEXUS_GITHUB_REFRESH_TOKEN) {
-      res
-        .status(503)
-        .json({
-          error:
-            "Cloud refresh dispatch is not authorized. Use the private GitHub Actions manual refresh; scheduled refresh remains independent.",
-        });
+      res.status(503).json({
+        error:
+          "Cloud refresh dispatch is not authorized. Use the private GitHub Actions manual refresh; scheduled refresh remains independent.",
+      });
       return;
     }
     const upstream = await fetch(
@@ -584,12 +566,10 @@ app.post("/api/admin/sync", async (_req, res) => {
       },
     );
     if (!upstream.ok) throw Error("GitHub refresh dispatch rejected");
-    res
-      .status(202)
-      .json({
-        status: "started",
-        note: "GitHub refresh requested; follow the private workflow for completion.",
-      });
+    res.status(202).json({
+      status: "started",
+      note: "GitHub refresh requested; follow the private workflow for completion.",
+    });
     return;
   }
   if (syncing) {
@@ -612,12 +592,10 @@ app.post("/api/admin/sync", async (_req, res) => {
   child.on("exit", () => {
     syncing = false;
   });
-  res
-    .status(202)
-    .json({
-      status: "started",
-      note: "Poll settings for completion. Last good snapshot remains available.",
-    });
+  res.status(202).json({
+    status: "started",
+    note: "Poll settings for completion. Last good snapshot remains available.",
+  });
 });
 app.get("/api/admin/audit", async (_req, res) =>
   res.json(
@@ -695,13 +673,11 @@ app.post(
       return;
     }
     if (method !== "tools/call") {
-      res
-        .status(400)
-        .json({
-          jsonrpc: "2.0",
-          id: rid,
-          error: { code: -32601, message: "Method not allowed" },
-        });
+      res.status(400).json({
+        jsonrpc: "2.0",
+        id: rid,
+        error: { code: -32601, message: "Method not allowed" },
+      });
       return;
     }
     try {
@@ -774,7 +750,7 @@ app.post(
 app.use("/api", async (_req, res) =>
   res.status(404).json({ error: "Unknown API route" }),
 );
-if (process.env.NETLIFY === "true") {
+if (process.env.NETLIFY === "true" || process.env.NODE_ENV === "test") {
   app.use(async (_req, res) =>
     res.status(404).json({ error: "Route not found" }),
   );
@@ -799,22 +775,20 @@ app.use(
     _next: express.NextFunction,
   ) => {
     const client = error instanceof z.ZodError;
-    res
-      .status(client ? 400 : 400)
-      .json({
-        error: client
-          ? "Invalid request parameters"
-          : error.code
-            ? "Request could not be completed"
-            : error instanceof Error
-              ? error.message
-              : "Request failed",
-      });
+    res.status(client ? 400 : 400).json({
+      error: client
+        ? "Invalid request parameters"
+        : error.code
+          ? "Request could not be completed"
+          : error instanceof Error
+            ? error.message
+            : "Request failed",
+    });
   },
 );
 const host = process.env.HOST || "127.0.0.1",
   port = Number(process.env.PORT || 4173);
-if (process.env.NETLIFY !== "true")
+if (process.env.NETLIFY !== "true" && process.env.NODE_ENV !== "test")
   app.listen(port, host, () =>
     console.log(
       `Dynasty Nexus ready at http://${host}:${port} (private; authentication required)`,

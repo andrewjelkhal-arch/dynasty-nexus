@@ -48,7 +48,9 @@ test("private access, live scoreboard, all tabs, trade, draft, prompt and respon
   await page
     .getByRole("button", { name: "Download weekly share card" })
     .click();
-  expect((await share).suggestedFilename()).toBe(`nexus-week-${observed.state.week}.png`);
+  expect((await share).suggestedFilename()).toBe(
+    `nexus-week-${observed.state.week}.png`,
+  );
   const nav = async (name: string) => {
     await page
       .getByRole("navigation")

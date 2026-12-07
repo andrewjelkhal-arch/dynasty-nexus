@@ -49,7 +49,10 @@ const snapshot: Snapshot = JSON.parse(
 test("source archives retain exact response bytes and safe original large IDs", () => {
   for (const source of snapshot.sources) {
     assert.equal(source.encoding, "original-response-utf8");
-    assert.equal(createHash("sha256").update(fs.readFileSync(source.path)).digest("hex"), source.sha256);
+    assert.equal(
+      createHash("sha256").update(fs.readFileSync(source.path)).digest("hex"),
+      source.sha256,
+    );
   }
   for (const season of snapshot.seasons) {
     for (const draft of season.drafts) {
@@ -62,7 +65,9 @@ test("source archives retain exact response bytes and safe original large IDs", 
 const current = snapshot.seasons.find((s) => s.league.season === "2026")!,
   previous = snapshot.seasons.find((s) => s.league.season === "2025")!;
 // Immutable observed season state keeps scenario regression tests valid after the live season advances.
-const forecastFixture: Season = JSON.parse(fs.readFileSync('tests/fixtures/2026-through-week12.json','utf8')).season;
+const forecastFixture: Season = JSON.parse(
+  fs.readFileSync("tests/fixtures/2026-through-week12.json", "utf8"),
+).season;
 const player = (id: string, pos: string): Player => ({
   player_id: id,
   full_name: id,
@@ -337,7 +342,6 @@ test("real 10000-run seed, playoff, bye and title probabilities conserve mass", 
   const b = simulateSeason(forecastFixture, DEFAULT_RULES, 10000, 2026);
   assert.equal(b.status, "available");
   if (b.status === "available") assert.deepEqual(a.rows, b.rows);
-
 });
 test("rolling calibration includes held-out weeks only with actual Brier and baseline", () => {
   const c = calibration(forecastFixture);
@@ -422,21 +426,17 @@ test("weighted lottery is reproducible and positions conserve mass", () => {
   assert.throws(() => lottery({ "1": -1, "2": 5 }));
 });
 test("three-team and four-team trades preserve ownership, reject duplicate and unowned assets", () => {
-  const ids = current.rosters
-    .slice(0, 4)
-    .map((r) => ({
-      rid: r.roster_id,
-      pid: r.players.find((p) => snapshot.players[p]?.position === "WR")!,
-    }));
+  const ids = current.rosters.slice(0, 4).map((r) => ({
+    rid: r.roster_id,
+    pid: r.players.find((p) => snapshot.players[p]?.position === "WR")!,
+  }));
   for (const count of [3, 4]) {
-    const assets = ids
-      .slice(0, count)
-      .map((x, i) => ({
-        kind: "player" as const,
-        id: x.pid,
-        from: x.rid,
-        to: ids[(i + 1) % count].rid,
-      }));
+    const assets = ids.slice(0, count).map((x, i) => ({
+      kind: "player" as const,
+      id: x.pid,
+      from: x.rid,
+      to: ids[(i + 1) % count].rid,
+    }));
     const r = simulateTrade(snapshot, current, assets);
     assert.equal(r.rows.length, count);
     assert.equal(

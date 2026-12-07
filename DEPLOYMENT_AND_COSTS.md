@@ -28,6 +28,10 @@ Private deployment and public league sharing are distinct. **Public snapshots re
 
 ## Cost estimates and limits
 
+The local app reloads its last-good snapshot every minute. GitHub's schedule updates the private repository independently; it does not push files onto the workstation. Use **Settings & sources → Refresh upstream sources** for a local upstream refresh, or `git pull --ff-only` to retrieve a GitHub refresh. No workstation scheduler was installed.
+
+Future approved publication supports `/public/league` (full allowlisted JSON), `/public/report` (HTML), `/public/standings`, `/public/team?rosterId=1` and `/public/week?week=1`. Each accepts `season=2026`. All five share the same opt-in/revocation setting, no-store policy and anonymous-field serializer. Administrator free-text notes and unknown upstream metadata are excluded. Local tests exercised access and revocation; internet hosting and a real member ChatGPT fetch remain untested and deferred.
+
 - Local use: no new service subscription; existing workstation/network costs apply. LLM API cost is exactly $0 because no LLM client or calls exist.
 - Sleeper noncommercial API and attributed TheTradeCalc feed: no API charge under the verified public terms.
 - GitHub Actions: daily plus seasonal half-hour game-window refreshes; roughly 480–530 refresh runs in a five-week in-season month, typically around 1–2 billed Linux minutes each, plus CI. Actual billing and included minutes depend on the GitHub account. No credit pack or spending-limit increase was enabled. Schedules may be delayed by GitHub; this is not a licensed real-time feed.

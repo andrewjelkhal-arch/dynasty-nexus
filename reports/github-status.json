@@ -1,0 +1,39 @@
+{
+  "repository": "https://github.com/andrewjelkhal-arch/dynasty-nexus",
+  "visibility": "private",
+  "defaultBranch": "main",
+  "verifiedAt": "2026-12-07T06:15:22.987Z",
+  "ci": {
+    "runId": 47761865532,
+    "url": "https://github.com/andrewjelkhal-arch/dynasty-nexus/actions/runs/47761865532",
+    "commit": "f84ef399d7835e4161615df91e83f7e7271096b2",
+    "conclusion": "success",
+    "scope": "Linux, real PostgreSQL 17 concurrent invitation transaction, analytics, production build, desktop and mobile browser checks"
+  },
+  "refresh": {
+    "runId": 47761884486,
+    "url": "https://github.com/andrewjelkhal-arch/dynasty-nexus/actions/runs/47761884486",
+    "event": "workflow_dispatch",
+    "conclusion": "success",
+    "sourceCalls": 97,
+    "publishedCommit": "5c4a3b9",
+    "snapshot": "4a2f5033f5805664b2f16cc38b571ef8125fdd924571dc82157d4691a9c947e4"
+  },
+  "schedule": {
+    "enabled": true,
+    "cron": [
+      "23 12 * * *",
+      "17,47 0-6,17-23 * 1,9-12 0,1,4,5"
+    ],
+    "timezone": "UTC",
+    "futureExecution": "GitHub-controlled; only manual execution verified in this handoff"
+  },
+  "hosting": "Deferred by user; no Netlify deployment or paid resources activated",
+  "publicReference": {
+    "consent": "Approved anonymous subset",
+    "enabled": false,
+    "localIsolatedHttpTests": "passed",
+    "publicInternetAccess": "Not deployed"
+  },
+  "finalCi": "Pending verification of final public-gateway privacy hardening"
+}
