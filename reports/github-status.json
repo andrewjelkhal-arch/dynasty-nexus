@@ -2,7 +2,7 @@
   "repository": "https://github.com/andrewjelkhal-arch/dynasty-nexus",
   "visibility": "public",
   "defaultBranch": "main",
-  "verifiedAt": "2026-12-07T06:23:33.609Z",
+  "verifiedAt": "2026-12-07T06:25:32.689Z",
   "ci": {
     "runId": 47761865532,
     "url": "https://github.com/andrewjelkhal-arch/dynasty-nexus/actions/runs/47761865532",
@@ -30,10 +30,11 @@
   },
   "hosting": "Deferred by user; no Netlify deployment or paid resources activated",
   "publicReference": {
-    "consent": "Approved anonymous subset",
-    "enabled": false,
-    "localIsolatedHttpTests": "passed",
-    "publicInternetAccess": "Not deployed"
+    "repositoryUrl": "https://raw.githubusercontent.com/andrewjelkhal-arch/dynasty-nexus/main/START_HERE_FOR_CHATGPT.md",
+    "unauthenticatedFetchStatus": 200,
+    "fullRepositoryPublication": "Explicitly approved by user",
+    "anonymousGatewayEnabled": false,
+    "dashboardPublic": true
   },
   "finalCi": {
     "runId": 47762343332,
@@ -53,6 +54,20 @@
     "dashboard": "Open without sign-in for allowlisted league reads and stateless calculations",
     "memberAccounts": "Authentication still required; no public scenario/account/admin access",
     "localTests": "32 tests passed; desktop and mobile guest/member flows passed",
-    "ci": "Pending new public-access commit verification"
+    "ci": {
+      "runId": 47763388695,
+      "url": "https://github.com/andrewjelkhal-arch/dynasty-nexus/actions/runs/47763388695",
+      "commit": "f772ddc0f3e1d9c2ca9ceddf7b42cfffaff68743",
+      "conclusion": "success",
+      "unitIntegrationTests": 32,
+      "desktopAndMobileGuestFlows": "passed"
+    },
+    "refresh": {
+      "runId": 47763388795,
+      "url": "https://github.com/andrewjelkhal-arch/dynasty-nexus/actions/runs/47763388795",
+      "conclusion": "success",
+      "publishedCommit": "6881c83",
+      "snapshot": "57a1946c273e0495eeb33ea4b358c45411d09ee548d5ae7b05bfe74a89948977"
+    }
   }
 }
