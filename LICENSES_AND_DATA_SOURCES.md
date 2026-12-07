@@ -1,0 +1,9 @@
+# Licenses and sources
+
+- [Sleeper API documentation](https://docs.sleeper.com/): documented read-only endpoints, free noncommercial use. Request commercial permission separately if the project becomes commercial. Dashboard branding is independent.
+- [TheTradeCalc values API terms](https://thetradecalc.com/values-api): verified during implementation. Documented endpoint `/api/v1/values?mode=dynasty`; no account/key. Required linked text **[Values by TheTradeCalc](https://thetradecalc.com)** appears wherever values are shown. Baseline: 12-team Superflex PPR, no TE premium; league half-PPR differs. Provider cache ten minutes; stated 240 requests per ten minutes per address; our collector requests at most one feed refresh per ten minutes. Feed carries that provider's values, not licensed KTC data. Raw provider response retains attribution and terms.
+- [KeepTradeCut FAQ](https://keeptradecut.com/frequently-asked-questions): no public rankings API/export and bulk scraping/reproduction prohibited. App provides outbound reference links only and makes no automated KTC calls. No “official KTC” grade is generated.
+- FantasyCalc, FantasyPros and Dynasty Daddy are outbound references only. No feed permission is inferred from public visibility. No premium feed or subscription was started.
+- [Sleeper seeding rules](https://support.sleeper.com/en/articles/2203518-how-do-playoff-teams-get-determined) and [tie rules](https://support.sleeper.com/en/articles/4238872-can-i-set-tiebreakers): record, PF, higher PA, then commissioner/coin resolution; playoff ties favor higher seed. League custom rules remain unconfirmed.
+
+No licensed NFL photography or team logos are bundled. Avatars are locally generated initials. Typography uses system fonts. Icons use lucide-react (ISC); React/Express/Vite/TypeScript and dependency licenses remain in their packages. This repository's code is private; no public open-source license is implied by dependency licenses.

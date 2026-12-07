@@ -1,0 +1,13 @@
+# Data provenance
+
+Authoritative league source: [Sleeper documented read-only API](https://docs.sleeper.com/). Noncommercial use, no token. Collector requests are spaced at least 400 ms apart, retries use exponential backoff, the player file is cached for 24 hours, completed-season weeks for 24 hours, and market values for ten minutes. No undocumented NFL stats/projection endpoints are used.
+
+`scripts/sync.ts` follows renewal IDs, validates essential schemas and 12-roster coverage, queries transactions for weeks 0–18 and matchups for weeks 1–18, retrieves detailed drafts (including `slot_to_roster_id`), selections, pick ownership, winners/losers brackets and player metadata. A failed required source aborts snapshot publication; the previous `data/snapshot.json` survives. Source JSON is immutable and content addressed in `data/raw/<sha256>.json`. Provenance includes URL, UTC fetched-at time and hash. SQLite stores raw sources, seasons, matchups and transactions with migration version 1. Canonical UTC is displayed in America/Los_Angeles.
+
+`data/manifest.json` and `data/seasons/*.json` are connector-friendly private exports. `reports/data-integrity.json` contains actual coverage and discrepancies. Historical lineup pools come from weekly matchups. Current `/rosters` is never substituted for a historical starting lineup. Historical IR/taxi membership is not available. Ordered starter IDs are retained exactly. Missing scores remain null; actual zero and empty starter ID `0` are separate. Commissioner `custom_points`, including zero, overrides the recorded score for outcome comparisons.
+
+Official standings use Sleeper roster W/L/T, PF/PA and Max PF. All-play uses completed regular-season weekly scores. We independently reconcile starter fantasy points; raw NFL stat-line scoring cannot be verified because the documented feed does not supply those stat lines. The one-cent 2025 roster-2 PF discrepancy is preserved, not silently “fixed.”
+
+Owner identity links use stable `owner_id` and season/roster pairs, not display names. Co-owner changes and intra-season owner transitions are not fully exposed. The administrator can record ownership evidence. Pick chains preserve season, round and original roster, each observed transfer, current reported ownership, and actual draft slot/selection. Chain gaps are exposed. Current metadata (NFL team/status/name) is not a historical injury/roster assertion.
+
+Public access is opt-in, anonymous and allowlisted. Raw archives, owner names/IDs, private scenarios, auth and invitation records never enter public reference responses or static assets. The authenticated private API can inspect source hashes. No browser-side secret exists.

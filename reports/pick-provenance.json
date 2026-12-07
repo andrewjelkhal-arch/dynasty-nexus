@@ -1,0 +1,2764 @@
+[
+  {
+    "id": "2025:2:1",
+    "season": "2025",
+    "round": 2,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 6,
+        "at": "2025-08-16T02:05:06.236Z",
+        "transaction": "1262260431708229632",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11632",
+      "name": "Malik Nabers",
+      "pickNo": 15,
+      "slot": 10,
+      "selectedByRoster": 6,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:3:1",
+    "season": "2025",
+    "round": 3,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 6,
+        "at": "2025-08-16T02:05:06.236Z",
+        "transaction": "1262260431708229632",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12529",
+      "name": "TreVeyon Henderson",
+      "pickNo": 34,
+      "slot": 10,
+      "selectedByRoster": 6,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:7:1",
+    "season": "2025",
+    "round": 7,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 6,
+        "at": "2025-08-16T02:05:06.236Z",
+        "transaction": "1262260431708229632",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 6,
+        "to": 1,
+        "at": "2025-08-19T01:31:43.111Z",
+        "transaction": "1263342666192523264",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "5846",
+      "name": "DK Metcalf",
+      "pickNo": 82,
+      "slot": 10,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2026:2:1",
+    "season": "2026",
+    "round": 2,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 6,
+        "at": "2025-08-16T02:05:06.236Z",
+        "transaction": "1262260431708229632",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "13347",
+      "name": "Demond Claiborne",
+      "pickNo": 18,
+      "slot": 6,
+      "selectedByRoster": 6,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:3:1",
+    "season": "2027",
+    "round": 3,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 6,
+        "at": "2025-08-16T02:05:06.236Z",
+        "transaction": "1262260431708229632",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2025:2:6",
+    "season": "2025",
+    "round": 2,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 1,
+        "at": "2025-08-16T02:05:06.236Z",
+        "transaction": "1262260431708229632",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 9,
+        "at": "2025-08-16T17:12:25.063Z",
+        "transaction": "1262272503196160000",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "6797",
+      "name": "Justin Herbert",
+      "pickNo": 22,
+      "slot": 3,
+      "selectedByRoster": 9,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 9,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:3:6",
+    "season": "2025",
+    "round": 3,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 1,
+        "at": "2025-08-16T02:05:06.236Z",
+        "transaction": "1262260431708229632",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12507",
+      "name": "Omarion Hampton",
+      "pickNo": 27,
+      "slot": 3,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:4:6",
+    "season": "2025",
+    "round": 4,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 1,
+        "at": "2025-08-16T02:05:06.236Z",
+        "transaction": "1262260431708229632",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 6,
+        "at": "2025-08-17T18:03:07.783Z",
+        "transaction": "1262864895402053632",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11564",
+      "name": "Drake Maye",
+      "pickNo": 46,
+      "slot": 3,
+      "selectedByRoster": 6,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2026:1:6",
+    "season": "2026",
+    "round": 1,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 1,
+        "at": "2025-08-16T02:05:06.236Z",
+        "transaction": "1262260431708229632",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "13269",
+      "name": "Fernando Mendoza",
+      "pickNo": 2,
+      "slot": 2,
+      "selectedByRoster": 3,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 3,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:1:6",
+    "season": "2027",
+    "round": 1,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 1,
+        "at": "2025-08-16T02:05:06.236Z",
+        "transaction": "1262260431708229632",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2025:5:1",
+    "season": "2025",
+    "round": 5,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 9,
+        "at": "2025-08-16T17:12:25.063Z",
+        "transaction": "1262272503196160000",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "7594",
+      "name": "Chuba Hubbard",
+      "pickNo": 58,
+      "slot": 10,
+      "selectedByRoster": 9,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 9,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:3:9",
+    "season": "2025",
+    "round": 3,
+    "originalOwner": 9,
+    "transfers": [
+      {
+        "from": 9,
+        "to": 1,
+        "at": "2025-08-16T17:12:25.063Z",
+        "transaction": "1262272503196160000",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "4034",
+      "name": "Christian McCaffrey",
+      "pickNo": 28,
+      "slot": 4,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:4:9",
+    "season": "2025",
+    "round": 4,
+    "originalOwner": 9,
+    "transfers": [
+      {
+        "from": 9,
+        "to": 1,
+        "at": "2025-08-16T17:12:25.063Z",
+        "transaction": "1262272503196160000",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 10,
+        "at": "2025-08-17T16:40:37.634Z",
+        "transaction": "1262828577586434048",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "4892",
+      "name": "Baker Mayfield",
+      "pickNo": 45,
+      "slot": 4,
+      "selectedByRoster": 10,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 10,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:6:6",
+    "season": "2025",
+    "round": 6,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 8,
+        "at": "2025-08-16T19:55:19.705Z",
+        "transaction": "1262506865690955776",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 8,
+        "to": 1,
+        "at": "2025-08-18T15:52:33.007Z",
+        "transaction": "1263197763860975616",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 6,
+        "at": "2025-08-19T01:31:43.111Z",
+        "transaction": "1263342666192523264",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12501",
+      "name": "Matthew Golden",
+      "pickNo": 70,
+      "slot": 3,
+      "selectedByRoster": 6,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:7:6",
+    "season": "2025",
+    "round": 7,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 8,
+        "at": "2025-08-16T19:55:19.705Z",
+        "transaction": "1262506865690955776",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 8,
+        "to": 12,
+        "at": "2025-08-20T05:55:52.327Z",
+        "transaction": "1263770958544506880",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12517",
+      "name": "Colston Loveland",
+      "pickNo": 75,
+      "slot": 3,
+      "selectedByRoster": 12,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 12,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:9:6",
+    "season": "2025",
+    "round": 9,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 8,
+        "at": "2025-08-16T19:55:19.705Z",
+        "transaction": "1262506865690955776",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "9484",
+      "name": "Tucker Kraft",
+      "pickNo": 99,
+      "slot": 3,
+      "selectedByRoster": 8,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 8,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:20:8",
+    "season": "2025",
+    "round": 20,
+    "originalOwner": 8,
+    "transfers": [
+      {
+        "from": 8,
+        "to": 6,
+        "at": "2025-08-16T19:55:19.705Z",
+        "transaction": "1262506865690955776",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12486",
+      "name": "Dillon Gabriel",
+      "pickNo": 239,
+      "slot": 2,
+      "selectedByRoster": 6,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:4:8",
+    "season": "2025",
+    "round": 4,
+    "originalOwner": 8,
+    "transfers": [
+      {
+        "from": 8,
+        "to": 6,
+        "at": "2025-08-16T19:55:19.705Z",
+        "transaction": "1262506865690955776",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 6,
+        "to": 1,
+        "at": "2025-08-17T18:03:07.783Z",
+        "transaction": "1262864895402053632",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "10229",
+      "name": "Rashee Rice",
+      "pickNo": 47,
+      "slot": 2,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:7:8",
+    "season": "2025",
+    "round": 7,
+    "originalOwner": 8,
+    "transfers": [
+      {
+        "from": 8,
+        "to": 6,
+        "at": "2025-08-16T19:55:19.705Z",
+        "transaction": "1262506865690955776",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 6,
+        "to": 1,
+        "at": "2025-08-19T01:31:43.111Z",
+        "transaction": "1263342666192523264",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "8148",
+      "name": "Jameson Williams",
+      "pickNo": 74,
+      "slot": 2,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:4:1",
+    "season": "2025",
+    "round": 4,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 12,
+        "at": "2025-08-17T00:58:20.356Z",
+        "transaction": "1262575087341551616",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11560",
+      "name": "Caleb Williams",
+      "pickNo": 39,
+      "slot": 10,
+      "selectedByRoster": 12,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 12,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:8:1",
+    "season": "2025",
+    "round": 8,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 12,
+        "at": "2025-08-17T00:58:20.356Z",
+        "transaction": "1262575087341551616",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 12,
+        "to": 6,
+        "at": "2025-08-17T23:24:22.061Z",
+        "transaction": "1262943743061807104",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12508",
+      "name": "Jaxson Dart",
+      "pickNo": 87,
+      "slot": 10,
+      "selectedByRoster": 6,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2026:3:1",
+    "season": "2026",
+    "round": 3,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 12,
+        "at": "2025-08-17T00:58:20.356Z",
+        "transaction": "1262575087341551616",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 12,
+        "to": 2,
+        "at": "2025-11-18T04:09:52.024Z",
+        "transaction": "1296360546240598016",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12457",
+      "name": "Jaydon Blue",
+      "pickNo": 30,
+      "slot": 6,
+      "selectedByRoster": 2,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 2,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2025:4:12",
+    "season": "2025",
+    "round": 4,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 1,
+        "at": "2025-08-17T00:58:20.356Z",
+        "transaction": "1262575087341551616",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 10,
+        "at": "2025-08-17T16:40:37.634Z",
+        "transaction": "1262828577586434048",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11563",
+      "name": "Bo Nix",
+      "pickNo": 44,
+      "slot": 5,
+      "selectedByRoster": 10,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 10,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:7:12",
+    "season": "2025",
+    "round": 7,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 1,
+        "at": "2025-08-17T00:58:20.356Z",
+        "transaction": "1262575087341551616",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 10,
+        "at": "2025-08-17T16:40:37.634Z",
+        "transaction": "1262828577586434048",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "5844",
+      "name": "T.J. Hockenson",
+      "pickNo": 77,
+      "slot": 5,
+      "selectedByRoster": 10,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 10,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2026:2:12",
+    "season": "2026",
+    "round": 2,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 1,
+        "at": "2025-08-17T00:58:20.356Z",
+        "transaction": "1262575087341551616",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 9,
+        "at": "2025-10-15T03:03:12.583Z",
+        "transaction": "1283712015843483648",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "13268",
+      "name": "Elijah Sarratt",
+      "pickNo": 20,
+      "slot": 8,
+      "selectedByRoster": 9,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 9,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2025:9:1",
+    "season": "2025",
+    "round": 9,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 10,
+        "at": "2025-08-17T16:40:37.634Z",
+        "transaction": "1262828577586434048",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "5967",
+      "name": "Tony Pollard",
+      "pickNo": 106,
+      "slot": 10,
+      "selectedByRoster": 10,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 10,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:4:10",
+    "season": "2025",
+    "round": 4,
+    "originalOwner": 10,
+    "transfers": [
+      {
+        "from": 10,
+        "to": 1,
+        "at": "2025-08-17T16:40:37.634Z",
+        "transaction": "1262828577586434048",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12522",
+      "name": "Cam Ward",
+      "pickNo": 48,
+      "slot": 1,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:5:10",
+    "season": "2025",
+    "round": 5,
+    "originalOwner": 10,
+    "transfers": [
+      {
+        "from": 10,
+        "to": 1,
+        "at": "2025-08-17T16:40:37.634Z",
+        "transaction": "1262828577586434048",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12518",
+      "name": "Tyler Warren",
+      "pickNo": 49,
+      "slot": 1,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:7:10",
+    "season": "2025",
+    "round": 7,
+    "originalOwner": 10,
+    "transfers": [
+      {
+        "from": 10,
+        "to": 1,
+        "at": "2025-08-17T16:40:37.634Z",
+        "transaction": "1262828577586434048",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 7,
+        "at": "2025-08-18T15:11:33.352Z",
+        "transaction": "1263186674536427520",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11638",
+      "name": "Ricky Pearsall",
+      "pickNo": 73,
+      "slot": 1,
+      "selectedByRoster": 7,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 7,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:8:10",
+    "season": "2025",
+    "round": 8,
+    "originalOwner": 10,
+    "transfers": [
+      {
+        "from": 10,
+        "to": 1,
+        "at": "2025-08-17T16:40:37.634Z",
+        "transaction": "1262828577586434048",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 4,
+        "at": "2025-08-18T13:26:09.944Z",
+        "transaction": "1263052453864022016",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "6783",
+      "name": "Jerry Jeudy",
+      "pickNo": 96,
+      "slot": 1,
+      "selectedByRoster": 4,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 4,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:13:1",
+    "season": "2025",
+    "round": 13,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 6,
+        "at": "2025-08-17T18:03:07.783Z",
+        "transaction": "1262864895402053632",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 6,
+        "to": 12,
+        "at": "2025-08-17T23:24:22.061Z",
+        "transaction": "1262943743061807104",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 12,
+        "to": 1,
+        "at": "2025-08-22T01:20:23.256Z",
+        "transaction": "1264427145636102145",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11576",
+      "name": "Braelon Allen",
+      "pickNo": 154,
+      "slot": 10,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:10:6",
+    "season": "2025",
+    "round": 10,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 1,
+        "at": "2025-08-17T18:03:07.783Z",
+        "transaction": "1262864895402053632",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 7,
+        "at": "2025-08-18T15:11:33.352Z",
+        "transaction": "1263186674536427520",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "4943",
+      "name": "Sam Darnold",
+      "pickNo": 118,
+      "slot": 3,
+      "selectedByRoster": 7,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 7,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:12:12",
+    "season": "2025",
+    "round": 12,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 6,
+        "at": "2025-08-17T23:24:22.061Z",
+        "transaction": "1262943743061807104",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "at": "2025-08-21T19:31:13.428Z",
+        "transaction": "1264338697201913856",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "6819",
+      "name": "Michael Pittman Jr.",
+      "pickNo": 140,
+      "slot": 5,
+      "selectedByRoster": 7,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 7,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:13:12",
+    "season": "2025",
+    "round": 13,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 6,
+        "at": "2025-08-17T23:24:22.061Z",
+        "transaction": "1262943743061807104",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12487",
+      "name": "Terrance Ferguson",
+      "pickNo": 149,
+      "slot": 5,
+      "selectedByRoster": 6,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:5:12",
+    "season": "2025",
+    "round": 5,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 6,
+        "at": "2025-08-17T23:24:22.061Z",
+        "transaction": "1262943743061807104",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12489",
+      "name": "RJ Harvey",
+      "pickNo": 53,
+      "slot": 5,
+      "selectedByRoster": 6,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:13:6",
+    "season": "2025",
+    "round": 13,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 12,
+        "at": "2025-08-17T23:24:22.061Z",
+        "transaction": "1262943743061807104",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 12,
+        "to": 1,
+        "at": "2025-08-22T01:20:23.256Z",
+        "transaction": "1264427145636102145",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11651",
+      "name": "Isaac Guerendo",
+      "pickNo": 147,
+      "slot": 3,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:5:6",
+    "season": "2025",
+    "round": 5,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 12,
+        "at": "2025-08-17T23:24:22.061Z",
+        "transaction": "1262943743061807104",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "8155",
+      "name": "Breece Hall",
+      "pickNo": 51,
+      "slot": 3,
+      "selectedByRoster": 12,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 12,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:8:6",
+    "season": "2025",
+    "round": 8,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 12,
+        "at": "2025-08-17T23:24:22.061Z",
+        "transaction": "1262943743061807104",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 12,
+        "to": 8,
+        "at": "2025-08-20T05:55:52.327Z",
+        "transaction": "1263770958544506880",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "7526",
+      "name": "Jaylen Waddle",
+      "pickNo": 94,
+      "slot": 3,
+      "selectedByRoster": 8,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 8,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:6:1",
+    "season": "2025",
+    "round": 6,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 4,
+        "at": "2025-08-18T13:26:09.944Z",
+        "transaction": "1263052453864022016",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "6804",
+      "name": "Jordan Love",
+      "pickNo": 63,
+      "slot": 10,
+      "selectedByRoster": 4,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 4,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:6:4",
+    "season": "2025",
+    "round": 6,
+    "originalOwner": 4,
+    "transfers": [
+      {
+        "from": 4,
+        "to": 1,
+        "at": "2025-08-18T13:26:09.944Z",
+        "transaction": "1263052453864022016",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 8,
+        "at": "2025-08-18T15:52:33.007Z",
+        "transaction": "1263197763860975616",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11624",
+      "name": "Xavier Worthy",
+      "pickNo": 65,
+      "slot": 8,
+      "selectedByRoster": 8,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 8,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:8:4",
+    "season": "2025",
+    "round": 8,
+    "originalOwner": 4,
+    "transfers": [
+      {
+        "from": 4,
+        "to": 1,
+        "at": "2025-08-18T13:26:09.944Z",
+        "transaction": "1263052453864022016",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 7,
+        "at": "2025-08-18T15:11:33.352Z",
+        "transaction": "1263186674536427520",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "2216",
+      "name": "Mike Evans",
+      "pickNo": 89,
+      "slot": 8,
+      "selectedByRoster": 7,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 7,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:7:7",
+    "season": "2025",
+    "round": 7,
+    "originalOwner": 7,
+    "transfers": [
+      {
+        "from": 7,
+        "to": 1,
+        "at": "2025-08-18T15:11:33.352Z",
+        "transaction": "1263186674536427520",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "9756",
+      "name": "Jordan Addison",
+      "pickNo": 83,
+      "slot": 11,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:8:7",
+    "season": "2025",
+    "round": 8,
+    "originalOwner": 7,
+    "transfers": [
+      {
+        "from": 7,
+        "to": 1,
+        "at": "2025-08-18T15:11:33.352Z",
+        "transaction": "1263186674536427520",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12484",
+      "name": "Jayden Higgins",
+      "pickNo": 86,
+      "slot": 11,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:9:7",
+    "season": "2025",
+    "round": 9,
+    "originalOwner": 7,
+    "transfers": [
+      {
+        "from": 7,
+        "to": 1,
+        "at": "2025-08-18T15:11:33.352Z",
+        "transaction": "1263186674536427520",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 8,
+        "at": "2025-08-18T15:52:33.007Z",
+        "transaction": "1263197763860975616",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12519",
+      "name": "Luther Burden III",
+      "pickNo": 107,
+      "slot": 11,
+      "selectedByRoster": 8,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 8,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:9:8",
+    "season": "2025",
+    "round": 9,
+    "originalOwner": 8,
+    "transfers": [
+      {
+        "from": 8,
+        "to": 1,
+        "at": "2025-08-18T15:52:33.007Z",
+        "transaction": "1263197763860975616",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11589",
+      "name": "Trey Benson",
+      "pickNo": 98,
+      "slot": 2,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:10:1",
+    "season": "2025",
+    "round": 10,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 6,
+        "at": "2025-08-19T01:31:43.111Z",
+        "transaction": "1263342666192523264",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11637",
+      "name": "Keon Coleman",
+      "pickNo": 111,
+      "slot": 10,
+      "selectedByRoster": 6,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:9:12",
+    "season": "2025",
+    "round": 9,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 8,
+        "at": "2025-08-20T05:55:52.327Z",
+        "transaction": "1263770958544506880",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "9753",
+      "name": "Zach Charbonnet",
+      "pickNo": 101,
+      "slot": 5,
+      "selectedByRoster": 8,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 8,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:14:12",
+    "season": "2025",
+    "round": 14,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 5,
+        "at": "2025-08-21T15:33:47.539Z",
+        "transaction": "1264280229120065536",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11626",
+      "name": "Xavier Legette",
+      "pickNo": 164,
+      "slot": 5,
+      "selectedByRoster": 5,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 5,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:15:12",
+    "season": "2025",
+    "round": 15,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 5,
+        "at": "2025-08-21T15:33:47.539Z",
+        "transaction": "1264280229120065536",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11618",
+      "name": "Jalen McMillan",
+      "pickNo": 173,
+      "slot": 5,
+      "selectedByRoster": 5,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 5,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:11:5",
+    "season": "2025",
+    "round": 11,
+    "originalOwner": 5,
+    "transfers": [
+      {
+        "from": 5,
+        "to": 12,
+        "at": "2025-08-21T15:33:47.539Z",
+        "transaction": "1264280229120065536",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "6803",
+      "name": "Brandon Aiyuk",
+      "pickNo": 126,
+      "slot": 6,
+      "selectedByRoster": 12,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 12,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:20:6",
+    "season": "2025",
+    "round": 20,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 7,
+        "at": "2025-08-21T19:31:13.428Z",
+        "transaction": "1264338697201913856",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "2309",
+      "name": "Amari Cooper",
+      "pickNo": 238,
+      "slot": 3,
+      "selectedByRoster": 7,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 7,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2026:2:6",
+    "season": "2026",
+    "round": 2,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 7,
+        "at": "2025-08-21T19:31:13.428Z",
+        "transaction": "1264338697201913856",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "13293",
+      "name": "Ja'Kobi Lane",
+      "pickNo": 14,
+      "slot": 2,
+      "selectedByRoster": 7,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 7,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2025:11:7",
+    "season": "2025",
+    "round": 11,
+    "originalOwner": 7,
+    "transfers": [
+      {
+        "from": 7,
+        "to": 6,
+        "at": "2025-08-21T19:31:13.428Z",
+        "transaction": "1264338697201913856",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12547",
+      "name": "Kyle Williams",
+      "pickNo": 131,
+      "slot": 11,
+      "selectedByRoster": 6,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:22:7",
+    "season": "2025",
+    "round": 22,
+    "originalOwner": 7,
+    "transfers": [
+      {
+        "from": 7,
+        "to": 6,
+        "at": "2025-08-21T19:31:13.428Z",
+        "transaction": "1264338697201913856",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "10226",
+      "name": "Andrei Iosivas",
+      "pickNo": 254,
+      "slot": 11,
+      "selectedByRoster": 6,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:15:1",
+    "season": "2025",
+    "round": 15,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 12,
+        "at": "2025-08-22T01:20:23.256Z",
+        "transaction": "1264427145636102145",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "8259",
+      "name": "Cameron Dicker",
+      "pickNo": 178,
+      "slot": 10,
+      "selectedByRoster": 12,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 12,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:16:1",
+    "season": "2025",
+    "round": 16,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 12,
+        "at": "2025-08-22T01:20:23.256Z",
+        "transaction": "1264427145636102145",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "SF",
+      "name": "San Francisco 49ers",
+      "pickNo": 183,
+      "slot": 10,
+      "selectedByRoster": 12,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 12,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:17:1",
+    "season": "2025",
+    "round": 17,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 12,
+        "at": "2025-08-22T01:20:23.256Z",
+        "transaction": "1264427145636102145",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "BUF",
+      "name": "Buffalo Bills",
+      "pickNo": 202,
+      "slot": 10,
+      "selectedByRoster": 12,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 12,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:18:1",
+    "season": "2025",
+    "round": 18,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 12,
+        "at": "2025-08-22T01:20:23.256Z",
+        "transaction": "1264427145636102145",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "1234",
+      "name": "Russell Wilson",
+      "pickNo": 207,
+      "slot": 10,
+      "selectedByRoster": 12,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 12,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:19:1",
+    "season": "2025",
+    "round": 19,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 11,
+        "at": "2025-08-23T15:56:40.496Z",
+        "transaction": "1265010750615736320",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12505",
+      "name": "Jalen Royals",
+      "pickNo": 226,
+      "slot": 10,
+      "selectedByRoster": 11,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 11,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:20:1",
+    "season": "2025",
+    "round": 20,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 11,
+        "at": "2025-08-23T15:56:40.496Z",
+        "transaction": "1265010750615736320",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "LAR",
+      "name": "Los Angeles Rams",
+      "pickNo": 231,
+      "slot": 10,
+      "selectedByRoster": 11,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 11,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:21:1",
+    "season": "2025",
+    "round": 21,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 11,
+        "at": "2025-08-23T15:56:40.496Z",
+        "transaction": "1265010750615736320",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12543",
+      "name": "Tahj Brooks",
+      "pickNo": 250,
+      "slot": 10,
+      "selectedByRoster": 11,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 11,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:15:11",
+    "season": "2025",
+    "round": 15,
+    "originalOwner": 11,
+    "transfers": [
+      {
+        "from": 11,
+        "to": 1,
+        "at": "2025-08-23T15:56:40.496Z",
+        "transaction": "1265010750615736320",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12499",
+      "name": "Elic Ayomanor",
+      "pickNo": 175,
+      "slot": 7,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:22:11",
+    "season": "2025",
+    "round": 22,
+    "originalOwner": 11,
+    "transfers": [
+      {
+        "from": 11,
+        "to": 1,
+        "at": "2025-08-23T15:56:40.496Z",
+        "transaction": "1265010750615736320",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "10219",
+      "name": "Chris Rodriguez Jr.",
+      "pickNo": 258,
+      "slot": 7,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:23:11",
+    "season": "2025",
+    "round": 23,
+    "originalOwner": 11,
+    "transfers": [
+      {
+        "from": 11,
+        "to": 1,
+        "at": "2025-08-23T15:56:40.496Z",
+        "transaction": "1265010750615736320",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 1,
+        "to": 9,
+        "at": "2025-08-26T18:57:06.294Z",
+        "transaction": "1266141249048432640",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12500",
+      "name": "Quinn Ewers",
+      "pickNo": 271,
+      "slot": 7,
+      "selectedByRoster": 9,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 9,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:20:10",
+    "season": "2025",
+    "round": 20,
+    "originalOwner": 10,
+    "transfers": [
+      {
+        "from": 10,
+        "to": 6,
+        "at": "2025-08-25T23:49:33.090Z",
+        "transaction": "1265851339011801088",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11610",
+      "name": "Malik Washington",
+      "pickNo": 240,
+      "slot": 1,
+      "selectedByRoster": 6,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:21:6",
+    "season": "2025",
+    "round": 21,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 10,
+        "at": "2025-08-25T23:49:33.090Z",
+        "transaction": "1265851339011801088",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "7562",
+      "name": "Tutu Atwell",
+      "pickNo": 243,
+      "slot": 3,
+      "selectedByRoster": 10,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 10,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:23:1",
+    "season": "2025",
+    "round": 23,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 9,
+        "at": "2025-08-26T18:57:06.294Z",
+        "transaction": "1266141249048432640",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "7828",
+      "name": "Noah Gray",
+      "pickNo": 274,
+      "slot": 10,
+      "selectedByRoster": 9,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 9,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2025:22:9",
+    "season": "2025",
+    "round": 22,
+    "originalOwner": 9,
+    "transfers": [
+      {
+        "from": 9,
+        "to": 1,
+        "at": "2025-08-26T18:57:06.294Z",
+        "transaction": "1266141249048432640",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "11562",
+      "name": "Spencer Rattler",
+      "pickNo": 261,
+      "slot": 4,
+      "selectedByRoster": 1,
+      "draftId": "1258178786613006336"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Last observed transaction"
+  },
+  {
+    "id": "2026:2:9",
+    "season": "2026",
+    "round": 2,
+    "originalOwner": 9,
+    "transfers": [
+      {
+        "from": 9,
+        "to": 6,
+        "at": "2025-10-10T16:25:42.197Z",
+        "transaction": "1282143230330146816",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "13272",
+      "name": "Carson Beck",
+      "pickNo": 15,
+      "slot": 3,
+      "selectedByRoster": 6,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2026:2:5",
+    "season": "2026",
+    "round": 2,
+    "originalOwner": 5,
+    "transfers": [
+      {
+        "from": 5,
+        "to": 6,
+        "at": "2025-10-14T16:16:33.076Z",
+        "transaction": "1283490043805040640",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": {
+      "playerId": "12502",
+      "name": "Gunnar Helm",
+      "pickNo": 16,
+      "slot": 4,
+      "selectedByRoster": 6,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2028:3:5",
+    "season": "2028",
+    "round": 3,
+    "originalOwner": 5,
+    "transfers": [
+      {
+        "from": 5,
+        "to": 6,
+        "at": "2025-10-14T16:16:33.076Z",
+        "transaction": "1283490043805040640",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:2:1",
+    "season": "2027",
+    "round": 2,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 9,
+        "at": "2025-10-15T03:03:12.583Z",
+        "transaction": "1283712015843483648",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 9,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:1:9",
+    "season": "2027",
+    "round": 1,
+    "originalOwner": 9,
+    "transfers": [
+      {
+        "from": 9,
+        "to": 1,
+        "at": "2025-10-15T03:03:12.583Z",
+        "transaction": "1283712015843483648",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2026:1:12",
+    "season": "2026",
+    "round": 1,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 2,
+        "at": "2025-11-18T04:09:52.024Z",
+        "transaction": "1296360546240598016",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 2,
+        "to": 6,
+        "at": "2026-08-09T02:28:21.183Z",
+        "transaction": "1392005462769016832",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": {
+      "playerId": "13298",
+      "name": "KC Concepcion Jr.",
+      "pickNo": 8,
+      "slot": 8,
+      "selectedByRoster": 6,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2026:3:12",
+    "season": "2026",
+    "round": 3,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 2,
+        "at": "2025-11-18T04:09:52.024Z",
+        "transaction": "1296360546240598016",
+        "league": "1258178785254047744"
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "at": "2026-08-07T22:29:46.638Z",
+        "transaction": "1391581788911964160",
+        "league": "1326664980761686016"
+      },
+      {
+        "from": 1,
+        "to": 8,
+        "at": "2026-08-10T03:21:11.516Z",
+        "transaction": "1392381010066296832",
+        "league": "1326664980761686016"
+      },
+      {
+        "from": 8,
+        "to": 1,
+        "at": "2026-08-10T14:14:45.875Z",
+        "transaction": "1392430062292172800",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": {
+      "playerId": "13413",
+      "name": "Cyrus Allen",
+      "pickNo": 32,
+      "slot": 8,
+      "selectedByRoster": 1,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:1:12",
+    "season": "2027",
+    "round": 1,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 2,
+        "at": "2025-11-18T04:09:52.024Z",
+        "transaction": "1296360546240598016",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 2,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:2:12",
+    "season": "2027",
+    "round": 2,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 2,
+        "at": "2025-11-18T04:09:52.024Z",
+        "transaction": "1296360546240598016",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 2,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:3:12",
+    "season": "2027",
+    "round": 3,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 2,
+        "at": "2025-11-18T04:09:52.024Z",
+        "transaction": "1296360546240598016",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 2,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2028:1:12",
+    "season": "2028",
+    "round": 1,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 2,
+        "at": "2025-11-18T04:09:52.024Z",
+        "transaction": "1296360546240598016",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 2,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2028:2:12",
+    "season": "2028",
+    "round": 2,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 2,
+        "at": "2025-11-18T04:09:52.024Z",
+        "transaction": "1296360546240598016",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 2,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2028:3:12",
+    "season": "2028",
+    "round": 3,
+    "originalOwner": 12,
+    "transfers": [
+      {
+        "from": 12,
+        "to": 2,
+        "at": "2025-11-18T04:09:52.024Z",
+        "transaction": "1296360546240598016",
+        "league": "1258178785254047744"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 2,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2026:2:2",
+    "season": "2026",
+    "round": 2,
+    "originalOwner": 2,
+    "transfers": [
+      {
+        "from": 2,
+        "to": 1,
+        "at": "2026-08-07T22:29:46.638Z",
+        "transaction": "1391581788911964160",
+        "league": "1326664980761686016"
+      },
+      {
+        "from": 1,
+        "to": 8,
+        "at": "2026-08-10T03:21:11.516Z",
+        "transaction": "1392381010066296832",
+        "league": "1326664980761686016"
+      },
+      {
+        "from": 8,
+        "to": 1,
+        "at": "2026-08-10T14:14:45.875Z",
+        "transaction": "1392430062292172800",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": {
+      "playerId": "13288",
+      "name": "Nicholas Singleton",
+      "pickNo": 22,
+      "slot": 10,
+      "selectedByRoster": 1,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2026:1:3",
+    "season": "2026",
+    "round": 1,
+    "originalOwner": 3,
+    "transfers": [
+      {
+        "from": 9,
+        "to": 7,
+        "at": "2026-08-09T02:06:30.413Z",
+        "transaction": "1391730359195951104",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": {
+      "playerId": "13286",
+      "name": "Jadarian Price",
+      "pickNo": 5,
+      "slot": 5,
+      "selectedByRoster": 7,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 7,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2026:1:2",
+    "season": "2026",
+    "round": 1,
+    "originalOwner": 2,
+    "transfers": [
+      {
+        "from": 2,
+        "to": 6,
+        "at": "2026-08-09T02:28:21.183Z",
+        "transaction": "1392005462769016832",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": {
+      "playerId": "13301",
+      "name": "Antonio Williams",
+      "pickNo": 10,
+      "slot": 10,
+      "selectedByRoster": 6,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:2:2",
+    "season": "2027",
+    "round": 2,
+    "originalOwner": 2,
+    "transfers": [
+      {
+        "from": 2,
+        "to": 6,
+        "at": "2026-08-09T02:28:21.183Z",
+        "transaction": "1392005462769016832",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2026:1:7",
+    "season": "2026",
+    "round": 1,
+    "originalOwner": 7,
+    "transfers": [
+      {
+        "from": 7,
+        "to": 8,
+        "at": "2026-08-10T02:59:31.486Z",
+        "transaction": "1392375701327343616",
+        "league": "1326664980761686016"
+      },
+      {
+        "from": 8,
+        "to": 1,
+        "at": "2026-08-10T03:21:11.516Z",
+        "transaction": "1392381010066296832",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": {
+      "playerId": "13417",
+      "name": "De'Zhaun Stribling",
+      "pickNo": 12,
+      "slot": 12,
+      "selectedByRoster": 1,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:2:7",
+    "season": "2027",
+    "round": 2,
+    "originalOwner": 7,
+    "transfers": [
+      {
+        "from": 7,
+        "to": 8,
+        "at": "2026-08-10T02:59:31.486Z",
+        "transaction": "1392375701327343616",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 8,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2026:1:8",
+    "season": "2026",
+    "round": 1,
+    "originalOwner": 8,
+    "transfers": [
+      {
+        "from": 8,
+        "to": 7,
+        "at": "2026-08-10T02:59:31.486Z",
+        "transaction": "1392375701327343616",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": {
+      "playerId": "13330",
+      "name": "Kenyon Sadiq",
+      "pickNo": 7,
+      "slot": 7,
+      "selectedByRoster": 7,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 7,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2026:3:7",
+    "season": "2026",
+    "round": 3,
+    "originalOwner": 7,
+    "transfers": [
+      {
+        "from": 7,
+        "to": 6,
+        "at": "2026-08-10T16:11:37.151Z",
+        "transaction": "1392377508669722624",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": {
+      "playerId": "MIN",
+      "name": "Minnesota Vikings",
+      "pickNo": 36,
+      "slot": 12,
+      "selectedByRoster": 6,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2028:1:1",
+    "season": "2028",
+    "round": 1,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 8,
+        "at": "2026-08-10T03:21:11.516Z",
+        "transaction": "1392381010066296832",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 8,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2026:2:8",
+    "season": "2026",
+    "round": 2,
+    "originalOwner": 8,
+    "transfers": [
+      {
+        "from": 8,
+        "to": 1,
+        "at": "2026-08-10T03:21:11.516Z",
+        "transaction": "1392381010066296832",
+        "league": "1326664980761686016"
+      },
+      {
+        "from": 1,
+        "to": 8,
+        "at": "2026-08-10T14:14:45.875Z",
+        "transaction": "1392430062292172800",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": {
+      "playerId": "13274",
+      "name": "Germie Bernard",
+      "pickNo": 19,
+      "slot": 7,
+      "selectedByRoster": 8,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 8,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:1:1",
+    "season": "2027",
+    "round": 1,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 4,
+        "at": "2026-08-10T04:27:37.532Z",
+        "transaction": "1392396028912599040",
+        "league": "1326664980761686016"
+      },
+      {
+        "from": 4,
+        "to": 1,
+        "at": "2026-10-20T01:20:30.328Z",
+        "transaction": "1418080255314231296",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2026:2:4",
+    "season": "2026",
+    "round": 2,
+    "originalOwner": 4,
+    "transfers": [
+      {
+        "from": 4,
+        "to": 1,
+        "at": "2026-08-10T04:27:37.532Z",
+        "transaction": "1392396028912599040",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": {
+      "playerId": "13346",
+      "name": "Denzel Boston",
+      "pickNo": 13,
+      "slot": 1,
+      "selectedByRoster": 1,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:2:4",
+    "season": "2027",
+    "round": 2,
+    "originalOwner": 4,
+    "transfers": [
+      {
+        "from": 4,
+        "to": 1,
+        "at": "2026-08-10T04:27:37.532Z",
+        "transaction": "1392396028912599040",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2026:2:7",
+    "season": "2026",
+    "round": 2,
+    "originalOwner": 7,
+    "transfers": [
+      {
+        "from": 7,
+        "to": 8,
+        "at": "2026-08-10T14:13:31.604Z",
+        "transaction": "1392508185499156480",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": {
+      "playerId": "13337",
+      "name": "Emmett Johnson",
+      "pickNo": 24,
+      "slot": 12,
+      "selectedByRoster": 8,
+      "draftId": "1326664980774273024"
+    },
+    "issues": [],
+    "lastKnownOwner": 8,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2028:2:1",
+    "season": "2028",
+    "round": 2,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 5,
+        "at": "2026-10-01T16:53:03.365Z",
+        "transaction": "1411425316747931648",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 5,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:3:6",
+    "season": "2027",
+    "round": 3,
+    "originalOwner": 6,
+    "transfers": [
+      {
+        "from": 6,
+        "to": 5,
+        "at": "2026-10-19T00:26:40.190Z",
+        "transaction": "1417695525527977984",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 5,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2028:3:1",
+    "season": "2028",
+    "round": 3,
+    "originalOwner": 1,
+    "transfers": [
+      {
+        "from": 1,
+        "to": 4,
+        "at": "2026-10-20T01:20:30.328Z",
+        "transaction": "1418080255314231296",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 4,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2028:2:4",
+    "season": "2028",
+    "round": 2,
+    "originalOwner": 4,
+    "transfers": [
+      {
+        "from": 4,
+        "to": 1,
+        "at": "2026-10-20T01:20:30.328Z",
+        "transaction": "1418080255314231296",
+        "league": "1326664980761686016"
+      },
+      {
+        "from": 1,
+        "to": 10,
+        "at": "2026-11-24T04:05:23.031Z",
+        "transaction": "1430805469441556480",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 10,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:1:4",
+    "season": "2027",
+    "round": 1,
+    "originalOwner": 4,
+    "transfers": [
+      {
+        "from": 4,
+        "to": 6,
+        "at": "2026-11-24T01:46:27.135Z",
+        "transaction": "1430767905208795136",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 6,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:1:10",
+    "season": "2027",
+    "round": 1,
+    "originalOwner": 10,
+    "transfers": [
+      {
+        "from": 10,
+        "to": 1,
+        "at": "2026-11-24T03:19:08.608Z",
+        "transaction": "1430786212389474304",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2027:2:10",
+    "season": "2027",
+    "round": 2,
+    "originalOwner": 10,
+    "transfers": [
+      {
+        "from": 10,
+        "to": 1,
+        "at": "2026-11-24T03:19:08.608Z",
+        "transaction": "1430786212389474304",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Latest league traded_picks"
+  },
+  {
+    "id": "2028:1:10",
+    "season": "2028",
+    "round": 1,
+    "originalOwner": 10,
+    "transfers": [
+      {
+        "from": 10,
+        "to": 1,
+        "at": "2026-11-24T03:19:08.608Z",
+        "transaction": "1430786212389474304",
+        "league": "1326664980761686016"
+      }
+    ],
+    "selection": null,
+    "issues": [],
+    "lastKnownOwner": 1,
+    "currentSource": "Latest league traded_picks"
+  }
+]

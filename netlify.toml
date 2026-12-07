@@ -1,0 +1,19 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    X-Frame-Options = "DENY"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://sleepercdn.com; connect-src 'self'; frame-ancestors 'none'"
+
+# No catch-all rewrite: /api and /public must reach the authenticated server.
+# Set APP_ORIGIN and NEXUS_BOOTSTRAP_HASH through scoped Functions secrets.
+# @netlify/database provisions durable account/scenario storage at deploy time.

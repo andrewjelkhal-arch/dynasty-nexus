@@ -1,0 +1,25 @@
+{
+  "requests": [
+    "http://127.0.0.1:4173/",
+    "http://127.0.0.1:4173/assets/index-C_-OQBMj.js",
+    "http://127.0.0.1:4173/assets/index-DvV3do6E.css",
+    "http://127.0.0.1:4173/api/auth/me",
+    "http://127.0.0.1:4173/api/auth/login",
+    "http://127.0.0.1:4173/api/snapshot",
+    "http://127.0.0.1:4173/api/model?season=2026",
+    "http://127.0.0.1:4173/api/model?season=2026",
+    "http://127.0.0.1:4173/api/simulate",
+    "http://127.0.0.1:4173/api/trade",
+    "http://127.0.0.1:4173/api/draft",
+    "http://127.0.0.1:4173/api/provenance",
+    "http://127.0.0.1:4173/api/settings",
+    "http://127.0.0.1:4173/api/scenarios",
+    "http://127.0.0.1:4173/api/prompt",
+    "http://127.0.0.1:4173/api/settings?season=2026",
+    "http://127.0.0.1:4173/api/provenance",
+    "http://127.0.0.1:4173/api/admin/members"
+  ],
+  "errors": [],
+  "llmCalls": 0,
+  "ktcCalls": 0
+}

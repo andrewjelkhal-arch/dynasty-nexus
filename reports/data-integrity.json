@@ -1,0 +1,40 @@
+{
+  "updatedAt": "2026-12-07T06:05:31.290Z",
+  "contentHash": "a256938acd0ecfe71b7b64a42b3fad602cfd6b619837dbf7bfd0dc87021c0df3",
+  "completedTeamWeeks": 348,
+  "starterTotalDifferences": [],
+  "seasonTotalDifferences": [
+    {
+      "season": "2025",
+      "roster": 2,
+      "weeklySumPF": 1630,
+      "officialRosterPF": 1629.99,
+      "pfDifference": 0.01,
+      "weeklySumPA": 1526.82,
+      "officialRosterPA": 1526.82
+    }
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "leagueId": "1326664980761686016",
+      "completeThrough": 12,
+      "weeklyEndpoints": 18,
+      "transactions": 443,
+      "draftSelections": 36,
+      "owners": 12
+    },
+    {
+      "season": "2025",
+      "leagueId": "1258178785254047744",
+      "completeThrough": 17,
+      "weeklyEndpoints": 18,
+      "transactions": 549,
+      "draftSelections": 276,
+      "owners": 12
+    }
+  ],
+  "sourceCount": 97,
+  "marketValues": 681,
+  "marketAt": "2026-12-07T06:05:31.247Z"
+}

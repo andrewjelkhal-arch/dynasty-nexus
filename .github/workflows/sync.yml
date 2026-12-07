@@ -1,0 +1,47 @@
+name: Refresh verified Sleeper snapshots
+on:
+  workflow_dispatch:
+  schedule:
+    # UTC. Daily year-round; additional half-hour refreshes in broad NFL game windows.
+    # 17:17/47–06:47 UTC covers 09:17–22:47 PST (10:17–23:47 PDT).
+    - cron: "23 12 * * *"
+    - cron: "17,47 0-6,17-23 * 1,9-12 0,1,4,5"
+permissions:
+  contents: read
+concurrency:
+  group: sleeper-sync
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.event.repository.private == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: "24"
+          cache: npm
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: data/cache
+          key: sleeper-cache-${{ github.run_id }}
+          restore-keys: sleeper-cache-
+      - run: npm ci
+      - run: npm run sync
+      - name: Publish only changed, tested source snapshots
+        run: |
+          if git diff --quiet -- data/snapshot.json; then
+            echo "No source content changed. Last good snapshot remains unchanged."
+            exit 0
+          fi
+          npm test
+          npm run report
+          git config user.name "Dynasty Nexus sync"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshot.json data/manifest.json data/market-source.json data/raw data/seasons reports/*.json reports/LEAGUE_FINDINGS.md MEMBER_CHATGPT_PROMPT.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh verified league snapshots"
+          git push
