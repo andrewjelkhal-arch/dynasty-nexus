@@ -9,6 +9,10 @@ let postgres:
 if (cloud) {
   const { getDatabase } = await import("@netlify/database");
   postgres = getDatabase();
+  const poolMax = Number(process.env.NEXUS_DB_POOL_MAX || 10);
+  if (!Number.isInteger(poolMax) || poolMax < 1 || poolMax > 20)
+    throw Error("NEXUS_DB_POOL_MAX must be an integer from 1 to 20");
+  postgres.pool.options.max = poolMax;
   postgres.pool.options.idleTimeoutMillis = 30000;
   postgres.pool.on("error", () =>
     console.error(

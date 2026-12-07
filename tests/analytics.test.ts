@@ -61,6 +61,8 @@ test("source archives retain exact response bytes and safe original large IDs", 
 });
 const current = snapshot.seasons.find((s) => s.league.season === "2026")!,
   previous = snapshot.seasons.find((s) => s.league.season === "2025")!;
+// Immutable observed season state keeps scenario regression tests valid after the live season advances.
+const forecastFixture: Season = JSON.parse(fs.readFileSync('tests/fixtures/2026-through-week12.json','utf8')).season;
 const player = (id: string, pos: string): Player => ({
   player_id: id,
   full_name: id,
@@ -320,7 +322,7 @@ test("seeded random is reproducible", () => {
   );
 });
 test("real 10000-run seed, playoff, bye and title probabilities conserve mass", () => {
-  const a = simulateSeason(current, DEFAULT_RULES, 10000, 2026);
+  const a = simulateSeason(forecastFixture, DEFAULT_RULES, 10000, 2026);
   assert.equal(a.status, "available");
   if (a.status !== "available") return;
   assert.equal(a.rows.length, 12);
@@ -332,17 +334,14 @@ test("real 10000-run seed, playoff, bye and title probabilities conserve mass", 
   assert.ok(Math.abs(a.rows.reduce((a, b) => a + b.playoff, 0) - 7) < 1e-10);
   assert.ok(Math.abs(a.rows.reduce((a, b) => a + b.bye, 0) - 1) < 1e-10);
   assert.ok(Math.abs(a.rows.reduce((a, b) => a + b.title, 0) - 1) < 1e-10);
-  const b = simulateSeason(current, DEFAULT_RULES, 10000, 2026);
+  const b = simulateSeason(forecastFixture, DEFAULT_RULES, 10000, 2026);
   assert.equal(b.status, "available");
   if (b.status === "available") assert.deepEqual(a.rows, b.rows);
-  fs.writeFileSync(
-    "reports/probability-baseline.json",
-    JSON.stringify(a, null, 2),
-  );
+
 });
 test("rolling calibration includes held-out weeks only with actual Brier and baseline", () => {
-  const c = calibration(current);
-  assert.equal(c.n, (completedWeek(current) - 6) * 6);
+  const c = calibration(forecastFixture);
+  assert.equal(c.n, (completedWeek(forecastFixture) - 6) * 6);
   assert.ok(c.brier !== null && c.brier >= 0 && c.brier <= 1);
   assert.equal(c.baselineBrier, 0.25);
   assert.equal(
@@ -351,8 +350,8 @@ test("rolling calibration includes held-out weeks only with actual Brier and bas
   );
 });
 test("forced winner scenario and score swing are tied to real games; invalid opponent rejected", () => {
-  const a = current.weeks[13][0];
-  const m = simulateSeason(current, DEFAULT_RULES, 500, 9, [
+  const a = forecastFixture.weeks[13][0];
+  const m = simulateSeason(forecastFixture, DEFAULT_RULES, 500, 9, [
     { week: 13, matchupId: a.matchup_id!, winner: a.roster_id },
   ]);
   assert.equal(m.status, "available");
@@ -363,13 +362,13 @@ test("forced winner scenario and score swing are tied to real games; invalid opp
     assert.equal(g.a === a.roster_id ? g.pA : 1 - g.pA, 1);
   }
   assert.throws(() =>
-    simulateSeason(current, DEFAULT_RULES, 100, 9, [
+    simulateSeason(forecastFixture, DEFAULT_RULES, 100, 9, [
       { week: 13, matchupId: a.matchup_id!, winner: 99 },
     ]),
   );
 });
 test("divisions/custom median scoring and missing future schedule fail closed", () => {
-  const s = structuredClone(current);
+  const s = structuredClone(forecastFixture);
   s.league.settings.divisions = 2;
   assert.equal(simulateSeason(s).status, "unavailable");
   s.league.settings.divisions = 0;
@@ -393,7 +392,7 @@ test("mathematical record bounds certify first seed and elimination without simu
   assert.equal(b.find((x) => x.id === rows[11].id)!.best, 12);
 });
 test("controlled final-week clinch yields exact 100/0 under validated rules", () => {
-  const s = structuredClone(current);
+  const s = structuredClone(forecastFixture);
   s.league.settings.last_scored_leg = 13;
   s.league.settings.leg = 14;
   s.rosters.forEach((r, i) => {

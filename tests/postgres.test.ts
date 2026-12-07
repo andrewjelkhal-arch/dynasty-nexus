@@ -1,14 +1,19 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import { NetlifyDB } from "@netlify/database-dev";
 test("cloud Postgres migration, auth, settings and atomic invitation redemption", async () => {
-  const instance = new NetlifyDB();
+  const instance = process.env.TEST_POSTGRES_URL ? undefined : new NetlifyDB();
   let close: (() => Promise<void>) | undefined;
   try {
-    process.env.NETLIFY_DB_URL = await instance.start();
-    await instance.applyMigrations("./netlify/database/migrations");
+    process.env.NETLIFY_DB_URL = process.env.TEST_POSTGRES_URL || await instance!.start();
+    // PGlite is a single-session emulator; real PostgreSQL CI tests use the default concurrent pool.
+    if (instance) process.env.NEXUS_DB_POOL_MAX = "1";
     const store = await import("../server/app-store.ts");
     close = store.closeStore;
+    const migration = fs.readFileSync("netlify/database/migrations/20261207060000_member_workspace.sql", "utf8");
+    for (const statement of migration.split(";").filter((s) => s.trim()))
+      await store.db.prepare(statement).run();
     const { addUser, verifyPassword } = await import("../server/auth.ts");
     await store.setSetting("test", { ok: true });
     assert.deepEqual(await store.setting("test", null), { ok: true });
@@ -33,7 +38,8 @@ test("cloud Postgres migration, auth, settings and atomic invitation redemption"
     );
   } finally {
     await close?.();
-    await instance.stop();
+    await instance?.stop();
     delete process.env.NETLIFY_DB_URL;
+    delete process.env.NEXUS_DB_POOL_MAX;
   }
 });

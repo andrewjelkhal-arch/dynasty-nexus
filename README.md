@@ -20,7 +20,7 @@ npm run test:e2e
 npm run report
 ```
 
-Node 24 required. Browser tests require `npx playwright install chromium` and a running local app. In CI, PostgreSQL tests use isolated NetlifyDB instances; auth/private scenarios use SQLite locally and durable PostgreSQL on the prepared Netlify deployment. Never publish `data/` as static assets.
+Node 24 required. Browser tests require `npx playwright install chromium` and a running local app. CI tests concurrent invite redemption against an isolated PostgreSQL 17 service; local tests use the single-session NetlifyDB emulator with a one-connection pool. Auth/private scenarios use SQLite locally and durable PostgreSQL on the prepared Netlify deployment. Never publish `data/` as static assets.
 
 - [Actual source-backed league findings](reports/LEAGUE_FINDINGS.md)
 - [Data provenance](DATA_PROVENANCE.md)

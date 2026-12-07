@@ -28,6 +28,7 @@ test("private access, live scoreboard, all tabs, trade, draft, prompt and respon
   ).toBeVisible();
   await expect(page.locator(".match-card")).toHaveCount(6);
   await expect(page.locator(".score-team")).toHaveCount(12);
+  const observed = await (await page.request.get("/api/snapshot")).json();
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= window.innerWidth + 1,
@@ -47,7 +48,7 @@ test("private access, live scoreboard, all tabs, trade, draft, prompt and respon
   await page
     .getByRole("button", { name: "Download weekly share card" })
     .click();
-  expect((await share).suggestedFilename()).toMatch(/nexus-week-13.png/);
+  expect((await share).suggestedFilename()).toBe(`nexus-week-${observed.state.week}.png`);
   const nav = async (name: string) => {
     await page
       .getByRole("navigation")
