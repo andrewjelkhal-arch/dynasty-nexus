@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T03:24:37.306Z",
-  "contentHash": "79e591117717d2888c8d313121540b4ecad733aa2964eef10671f1ce9fc4c079",
+  "updatedAt": "2026-12-10T14:30:58.802Z",
+  "contentHash": "a9517a5a4ca99943b37aa647c66d9f970b2338884ebae03c4e38769ca3ece66a",
   "completedTeamWeeks": 360,
   "starterTotalDifferences": [],
   "seasonTotalDifferences": [
@@ -20,7 +20,7 @@
       "leagueId": "1326664980761686016",
       "completeThrough": 13,
       "weeklyEndpoints": 18,
-      "transactions": 450,
+      "transactions": 455,
       "draftSelections": 36,
       "owners": 12
     },
@@ -36,5 +36,5 @@
   ],
   "sourceCount": 97,
   "marketValues": 681,
-  "marketAt": "2026-12-10T03:24:37.275Z"
+  "marketAt": "2026-12-10T14:30:58.768Z"
 }
