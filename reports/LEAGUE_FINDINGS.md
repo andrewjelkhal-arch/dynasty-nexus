@@ -1,6 +1,6 @@
 # Verified league findings
 
-Source snapshot: 2026-12-08T02:22:32.572Z; SHA-256 content fingerprint: 44a855a10073f4031099e443014afe62db91f746e22b782605f83444644aee84. These are source observations, not advice.
+Source snapshot: 2026-12-10T03:24:37.306Z; SHA-256 content fingerprint: 79e591117717d2888c8d313121540b4ecad733aa2964eef10671f1ce9fc4c079. These are source observations, not advice.
 
 ## 1. What are the actual rules?
 
@@ -33,10 +33,10 @@ Source: latest /league/1326664980761686016/traded_picks and all observed transac
 
 ## 5. Who leads, and how credible are the odds?
 
-SuckAll’n my GIBBS  (roster 12) has the leading official regular-season record, 9–3–0, with 1501.88 PF. Scoring and odds are different measures. The pre-week historical model uses 10000 draws through week 12; rolling Brier score 0.2429 across 36 held-out matchups versus 0.2500 for 50/50. It is not a calibrated live NFL model and does not use in-progress points.
+SuckAll’n my GIBBS  (roster 12) has the leading official regular-season record, 10–3–0, with 1607.92 PF. Scoring and odds are different measures. The pre-week historical model uses 10000 draws through week 13; rolling Brier score 0.2420 across 42 held-out matchups versus 0.2500 for 50/50. It is not a calibrated live NFL model and does not use in-progress points.
 
 Source: current league /rosters; reproducible model inputs and output in reports/probability-baseline.json.
 
 ## Integrity caveat
 
-All 348 completed team-week submitted-starter totals reconcile to the weekly source. 1 season-total discrepancy is retained: [{"season":"2025","roster":2,"weeklySumPF":1630,"officialRosterPF":1629.99,"pfDifference":0.01,"weeklySumPA":1526.82,"officialRosterPA":1526.82}]. We do not invent a reason for this one-cent source difference. Standings use the official roster PF; audits expose the weekly sum separately. NFL box-score formulas cannot be independently verified without a permitted raw-stat provider.
+All 360 completed team-week submitted-starter totals reconcile to the weekly source. 1 season-total discrepancy is retained: [{"season":"2025","roster":2,"weeklySumPF":1630,"officialRosterPF":1629.99,"pfDifference":0.01,"weeklySumPA":1526.82,"officialRosterPA":1526.82}]. We do not invent a reason for this one-cent source difference. Standings use the official roster PF; audits expose the weekly sum separately. NFL box-score formulas cannot be independently verified without a permitted raw-stat provider.

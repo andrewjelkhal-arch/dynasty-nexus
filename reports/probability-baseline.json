@@ -4,8 +4,8 @@
   "model": "nexus-empirical-team-v1.0.0",
   "n": 10000,
   "seed": 2026,
-  "throughWeek": 12,
-  "calculatedAt": "2026-12-08T02:22:32.572Z",
+  "throughWeek": 13,
+  "calculatedAt": "2026-12-10T03:24:37.306Z",
   "rules": {
     "validated": false,
     "tiebreaker": "wins-pf",
@@ -18,9 +18,9 @@
       "id": 12,
       "name": "SuckAll’n my GIBBS ",
       "seeds": [
-        0.9244,
-        0.0614,
-        0.0142,
+        1,
+        0,
+        0,
         0,
         0,
         0,
@@ -32,41 +32,12 @@
         0
       ],
       "playoff": 1,
-      "bye": 0.9244,
-      "title": 0.2738,
+      "bye": 1,
+      "title": 0.3077,
       "bounds": {
         "id": 12,
         "best": 1,
-        "worst": 5
-      },
-      "clinched": false,
-      "eliminated": false,
-      "clinchedFirst": false
-    },
-    {
-      "id": 2,
-      "name": "junnsayvong",
-      "seeds": [
-        0.0393,
-        0.4662,
-        0.2255,
-        0.0979,
-        0.0925,
-        0.0653,
-        0.0133,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "playoff": 1,
-      "bye": 0.0393,
-      "title": 0.0786,
-      "bounds": {
-        "id": 2,
-        "best": 1,
-        "worst": 9
+        "worst": 1
       },
       "clinched": false,
       "eliminated": false,
@@ -76,26 +47,55 @@
       "id": 4,
       "name": "Daejon Love Fan Club",
       "seeds": [
-        0.0362,
-        0.2646,
-        0.2553,
-        0.2022,
-        0.0778,
-        0.0417,
-        0.0801,
-        0.0372,
-        0.0049,
+        0,
+        0.6324,
+        0.2269,
+        0.1407,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0
       ],
-      "playoff": 0.9579,
-      "bye": 0.0362,
-      "title": 0.1761,
+      "playoff": 1,
+      "bye": 0,
+      "title": 0.2163,
       "bounds": {
         "id": 4,
-        "best": 1,
-        "worst": 11
+        "best": 2,
+        "worst": 6
+      },
+      "clinched": false,
+      "eliminated": false,
+      "clinchedFirst": false
+    },
+    {
+      "id": 2,
+      "name": "junnsayvong",
+      "seeds": [
+        0,
+        0.1804,
+        0.3205,
+        0.259,
+        0.2083,
+        0.0318,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "playoff": 1,
+      "bye": 0,
+      "title": 0.0819,
+      "bounds": {
+        "id": 2,
+        "best": 2,
+        "worst": 6
       },
       "clinched": false,
       "eliminated": false,
@@ -105,26 +105,26 @@
       "id": 11,
       "name": "Swipe Up 4 OnlyFans",
       "seeds": [
-        0.0001,
-        0.1024,
-        0.1047,
-        0.1485,
-        0.2006,
-        0.1271,
-        0.0595,
-        0.1263,
-        0.1009,
-        0.0287,
-        0.0012,
+        0,
+        0.1662,
+        0.2907,
+        0.1953,
+        0.2679,
+        0.0799,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ],
-      "playoff": 0.7429,
-      "bye": 0.0001,
-      "title": 0.06,
+      "playoff": 1,
+      "bye": 0,
+      "title": 0.0815,
       "bounds": {
         "id": 11,
-        "best": 1,
-        "worst": 11
+        "best": 2,
+        "worst": 6
       },
       "clinched": false,
       "eliminated": false,
@@ -135,25 +135,54 @@
       "name": "TheCommissionaryPosition",
       "seeds": [
         0,
-        0.0707,
-        0.1702,
-        0.1898,
-        0.2422,
-        0.1878,
-        0.0593,
-        0.0428,
-        0.0285,
-        0.0083,
-        0.0004,
+        0.021,
+        0.1619,
+        0.2929,
+        0.36,
+        0.1642,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ],
-      "playoff": 0.92,
+      "playoff": 1,
       "bye": 0,
-      "title": 0.0653,
+      "title": 0.0701,
       "bounds": {
         "id": 1,
-        "best": 1,
-        "worst": 11
+        "best": 2,
+        "worst": 6
+      },
+      "clinched": false,
+      "eliminated": false,
+      "clinchedFirst": false
+    },
+    {
+      "id": 10,
+      "name": "FinalFantasyFootball LXIX",
+      "seeds": [
+        0,
+        0,
+        0,
+        0.1121,
+        0.1638,
+        0.092,
+        0.091,
+        0.5411,
+        0,
+        0,
+        0,
+        0
+      ],
+      "playoff": 0.4589,
+      "bye": 0,
+      "title": 0.0373,
+      "bounds": {
+        "id": 10,
+        "best": 2,
+        "worst": 10
       },
       "clinched": false,
       "eliminated": false,
@@ -164,24 +193,24 @@
       "name": "Laces Out",
       "seeds": [
         0,
-        0.0261,
-        0.1614,
-        0.1723,
-        0.139,
-        0.2221,
-        0.1371,
-        0.028,
-        0.0543,
-        0.0448,
-        0.0149,
+        0,
+        0,
+        0,
+        0,
+        0.3718,
+        0.2167,
+        0.0011,
+        0.2468,
+        0.1623,
+        0.0013,
         0
       ],
-      "playoff": 0.858,
+      "playoff": 0.5885,
       "bye": 0,
-      "title": 0.1602,
+      "title": 0.0999,
       "bounds": {
         "id": 3,
-        "best": 2,
+        "best": 6,
         "worst": 11
       },
       "clinched": false,
@@ -193,111 +222,24 @@
       "name": "Glock Dookies",
       "seeds": [
         0,
-        0.0072,
-        0.0531,
-        0.1105,
-        0.0928,
-        0.092,
-        0.265,
-        0.1519,
-        0.0932,
-        0.1149,
-        0.0194,
+        0,
+        0,
+        0,
+        0,
+        0.1708,
+        0.3362,
+        0.1375,
+        0.033,
+        0.2014,
+        0.1211,
         0
       ],
-      "playoff": 0.6206,
+      "playoff": 0.507,
       "bye": 0,
-      "title": 0.0854,
+      "title": 0.0702,
       "bounds": {
         "id": 7,
-        "best": 2,
-        "worst": 11
-      },
-      "clinched": false,
-      "eliminated": false,
-      "clinchedFirst": false
-    },
-    {
-      "id": 6,
-      "name": "37U",
-      "seeds": [
-        0,
-        0.0007,
-        0.0081,
-        0.0366,
-        0.0553,
-        0.0448,
-        0.0865,
-        0.1893,
-        0.1865,
-        0.2172,
-        0.175,
-        0
-      ],
-      "playoff": 0.232,
-      "bye": 0,
-      "title": 0.0137,
-      "bounds": {
-        "id": 6,
-        "best": 2,
-        "worst": 11
-      },
-      "clinched": false,
-      "eliminated": false,
-      "clinchedFirst": false
-    },
-    {
-      "id": 10,
-      "name": "FinalFantasyFootball LXIX",
-      "seeds": [
-        0,
-        0.0007,
-        0.0074,
-        0.0398,
-        0.0552,
-        0.0355,
-        0.048,
-        0.1799,
-        0.2103,
-        0.2234,
-        0.1998,
-        0
-      ],
-      "playoff": 0.1866,
-      "bye": 0,
-      "title": 0.0142,
-      "bounds": {
-        "id": 10,
-        "best": 2,
-        "worst": 11
-      },
-      "clinched": false,
-      "eliminated": false,
-      "clinchedFirst": false
-    },
-    {
-      "id": 9,
-      "name": "Workers Comp United FC",
-      "seeds": [
-        0,
-        0,
-        0.0001,
-        0.0024,
-        0.0441,
-        0.1779,
-        0.2168,
-        0.1628,
-        0.2081,
-        0.1404,
-        0.0474,
-        0
-      ],
-      "playoff": 0.4413,
-      "bye": 0,
-      "title": 0.0698,
-      "bounds": {
-        "id": 9,
-        "best": 3,
+        "best": 6,
         "worst": 11
       },
       "clinched": false,
@@ -312,21 +254,79 @@
         0,
         0,
         0,
-        0.0005,
-        0.0058,
-        0.0344,
-        0.0818,
-        0.1133,
-        0.2223,
-        0.5419,
+        0,
+        0.0857,
+        0.2218,
+        0.1029,
+        0.0458,
+        0.3585,
+        0.1853,
         0
       ],
-      "playoff": 0.0407,
+      "playoff": 0.3075,
       "bye": 0,
-      "title": 0.0029,
+      "title": 0.0275,
       "bounds": {
         "id": 8,
-        "best": 3,
+        "best": 6,
+        "worst": 11
+      },
+      "clinched": false,
+      "eliminated": false,
+      "clinchedFirst": false
+    },
+    {
+      "id": 6,
+      "name": "37U",
+      "seeds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.0038,
+        0.1343,
+        0.2174,
+        0.0002,
+        0.078,
+        0.5663,
+        0
+      ],
+      "playoff": 0.1381,
+      "bye": 0,
+      "title": 0.0076,
+      "bounds": {
+        "id": 6,
+        "best": 6,
+        "worst": 11
+      },
+      "clinched": false,
+      "eliminated": false,
+      "clinchedFirst": false
+    },
+    {
+      "id": 9,
+      "name": "Workers Comp United FC",
+      "seeds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.6742,
+        0.1998,
+        0.126,
+        0
+      ],
+      "playoff": 0,
+      "bye": 0,
+      "title": 0,
+      "bounds": {
+        "id": 9,
+        "best": 7,
         "worst": 11
       },
       "clinched": false,
@@ -365,117 +365,63 @@
   ],
   "games": [
     {
-      "week": 13,
-      "matchupId": 6,
-      "a": 1,
-      "b": 5,
-      "aWins": 8182,
-      "ties": 0,
-      "pA": 0.8182
-    },
-    {
-      "week": 13,
-      "matchupId": 3,
-      "a": 2,
-      "b": 8,
-      "aWins": 5172,
-      "ties": 1,
-      "pA": 0.51725
-    },
-    {
-      "week": 13,
-      "matchupId": 1,
-      "a": 3,
-      "b": 10,
-      "aWins": 6280,
-      "ties": 1,
-      "pA": 0.62805
-    },
-    {
-      "week": 13,
-      "matchupId": 2,
-      "a": 4,
-      "b": 7,
-      "aWins": 5514,
-      "ties": 0,
-      "pA": 0.5514
-    },
-    {
-      "week": 13,
-      "matchupId": 4,
-      "a": 6,
-      "b": 12,
-      "aWins": 3762,
-      "ties": 0,
-      "pA": 0.3762
-    },
-    {
-      "week": 13,
+      "week": 14,
       "matchupId": 5,
-      "a": 9,
+      "a": 1,
+      "b": 12,
+      "aWins": 3837,
+      "ties": 1,
+      "pA": 0.38375
+    },
+    {
+      "week": 14,
+      "matchupId": 4,
+      "a": 2,
       "b": 11,
-      "aWins": 6055,
+      "aWins": 5158,
+      "ties": 0,
+      "pA": 0.5158
+    },
+    {
+      "week": 14,
+      "matchupId": 2,
+      "a": 3,
+      "b": 8,
+      "aWins": 5893,
       "ties": 3,
-      "pA": 0.60565
-    },
-    {
-      "week": 14,
-      "matchupId": 5,
-      "a": 1,
-      "b": 12,
-      "aWins": 3903,
-      "ties": 0,
-      "pA": 0.3903
-    },
-    {
-      "week": 14,
-      "matchupId": 4,
-      "a": 2,
-      "b": 11,
-      "aWins": 5055,
-      "ties": 0,
-      "pA": 0.5055
-    },
-    {
-      "week": 14,
-      "matchupId": 2,
-      "a": 3,
-      "b": 8,
-      "aWins": 6540,
-      "ties": 0,
-      "pA": 0.654
+      "pA": 0.58945
     },
     {
       "week": 14,
       "matchupId": 1,
       "a": 4,
       "b": 10,
-      "aWins": 6389,
-      "ties": 0,
-      "pA": 0.6389
+      "aWins": 6324,
+      "ties": 1,
+      "pA": 0.63245
     },
     {
       "week": 14,
       "matchupId": 6,
       "a": 5,
       "b": 9,
-      "aWins": 1294,
+      "aWins": 1230,
       "ties": 0,
-      "pA": 0.1294
+      "pA": 0.123
     },
     {
       "week": 14,
       "matchupId": 3,
       "a": 6,
       "b": 7,
-      "aWins": 3774,
-      "ties": 1,
-      "pA": 0.37745
+      "aWins": 3555,
+      "ties": 0,
+      "pA": 0.3555
     }
   ],
   "calibration": {
-    "n": 36,
-    "brier": 0.24286281944444454,
+    "n": 42,
+    "brier": 0.2419581502976192,
     "baselineBrier": 0.25,
     "bins": [
       {
@@ -488,29 +434,29 @@
       {
         "low": 0.2,
         "high": 0.4,
-        "n": 9,
-        "predicted": 0.3173055555555555,
-        "observed": 0.5555555555555556
+        "n": 10,
+        "predicted": 0.32302499999999995,
+        "observed": 0.5
       },
       {
         "low": 0.4,
         "high": 0.6,
-        "n": 21,
-        "predicted": 0.4953095238095239,
-        "observed": 0.5238095238095238
+        "n": 24,
+        "predicted": 0.5022291666666667,
+        "observed": 0.5
       },
       {
         "low": 0.6,
         "high": 0.8,
-        "n": 3,
-        "predicted": 0.6334166666666666,
-        "observed": 0.6666666666666666
+        "n": 4,
+        "predicted": 0.636,
+        "observed": 0.5
       },
       {
         "low": 0.8,
         "high": 1,
-        "n": 1,
-        "predicted": 0.929,
+        "n": 2,
+        "predicted": 0.8745,
         "observed": 1
       }
     ],
@@ -766,6 +712,48 @@
         "b": 9,
         "p": 0.3625,
         "outcome": 0
+      },
+      {
+        "week": 13,
+        "a": 1,
+        "b": 5,
+        "p": 0.82,
+        "outcome": 1
+      },
+      {
+        "week": 13,
+        "a": 2,
+        "b": 8,
+        "p": 0.5225,
+        "outcome": 0
+      },
+      {
+        "week": 13,
+        "a": 3,
+        "b": 10,
+        "p": 0.64375,
+        "outcome": 0
+      },
+      {
+        "week": 13,
+        "a": 4,
+        "b": 7,
+        "p": 0.54,
+        "outcome": 1
+      },
+      {
+        "week": 13,
+        "a": 6,
+        "b": 12,
+        "p": 0.3745,
+        "outcome": 0
+      },
+      {
+        "week": 13,
+        "a": 9,
+        "b": 11,
+        "p": 0.5895,
+        "outcome": 0
       }
     ],
     "method": "Rolling-origin pre-week forecasts; each forecast trains only on prior completed weeks of the same season. 2,000 draws/matchup; 50/50 baseline. Small sample, not externally validated."
@@ -773,63 +761,63 @@
   "samples": [
     {
       "id": 12,
-      "n": 12,
-      "mean": 122.76013888888889
-    },
-    {
-      "id": 2,
-      "n": 12,
-      "mean": 115.17013888888889
+      "n": 13,
+      "mean": 121.49348416289592
     },
     {
       "id": 4,
-      "n": 12,
-      "mean": 124.39138888888886
+      "n": 13,
+      "mean": 123.64289592760178
+    },
+    {
+      "id": 2,
+      "n": 13,
+      "mean": 114.27819004524885
     },
     {
       "id": 11,
-      "n": 12,
-      "mean": 114.38263888888889
+      "n": 13,
+      "mean": 113.30642533936651
     },
     {
       "id": 1,
-      "n": 12,
-      "mean": 113.36888888888888
-    },
-    {
-      "id": 3,
-      "n": 12,
-      "mean": 127.3426388888889
-    },
-    {
-      "id": 7,
-      "n": 12,
-      "mean": 120.80263888888888
-    },
-    {
-      "id": 6,
-      "n": 12,
-      "mean": 112.69638888888889
+      "n": 13,
+      "mean": 112.24995475113121
     },
     {
       "id": 10,
-      "n": 12,
-      "mean": 112.0326388888889
+      "n": 13,
+      "mean": 112.1723076923077
     },
     {
-      "id": 9,
-      "n": 12,
-      "mean": 123.53638888888887
+      "id": 3,
+      "n": 13,
+      "mean": 123.46760180995476
+    },
+    {
+      "id": 7,
+      "n": 13,
+      "mean": 119.79466063348414
     },
     {
       "id": 8,
-      "n": 12,
-      "mean": 113.38638888888889
+      "n": 13,
+      "mean": 114.45230769230768
+    },
+    {
+      "id": 6,
+      "n": 13,
+      "mean": 110.95819004524887
+    },
+    {
+      "id": 9,
+      "n": 13,
+      "mean": 121.90289592760179
     },
     {
       "id": 5,
-      "n": 12,
-      "mean": 86.97638888888888
+      "n": 13,
+      "mean": 84.68877828054298
     }
   ],
   "monteCarloMax95Error": 0.0098,
