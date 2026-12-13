@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T08:47:57.019Z",
-  "contentHash": "0946654f8ee5ef61271872f449cc01b810dbc470a9d55a2124c5304eda02475e",
+  "updatedAt": "2026-12-13T04:44:19.443Z",
+  "contentHash": "153f9e269e9bd1bfd3867c266e4fad9a88a58ac527e717423d518ef43abb95a7",
   "seasons": [
     {
       "season": "2026",
@@ -20,357 +20,357 @@
     {
       "url": "https://api.sleeper.app/v1/state/nfl",
       "sha256": "5316551cf84e4d008edb0f74ee7d3840e61ba1894ee9d81f0f4bef3723beb6d8",
-      "fetchedAt": "2026-12-12T08:47:10.245Z",
+      "fetchedAt": "2026-12-13T04:43:52.766Z",
       "path": "data/raw/5316551cf84e4d008edb0f74ee7d3840e61ba1894ee9d81f0f4bef3723beb6d8.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016",
-      "sha256": "03603f542bca970853c705fbabd41e7b6b3f6ecaacc022cc0ae29e725d4ad637",
-      "fetchedAt": "2026-12-12T08:47:10.696Z",
-      "path": "data/raw/03603f542bca970853c705fbabd41e7b6b3f6ecaacc022cc0ae29e725d4ad637.json",
+      "sha256": "45ba438e0478fb7ae0f036b0e6d26183fc3608865b1dd38e98a70fcf0ee2205e",
+      "fetchedAt": "2026-12-13T04:43:53.222Z",
+      "path": "data/raw/45ba438e0478fb7ae0f036b0e6d26183fc3608865b1dd38e98a70fcf0ee2205e.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/rosters",
-      "sha256": "6f52a7d86db29fdb9e0402f3791282ece9d1ee3966835ff0d1413189912c6b76",
-      "fetchedAt": "2026-12-12T08:47:11.172Z",
-      "path": "data/raw/6f52a7d86db29fdb9e0402f3791282ece9d1ee3966835ff0d1413189912c6b76.json",
+      "sha256": "133f4da486c483c3f05ee67d96d84de5668f0f724159827473868cbb2200daba",
+      "fetchedAt": "2026-12-13T04:43:53.685Z",
+      "path": "data/raw/133f4da486c483c3f05ee67d96d84de5668f0f724159827473868cbb2200daba.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/users",
       "sha256": "8c7f39d1923092748014749979e4e24cbaf51dd67aa7b0c69732637494a80041",
-      "fetchedAt": "2026-12-12T08:47:11.618Z",
+      "fetchedAt": "2026-12-13T04:43:54.142Z",
       "path": "data/raw/8c7f39d1923092748014749979e4e24cbaf51dd67aa7b0c69732637494a80041.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/0",
       "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "fetchedAt": "2026-12-12T08:47:12.064Z",
+      "fetchedAt": "2026-12-13T04:43:54.595Z",
       "path": "data/raw/4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/1",
       "sha256": "cecd97d6ffa0b41c8c8866a2cad90abd0d1532a5309eb76b7821c33e83fdd981",
-      "fetchedAt": "2026-12-12T08:47:12.551Z",
+      "fetchedAt": "2026-12-13T04:43:55.074Z",
       "path": "data/raw/cecd97d6ffa0b41c8c8866a2cad90abd0d1532a5309eb76b7821c33e83fdd981.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/1",
       "sha256": "36fbcc29f81f7bb7638020d9784234d892193c0f36dcd0c3488751df9290cfc2",
-      "fetchedAt": "2026-12-12T08:47:13.017Z",
+      "fetchedAt": "2026-12-13T04:43:55.535Z",
       "path": "data/raw/36fbcc29f81f7bb7638020d9784234d892193c0f36dcd0c3488751df9290cfc2.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/2",
       "sha256": "b0c503f3250df7167c31593b9308508f1aa96b69b280557e9b1c8451bf52c544",
-      "fetchedAt": "2026-12-12T08:47:13.568Z",
+      "fetchedAt": "2026-12-13T04:43:56.014Z",
       "path": "data/raw/b0c503f3250df7167c31593b9308508f1aa96b69b280557e9b1c8451bf52c544.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/2",
       "sha256": "f70b2d8b30d61a7564e692f971548ef754a088dfb6b2156516b87ccb65e6da69",
-      "fetchedAt": "2026-12-12T08:47:14.095Z",
+      "fetchedAt": "2026-12-13T04:43:56.477Z",
       "path": "data/raw/f70b2d8b30d61a7564e692f971548ef754a088dfb6b2156516b87ccb65e6da69.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/3",
       "sha256": "9cde3e0e049d939d6b50885ca5bb60c7304d1a377b4a4ff3622702f8da1072a3",
-      "fetchedAt": "2026-12-12T08:47:14.722Z",
+      "fetchedAt": "2026-12-13T04:43:56.963Z",
       "path": "data/raw/9cde3e0e049d939d6b50885ca5bb60c7304d1a377b4a4ff3622702f8da1072a3.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/3",
-      "sha256": "b394be71c175cd4655e966d662329e8d8186cc6b9fdbc59ca621ed56a3b187fa",
-      "fetchedAt": "2026-12-12T08:47:15.188Z",
-      "path": "data/raw/b394be71c175cd4655e966d662329e8d8186cc6b9fdbc59ca621ed56a3b187fa.json",
+      "sha256": "5728c575da5d509f1df204b5c7551a40f2429708de7c69ee0b2f4112eaab06fe",
+      "fetchedAt": "2026-12-13T04:43:57.428Z",
+      "path": "data/raw/5728c575da5d509f1df204b5c7551a40f2429708de7c69ee0b2f4112eaab06fe.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/4",
       "sha256": "14aaa5b29a08fe97826369217b0e4aa5618311a1c8905e52901221985234303c",
-      "fetchedAt": "2026-12-12T08:47:15.676Z",
+      "fetchedAt": "2026-12-13T04:43:57.919Z",
       "path": "data/raw/14aaa5b29a08fe97826369217b0e4aa5618311a1c8905e52901221985234303c.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/4",
-      "sha256": "ee04ce39e1e35048afa1011563a0f97e49e76c4982dbab1804c94fe31f4f8489",
-      "fetchedAt": "2026-12-12T08:47:16.122Z",
-      "path": "data/raw/ee04ce39e1e35048afa1011563a0f97e49e76c4982dbab1804c94fe31f4f8489.json",
+      "sha256": "dfea1d982bd8f91207a22ba439afdd48eebd27f23e9dc1adebaee066571876d0",
+      "fetchedAt": "2026-12-13T04:43:58.379Z",
+      "path": "data/raw/dfea1d982bd8f91207a22ba439afdd48eebd27f23e9dc1adebaee066571876d0.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/5",
       "sha256": "0cb213b17f14d348f59623c934b575e4623d7822f061f296528ea2ae915d744d",
-      "fetchedAt": "2026-12-12T08:47:16.605Z",
+      "fetchedAt": "2026-12-13T04:43:58.871Z",
       "path": "data/raw/0cb213b17f14d348f59623c934b575e4623d7822f061f296528ea2ae915d744d.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/5",
-      "sha256": "95fbe2ad659383ed955b3fd910a3bc0dcb8a763134ba90a245ca76719417a860",
-      "fetchedAt": "2026-12-12T08:47:17.048Z",
-      "path": "data/raw/95fbe2ad659383ed955b3fd910a3bc0dcb8a763134ba90a245ca76719417a860.json",
+      "sha256": "ae0b368415de3631accb103f880096b3b4ca3eee3ab71c0f502ab07d3b65458b",
+      "fetchedAt": "2026-12-13T04:43:59.326Z",
+      "path": "data/raw/ae0b368415de3631accb103f880096b3b4ca3eee3ab71c0f502ab07d3b65458b.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/6",
       "sha256": "6e19332783208955fd74f4f11eaa0635c1f0cda41929c68b1899a520b328d3ff",
-      "fetchedAt": "2026-12-12T08:47:17.530Z",
+      "fetchedAt": "2026-12-13T04:43:59.813Z",
       "path": "data/raw/6e19332783208955fd74f4f11eaa0635c1f0cda41929c68b1899a520b328d3ff.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/6",
-      "sha256": "631c082d8f6f3e949c3c8573c3b2a61fa0fd70d08ebe8082d8b3a7286bc502cc",
-      "fetchedAt": "2026-12-12T08:47:17.987Z",
-      "path": "data/raw/631c082d8f6f3e949c3c8573c3b2a61fa0fd70d08ebe8082d8b3a7286bc502cc.json",
+      "sha256": "47700ee0eab395ac0543f4d0e647a6ea496c971933d555bbb50788cbebea33bd",
+      "fetchedAt": "2026-12-13T04:44:00.276Z",
+      "path": "data/raw/47700ee0eab395ac0543f4d0e647a6ea496c971933d555bbb50788cbebea33bd.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/7",
       "sha256": "4e9864c30881504964c3c07b96c12391353927b41abfd3f2938c9c4359ca39eb",
-      "fetchedAt": "2026-12-12T08:47:18.477Z",
+      "fetchedAt": "2026-12-13T04:44:00.756Z",
       "path": "data/raw/4e9864c30881504964c3c07b96c12391353927b41abfd3f2938c9c4359ca39eb.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/7",
-      "sha256": "e346336b1ab770c8df986f483c55ffadc226dab5d9bab7026bc41cd8bb936bd2",
-      "fetchedAt": "2026-12-12T08:47:18.968Z",
-      "path": "data/raw/e346336b1ab770c8df986f483c55ffadc226dab5d9bab7026bc41cd8bb936bd2.json",
+      "sha256": "1bf4017110d916974a974c6856ade87aaa75cbae107d4d9158c238d5caeccb96",
+      "fetchedAt": "2026-12-13T04:44:01.214Z",
+      "path": "data/raw/1bf4017110d916974a974c6856ade87aaa75cbae107d4d9158c238d5caeccb96.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/8",
       "sha256": "8d8e9518fb8a696df3e9b4151ecb6ef833f12d1f2819427b6bf1b1b75f07669d",
-      "fetchedAt": "2026-12-12T08:47:19.461Z",
+      "fetchedAt": "2026-12-13T04:44:01.702Z",
       "path": "data/raw/8d8e9518fb8a696df3e9b4151ecb6ef833f12d1f2819427b6bf1b1b75f07669d.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/8",
-      "sha256": "d52b7987d170d03f6dfa93bbde352635ccdc7ffe36f0705a38dd37866ff992f4",
-      "fetchedAt": "2026-12-12T08:47:19.907Z",
-      "path": "data/raw/d52b7987d170d03f6dfa93bbde352635ccdc7ffe36f0705a38dd37866ff992f4.json",
+      "sha256": "55102f64420764f4fe273a1563bb60de505c0d8a29d8d56d621fff8abf1d71ed",
+      "fetchedAt": "2026-12-13T04:44:02.161Z",
+      "path": "data/raw/55102f64420764f4fe273a1563bb60de505c0d8a29d8d56d621fff8abf1d71ed.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/9",
       "sha256": "7d59c02bc539dee7143c06296c8bff6d0f06f00845f52fb60bd92dd2b9ae4f29",
-      "fetchedAt": "2026-12-12T08:47:20.382Z",
+      "fetchedAt": "2026-12-13T04:44:02.649Z",
       "path": "data/raw/7d59c02bc539dee7143c06296c8bff6d0f06f00845f52fb60bd92dd2b9ae4f29.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/9",
-      "sha256": "1cd12cba5905473004b4c2f1aeead920401e9ca1c96de4116ae1ca011c3efcc7",
-      "fetchedAt": "2026-12-12T08:47:20.837Z",
-      "path": "data/raw/1cd12cba5905473004b4c2f1aeead920401e9ca1c96de4116ae1ca011c3efcc7.json",
+      "sha256": "ef8cef3c2344a1df9cbc3313c61e2f786c04489bb1da98e5d666541da017e080",
+      "fetchedAt": "2026-12-13T04:44:03.108Z",
+      "path": "data/raw/ef8cef3c2344a1df9cbc3313c61e2f786c04489bb1da98e5d666541da017e080.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/10",
       "sha256": "615cd285cf01ea6c508d95e00822269cd67a206d936cba350c21183ddbcad88c",
-      "fetchedAt": "2026-12-12T08:47:21.357Z",
+      "fetchedAt": "2026-12-13T04:44:03.604Z",
       "path": "data/raw/615cd285cf01ea6c508d95e00822269cd67a206d936cba350c21183ddbcad88c.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/10",
-      "sha256": "397215b42108a555d8189eb4b28159e582c358e4d0c20cba550cd8c9cb87958d",
-      "fetchedAt": "2026-12-12T08:47:21.807Z",
-      "path": "data/raw/397215b42108a555d8189eb4b28159e582c358e4d0c20cba550cd8c9cb87958d.json",
+      "sha256": "e977dd0fade4c9afec9fddba31c366866ed8f0cb02168f46e12799ce4722bbc8",
+      "fetchedAt": "2026-12-13T04:44:04.062Z",
+      "path": "data/raw/e977dd0fade4c9afec9fddba31c366866ed8f0cb02168f46e12799ce4722bbc8.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/11",
       "sha256": "2a337cfb784629019c498a6f894c59821c5a6c45bb43c6772fe74e7111017791",
-      "fetchedAt": "2026-12-12T08:47:22.318Z",
+      "fetchedAt": "2026-12-13T04:44:04.561Z",
       "path": "data/raw/2a337cfb784629019c498a6f894c59821c5a6c45bb43c6772fe74e7111017791.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/11",
-      "sha256": "570dfbcce8d690e76f3bf396cac7ddf8241e50f3c30941d3a703c8442474066b",
-      "fetchedAt": "2026-12-12T08:47:22.768Z",
-      "path": "data/raw/570dfbcce8d690e76f3bf396cac7ddf8241e50f3c30941d3a703c8442474066b.json",
+      "sha256": "95dd72e5cc0da57db6eed2d2378c76c9406d53d42fd70595150372179cdda102",
+      "fetchedAt": "2026-12-13T04:44:05.024Z",
+      "path": "data/raw/95dd72e5cc0da57db6eed2d2378c76c9406d53d42fd70595150372179cdda102.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/12",
       "sha256": "ab80095f7dc8308401972926f120d779618b3e4a407bb995bd2f3916c1d08a8d",
-      "fetchedAt": "2026-12-12T08:47:23.266Z",
+      "fetchedAt": "2026-12-13T04:44:05.503Z",
       "path": "data/raw/ab80095f7dc8308401972926f120d779618b3e4a407bb995bd2f3916c1d08a8d.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/12",
       "sha256": "c950165a56c5d8b2902e13e79b9b507d33eb3714bf9b292cf281de5a66413531",
-      "fetchedAt": "2026-12-12T08:47:23.714Z",
+      "fetchedAt": "2026-12-13T04:44:05.958Z",
       "path": "data/raw/c950165a56c5d8b2902e13e79b9b507d33eb3714bf9b292cf281de5a66413531.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/13",
       "sha256": "194285306e3bd1ce7157e5ab7035c7a0d330174b4a5466e4c51472e3045987e3",
-      "fetchedAt": "2026-12-12T08:47:24.183Z",
+      "fetchedAt": "2026-12-13T04:44:06.428Z",
       "path": "data/raw/194285306e3bd1ce7157e5ab7035c7a0d330174b4a5466e4c51472e3045987e3.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/13",
-      "sha256": "ca161af8d6cfe9c966b563dfab67ac7e871aac8775e5d14ea763b63ff32ca4ca",
-      "fetchedAt": "2026-12-12T08:47:24.630Z",
-      "path": "data/raw/ca161af8d6cfe9c966b563dfab67ac7e871aac8775e5d14ea763b63ff32ca4ca.json",
+      "sha256": "0f4b32a242788bafa521817a3e06b4099fc410fa46a94c47aff40a02c2262c4f",
+      "fetchedAt": "2026-12-13T04:44:06.878Z",
+      "path": "data/raw/0f4b32a242788bafa521817a3e06b4099fc410fa46a94c47aff40a02c2262c4f.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/14",
-      "sha256": "fe45ac88d485fa93dce486c9149442e656e08c3b1abe268030c13cbb810803a3",
-      "fetchedAt": "2026-12-12T08:47:25.191Z",
-      "path": "data/raw/fe45ac88d485fa93dce486c9149442e656e08c3b1abe268030c13cbb810803a3.json",
+      "sha256": "7db893b8bcb01cefb6084b3ae70bc01164d059ba30099d29be67978c02a8653b",
+      "fetchedAt": "2026-12-13T04:44:07.541Z",
+      "path": "data/raw/7db893b8bcb01cefb6084b3ae70bc01164d059ba30099d29be67978c02a8653b.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/14",
       "sha256": "635f9a8cf4bcea5dd6e83f97cbe0857aa711fc80e26b0ed9bc09877c7169beab",
-      "fetchedAt": "2026-12-12T08:47:25.648Z",
+      "fetchedAt": "2026-12-13T04:44:07.996Z",
       "path": "data/raw/635f9a8cf4bcea5dd6e83f97cbe0857aa711fc80e26b0ed9bc09877c7169beab.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/15",
-      "sha256": "46d8be59beda0779b16f117f3a3cab718c00a1110d48dfc1e588931a3d516b9d",
-      "fetchedAt": "2026-12-12T08:47:26.263Z",
-      "path": "data/raw/46d8be59beda0779b16f117f3a3cab718c00a1110d48dfc1e588931a3d516b9d.json",
+      "sha256": "ee64ba77e13ebba01aed5f27719acdd44adbb6f7f745815e178b69abe8befead",
+      "fetchedAt": "2026-12-13T04:44:08.467Z",
+      "path": "data/raw/ee64ba77e13ebba01aed5f27719acdd44adbb6f7f745815e178b69abe8befead.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/15",
       "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "fetchedAt": "2026-12-12T08:47:26.711Z",
+      "fetchedAt": "2026-12-13T04:44:08.919Z",
       "path": "data/raw/4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/16",
-      "sha256": "b0046094b60953d752279a2c296d507c316e2ff95cc905897c78355ab7a8904b",
-      "fetchedAt": "2026-12-12T08:47:27.429Z",
-      "path": "data/raw/b0046094b60953d752279a2c296d507c316e2ff95cc905897c78355ab7a8904b.json",
+      "sha256": "f7672ce0429702fc2832974ed1f4420b996c4a0b85284f65d8fe52fe1e427474",
+      "fetchedAt": "2026-12-13T04:44:09.398Z",
+      "path": "data/raw/f7672ce0429702fc2832974ed1f4420b996c4a0b85284f65d8fe52fe1e427474.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/16",
       "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "fetchedAt": "2026-12-12T08:47:27.882Z",
+      "fetchedAt": "2026-12-13T04:44:09.849Z",
       "path": "data/raw/4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/17",
-      "sha256": "4f023e629c4a015087bcfb77be47566a3a689af924559a1957fe18164295fc53",
-      "fetchedAt": "2026-12-12T08:47:28.615Z",
-      "path": "data/raw/4f023e629c4a015087bcfb77be47566a3a689af924559a1957fe18164295fc53.json",
+      "sha256": "f1e34a4b938e6c41f2c981909a37231f861c79f3390ca94896e2ddad416d8fdf",
+      "fetchedAt": "2026-12-13T04:44:10.410Z",
+      "path": "data/raw/f1e34a4b938e6c41f2c981909a37231f861c79f3390ca94896e2ddad416d8fdf.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/17",
       "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "fetchedAt": "2026-12-12T08:47:29.059Z",
+      "fetchedAt": "2026-12-13T04:44:10.860Z",
       "path": "data/raw/4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/matchups/18",
-      "sha256": "307875a4025d476a1b6388ac25b41a93fed5ce5606842b991394962637e0e344",
-      "fetchedAt": "2026-12-12T08:47:29.587Z",
-      "path": "data/raw/307875a4025d476a1b6388ac25b41a93fed5ce5606842b991394962637e0e344.json",
+      "sha256": "6f9d9dfa31ed1ebd935f71c1356500e259abfd28471b357d9465d462ae42e8c2",
+      "fetchedAt": "2026-12-13T04:44:11.526Z",
+      "path": "data/raw/6f9d9dfa31ed1ebd935f71c1356500e259abfd28471b357d9465d462ae42e8c2.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/transactions/18",
       "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "fetchedAt": "2026-12-12T08:47:30.032Z",
+      "fetchedAt": "2026-12-13T04:44:11.979Z",
       "path": "data/raw/4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/drafts",
       "sha256": "5260056673ae46bfcb0c5f54843210a271594b1962adf8f5c4df8cdeb8d37861",
-      "fetchedAt": "2026-12-12T08:47:30.480Z",
+      "fetchedAt": "2026-12-13T04:44:12.429Z",
       "path": "data/raw/5260056673ae46bfcb0c5f54843210a271594b1962adf8f5c4df8cdeb8d37861.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/draft/1326664980774273024",
       "sha256": "86bac6a6ecdc27e5ea1aa7d0df5fc737fc314aa75a3091f036b2c1573555d1b3",
-      "fetchedAt": "2026-12-12T08:47:30.938Z",
+      "fetchedAt": "2026-12-13T04:44:12.925Z",
       "path": "data/raw/86bac6a6ecdc27e5ea1aa7d0df5fc737fc314aa75a3091f036b2c1573555d1b3.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/draft/1326664980774273024/picks",
       "sha256": "ca93cef9a7f5d011492ac0272e781428d85d9a50208d33e7f148aac51d9d7587",
-      "fetchedAt": "2026-12-12T08:47:31.406Z",
+      "fetchedAt": "2026-12-13T04:44:13.363Z",
       "path": "data/raw/ca93cef9a7f5d011492ac0272e781428d85d9a50208d33e7f148aac51d9d7587.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/draft/1326664980774273024/traded_picks",
       "sha256": "af06a4a4dd79d989e95af4e8bef1be82b7f821eb4e9d9a55b9c776ca9c9b26d4",
-      "fetchedAt": "2026-12-12T08:47:31.842Z",
+      "fetchedAt": "2026-12-13T04:44:13.774Z",
       "path": "data/raw/af06a4a4dd79d989e95af4e8bef1be82b7f821eb4e9d9a55b9c776ca9c9b26d4.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/traded_picks",
       "sha256": "59357125aa9c0e61acf88aaa31778f5a56af6970e72ed18fdb3f83cbf388e78f",
-      "fetchedAt": "2026-12-12T08:47:32.291Z",
+      "fetchedAt": "2026-12-13T04:44:14.227Z",
       "path": "data/raw/59357125aa9c0e61acf88aaa31778f5a56af6970e72ed18fdb3f83cbf388e78f.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/winners_bracket",
       "sha256": "31722ee88cbfe4814ff205b2bdf00ccd593ed5f97f1013e1a5db23f698f4c8f2",
-      "fetchedAt": "2026-12-12T08:47:32.743Z",
+      "fetchedAt": "2026-12-13T04:44:14.682Z",
       "path": "data/raw/31722ee88cbfe4814ff205b2bdf00ccd593ed5f97f1013e1a5db23f698f4c8f2.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1326664980761686016/losers_bracket",
       "sha256": "96518d1a303974b1029cbbc2d1af10cb0c72f22e8c0fc9b7a444c1f8ecfbb8a6",
-      "fetchedAt": "2026-12-12T08:47:33.194Z",
+      "fetchedAt": "2026-12-13T04:44:15.140Z",
       "path": "data/raw/96518d1a303974b1029cbbc2d1af10cb0c72f22e8c0fc9b7a444c1f8ecfbb8a6.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1258178785254047744",
-      "sha256": "0614c9d882f6b6d969f1faa4ecc246eeff4092f6fa13173993babb4e8d32ac5b",
-      "fetchedAt": "2026-12-12T08:47:33.630Z",
-      "path": "data/raw/0614c9d882f6b6d969f1faa4ecc246eeff4092f6fa13173993babb4e8d32ac5b.json",
+      "sha256": "70caf8414a7c91da015bc98f63cad0519b0ddd24d990bacc2d97da1accb0154f",
+      "fetchedAt": "2026-12-13T04:44:15.598Z",
+      "path": "data/raw/70caf8414a7c91da015bc98f63cad0519b0ddd24d990bacc2d97da1accb0154f.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1258178785254047744/rosters",
       "sha256": "9dbffbe5d8813c4ce6969c5457248ee0dc295e8686d7c9a13e1076d379b9e515",
-      "fetchedAt": "2026-12-12T08:47:34.086Z",
+      "fetchedAt": "2026-12-13T04:44:16.059Z",
       "path": "data/raw/9dbffbe5d8813c4ce6969c5457248ee0dc295e8686d7c9a13e1076d379b9e515.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1258178785254047744/users",
       "sha256": "80ad61bc6df3d33f4a48b675fcd63e3d5a1baea61808ae2c93f1937e9af47133",
-      "fetchedAt": "2026-12-12T08:47:34.537Z",
+      "fetchedAt": "2026-12-13T04:44:16.512Z",
       "path": "data/raw/80ad61bc6df3d33f4a48b675fcd63e3d5a1baea61808ae2c93f1937e9af47133.json",
       "encoding": "original-response-utf8"
     },
@@ -636,7 +636,7 @@
     {
       "url": "https://api.sleeper.app/v1/league/1258178785254047744/drafts",
       "sha256": "67642d2a6ece89c12ec5dde8022d49ff353024f203a1582713a98e1de652631b",
-      "fetchedAt": "2026-12-12T08:47:52.093Z",
+      "fetchedAt": "2026-12-13T04:44:16.968Z",
       "path": "data/raw/67642d2a6ece89c12ec5dde8022d49ff353024f203a1582713a98e1de652631b.json",
       "encoding": "original-response-utf8"
     },
@@ -657,28 +657,28 @@
     {
       "url": "https://api.sleeper.app/v1/draft/1258178786613006336/traded_picks",
       "sha256": "981367a3986f5de6a8d1f07ea5275ec6a2188d9d9134281be1acbfac7e6f5ddf",
-      "fetchedAt": "2026-12-12T08:47:53.518Z",
+      "fetchedAt": "2026-12-13T04:44:17.383Z",
       "path": "data/raw/981367a3986f5de6a8d1f07ea5275ec6a2188d9d9134281be1acbfac7e6f5ddf.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1258178785254047744/traded_picks",
       "sha256": "7c82413fa1df1181f96664436cbb4e7e6f8fd1872edb23ebaac4ab76382100a2",
-      "fetchedAt": "2026-12-12T08:47:53.965Z",
+      "fetchedAt": "2026-12-13T04:44:17.838Z",
       "path": "data/raw/7c82413fa1df1181f96664436cbb4e7e6f8fd1872edb23ebaac4ab76382100a2.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1258178785254047744/winners_bracket",
-      "sha256": "eea8aa18ef28b8cd7b3bb220bfb0b0cce8fb21ddb9ee5984a4ce552e07157dd4",
-      "fetchedAt": "2026-12-12T08:47:54.416Z",
-      "path": "data/raw/eea8aa18ef28b8cd7b3bb220bfb0b0cce8fb21ddb9ee5984a4ce552e07157dd4.json",
+      "sha256": "0d4124ff87195dbe2f91d1861f53dcced677df003a5cfc8956fbd9ee57bcc969",
+      "fetchedAt": "2026-12-13T04:44:18.301Z",
+      "path": "data/raw/0d4124ff87195dbe2f91d1861f53dcced677df003a5cfc8956fbd9ee57bcc969.json",
       "encoding": "original-response-utf8"
     },
     {
       "url": "https://api.sleeper.app/v1/league/1258178785254047744/losers_bracket",
       "sha256": "6a497028ec068bf89330830e74c20df103060555c5acfb335f138f4c82dcdc18",
-      "fetchedAt": "2026-12-12T08:47:54.863Z",
+      "fetchedAt": "2026-12-13T04:44:18.754Z",
       "path": "data/raw/6a497028ec068bf89330830e74c20df103060555c5acfb335f138f4c82dcdc18.json",
       "encoding": "original-response-utf8"
     },
@@ -691,9 +691,9 @@
     },
     {
       "url": "https://thetradecalc.com/api/v1/values?mode=dynasty",
-      "sha256": "7fa5a95b69025d642bc19d7c9030c9406d2c82a7ad3d4e8165aab4fd94acef14",
-      "fetchedAt": "2026-12-12T08:47:56.987Z",
-      "path": "data/raw/7fa5a95b69025d642bc19d7c9030c9406d2c82a7ad3d4e8165aab4fd94acef14.json",
+      "sha256": "201288c42ffba2b34a63df0fd7bc878f25518737728f3b37f8a3c18db39ef973",
+      "fetchedAt": "2026-12-13T04:44:19.405Z",
+      "path": "data/raw/201288c42ffba2b34a63df0fd7bc878f25518737728f3b37f8a3c18db39ef973.json",
       "encoding": "original-response-utf8"
     }
   ],
