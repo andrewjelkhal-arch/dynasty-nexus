@@ -1,6 +1,6 @@
 # Verified league findings
 
-Source snapshot: 2026-12-18T05:57:23.856Z; SHA-256 content fingerprint: db8accb4b1bed6f3b146fb870382a6f09d75a54320a7c99e56a3f8490b78959d. These are source observations, not advice.
+Source snapshot: 2026-12-18T12:48:36.393Z; SHA-256 content fingerprint: 556353d2bf22184e5daab424190be434703b8b8686cdb6f89569791029f84466. These are source observations, not advice.
 
 ## 1. What are the actual rules?
 
