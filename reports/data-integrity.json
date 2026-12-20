@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T17:27:21.922Z",
-  "contentHash": "56c18f074ca435c9aac0754095db5ecf6ea3b56eeb513e8ff036c6d16d14273d",
+  "updatedAt": "2026-12-20T20:35:35.703Z",
+  "contentHash": "528903e248e16b43782e058e5312a7d945dbad4a25b5bf4338ee12a22ed27d93",
   "completedTeamWeeks": 372,
   "starterTotalDifferences": [],
   "seasonTotalDifferences": [
@@ -36,5 +36,5 @@
   ],
   "sourceCount": 97,
   "marketValues": 675,
-  "marketAt": "2026-12-20T17:27:21.895Z"
+  "marketAt": "2026-12-20T20:35:35.669Z"
 }
