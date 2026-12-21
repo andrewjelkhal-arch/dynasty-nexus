@@ -5,7 +5,7 @@
   "n": 10000,
   "seed": 2026,
   "throughWeek": 14,
-  "calculatedAt": "2026-12-21T13:35:11.921Z",
+  "calculatedAt": "2026-12-21T21:12:41.343Z",
   "rules": {
     "validated": false,
     "tiebreaker": "wins-pf",
