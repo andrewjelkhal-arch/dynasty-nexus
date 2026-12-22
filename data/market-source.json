@@ -9,7 +9,7 @@
   "terms": "https://thetradecalc.com/values-api",
   "mode": "dynasty",
   "baseline": "Superflex, 12 teams, PPR, no TE premium. Values from real dynasty trades plus community voting.",
-  "generated": "2026-12-22T04:18:19.098Z",
+  "generated": "2026-12-22T19:29:27.495Z",
   "count": 674,
   "values": [
     {
@@ -40,7 +40,7 @@
       "type": "player",
       "position": "QB",
       "team": "BUF",
-      "value": 9537,
+      "value": 9488,
       "rank": 3,
       "positionRank": 1,
       "url": "https://thetradecalc.com/dynasty/player/qb_joshallen"
@@ -51,7 +51,7 @@
       "type": "player",
       "position": "RB",
       "team": "ATL",
-      "value": 9303,
+      "value": 9289,
       "rank": 4,
       "positionRank": 2,
       "url": "https://thetradecalc.com/dynasty/player/rb_bijanrobinson"
@@ -62,7 +62,7 @@
       "type": "player",
       "position": "WR",
       "team": "CIN",
-      "value": 9034,
+      "value": 9040,
       "rank": 5,
       "positionRank": 2,
       "url": "https://thetradecalc.com/dynasty/player/wr_jamarrchase"
@@ -73,21 +73,10 @@
       "type": "player",
       "position": "TE",
       "team": "LV",
-      "value": 7957,
+      "value": 7979,
       "rank": 6,
       "positionRank": 1,
       "url": "https://thetradecalc.com/dynasty/player/te_brockbowers"
-    },
-    {
-      "id": "qb_joeburrow",
-      "name": "Joe Burrow",
-      "type": "player",
-      "position": "QB",
-      "team": "CIN",
-      "value": 7498,
-      "rank": 7,
-      "positionRank": 2,
-      "url": "https://thetradecalc.com/dynasty/player/qb_joeburrow"
     },
     {
       "id": "p27_1_01",
@@ -95,21 +84,21 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 7497,
-      "rank": 8,
+      "value": 7535,
+      "rank": 7,
       "positionRank": 1,
       "url": null
     },
     {
-      "id": "wr_amonrastbrown",
-      "name": "Amon-Ra St. Brown",
+      "id": "qb_joeburrow",
+      "name": "Joe Burrow",
       "type": "player",
-      "position": "WR",
-      "team": "DET",
-      "value": 7459,
-      "rank": 9,
-      "positionRank": 3,
-      "url": "https://thetradecalc.com/dynasty/player/wr_amonrastbrown"
+      "position": "QB",
+      "team": "CIN",
+      "value": 7505,
+      "rank": 8,
+      "positionRank": 2,
+      "url": "https://thetradecalc.com/dynasty/player/qb_joeburrow"
     },
     {
       "id": "qb_calebwilliams",
@@ -117,10 +106,21 @@
       "type": "player",
       "position": "QB",
       "team": "CHI",
-      "value": 7453,
-      "rank": 10,
+      "value": 7446,
+      "rank": 9,
       "positionRank": 3,
       "url": "https://thetradecalc.com/dynasty/player/qb_calebwilliams"
+    },
+    {
+      "id": "wr_amonrastbrown",
+      "name": "Amon-Ra St. Brown",
+      "type": "player",
+      "position": "WR",
+      "team": "DET",
+      "value": 7402,
+      "rank": 10,
+      "positionRank": 3,
+      "url": "https://thetradecalc.com/dynasty/player/wr_amonrastbrown"
     },
     {
       "id": "te_treymcbride",
@@ -128,7 +128,7 @@
       "type": "player",
       "position": "TE",
       "team": "ARI",
-      "value": 7290,
+      "value": 7321,
       "rank": 11,
       "positionRank": 2,
       "url": "https://thetradecalc.com/dynasty/player/te_treymcbride"
@@ -139,7 +139,7 @@
       "type": "player",
       "position": "WR",
       "team": "DAL",
-      "value": 7271,
+      "value": 7267,
       "rank": 12,
       "positionRank": 4,
       "url": "https://thetradecalc.com/dynasty/player/wr_ceedeelamb"
@@ -150,7 +150,7 @@
       "type": "player",
       "position": "WR",
       "team": "NYG",
-      "value": 7049,
+      "value": 7013,
       "rank": 13,
       "positionRank": 5,
       "url": "https://thetradecalc.com/dynasty/player/wr_maliknabers"
@@ -161,7 +161,7 @@
       "type": "player",
       "position": "WR",
       "team": "LAR",
-      "value": 6776,
+      "value": 6767,
       "rank": 14,
       "positionRank": 6,
       "url": "https://thetradecalc.com/dynasty/player/wr_pukanacua"
@@ -172,7 +172,7 @@
       "type": "player",
       "position": "QB",
       "team": "SF",
-      "value": 6730,
+      "value": 6743,
       "rank": 15,
       "positionRank": 4,
       "url": "https://thetradecalc.com/dynasty/player/qb_brockpurdy"
@@ -183,7 +183,7 @@
       "type": "player",
       "position": "QB",
       "team": "NE",
-      "value": 6674,
+      "value": 6705,
       "rank": 16,
       "positionRank": 5,
       "url": "https://thetradecalc.com/dynasty/player/qb_drakemaye"
@@ -194,7 +194,7 @@
       "type": "player",
       "position": "WR",
       "team": "MIN",
-      "value": 6611,
+      "value": 6608,
       "rank": 17,
       "positionRank": 7,
       "url": "https://thetradecalc.com/dynasty/player/wr_justinjefferson"
@@ -205,7 +205,7 @@
       "type": "player",
       "position": "RB",
       "team": "KC",
-      "value": 6427,
+      "value": 6486,
       "rank": 18,
       "positionRank": 3,
       "url": "https://thetradecalc.com/dynasty/player/rb_kennethwalkeriii"
@@ -216,7 +216,7 @@
       "type": "player",
       "position": "QB",
       "team": "WAS",
-      "value": 6042,
+      "value": 6038,
       "rank": 19,
       "positionRank": 6,
       "url": "https://thetradecalc.com/dynasty/player/qb_jaydendaniels"
@@ -227,21 +227,10 @@
       "type": "player",
       "position": "QB",
       "team": "JAX",
-      "value": 5994,
+      "value": 6000,
       "rank": 20,
       "positionRank": 7,
       "url": "https://thetradecalc.com/dynasty/player/qb_trevorlawrence"
-    },
-    {
-      "id": "rb_jamescook",
-      "name": "James Cook",
-      "type": "player",
-      "position": "RB",
-      "team": "BUF",
-      "value": 5951,
-      "rank": 21,
-      "positionRank": 4,
-      "url": "https://thetradecalc.com/dynasty/player/rb_jamescook"
     },
     {
       "id": "p27_1_02",
@@ -249,10 +238,21 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 5925,
-      "rank": 22,
+      "value": 5950,
+      "rank": 21,
       "positionRank": 2,
       "url": null
+    },
+    {
+      "id": "rb_jamescook",
+      "name": "James Cook",
+      "type": "player",
+      "position": "RB",
+      "team": "BUF",
+      "value": 5916,
+      "rank": 22,
+      "positionRank": 4,
+      "url": "https://thetradecalc.com/dynasty/player/rb_jamescook"
     },
     {
       "id": "qb_patrickmahomes",
@@ -260,7 +260,7 @@
       "type": "player",
       "position": "QB",
       "team": "KC",
-      "value": 5894,
+      "value": 5904,
       "rank": 23,
       "positionRank": 8,
       "url": "https://thetradecalc.com/dynasty/player/qb_patrickmahomes"
@@ -271,21 +271,10 @@
       "type": "player",
       "position": "WR",
       "team": "GB",
-      "value": 5834,
+      "value": 5854,
       "rank": 24,
       "positionRank": 8,
       "url": "https://thetradecalc.com/dynasty/player/wr_matthewgolden"
-    },
-    {
-      "id": "p27_early_1st",
-      "name": "2027 Early 1st",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 5741,
-      "rank": 25,
-      "positionRank": 3,
-      "url": null
     },
     {
       "id": "rb_ashtonjeanty",
@@ -293,21 +282,21 @@
       "type": "player",
       "position": "RB",
       "team": "LV",
-      "value": 5740,
-      "rank": 26,
+      "value": 5752,
+      "rank": 25,
       "positionRank": 5,
       "url": "https://thetradecalc.com/dynasty/player/rb_ashtonjeanty"
     },
     {
-      "id": "wr_drakelondon",
-      "name": "Drake London",
-      "type": "player",
-      "position": "WR",
-      "team": "ATL",
-      "value": 5731,
-      "rank": 27,
-      "positionRank": 9,
-      "url": "https://thetradecalc.com/dynasty/player/wr_drakelondon"
+      "id": "p27_early_1st",
+      "name": "2027 Early 1st",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 5750,
+      "rank": 26,
+      "positionRank": 3,
+      "url": null
     },
     {
       "id": "qb_jordanlove",
@@ -315,10 +304,21 @@
       "type": "player",
       "position": "QB",
       "team": "GB",
-      "value": 5695,
-      "rank": 28,
+      "value": 5705,
+      "rank": 27,
       "positionRank": 9,
       "url": "https://thetradecalc.com/dynasty/player/qb_jordanlove"
+    },
+    {
+      "id": "wr_drakelondon",
+      "name": "Drake London",
+      "type": "player",
+      "position": "WR",
+      "team": "ATL",
+      "value": 5691,
+      "rank": 28,
+      "positionRank": 9,
+      "url": "https://thetradecalc.com/dynasty/player/wr_drakelondon"
     },
     {
       "id": "qb_lamarjackson",
@@ -326,21 +326,10 @@
       "type": "player",
       "position": "QB",
       "team": "BAL",
-      "value": 5628,
+      "value": 5635,
       "rank": 29,
       "positionRank": 10,
       "url": "https://thetradecalc.com/dynasty/player/qb_lamarjackson"
-    },
-    {
-      "id": "wr_carnelltate",
-      "name": "Carnell Tate",
-      "type": "player",
-      "position": "WR",
-      "team": "TEN",
-      "value": 5564,
-      "rank": 30,
-      "positionRank": 10,
-      "url": "https://thetradecalc.com/dynasty/player/wr_carnelltate"
     },
     {
       "id": "p27_1_03",
@@ -348,10 +337,21 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 5540,
-      "rank": 31,
+      "value": 5564,
+      "rank": 30,
       "positionRank": 4,
       "url": null
+    },
+    {
+      "id": "wr_carnelltate",
+      "name": "Carnell Tate",
+      "type": "player",
+      "position": "WR",
+      "team": "TEN",
+      "value": 5562,
+      "rank": 31,
+      "positionRank": 10,
+      "url": "https://thetradecalc.com/dynasty/player/wr_carnelltate"
     },
     {
       "id": "rb_jeremiyahlove",
@@ -359,7 +359,7 @@
       "type": "player",
       "position": "RB",
       "team": "ARI",
-      "value": 5519,
+      "value": 5527,
       "rank": 32,
       "positionRank": 6,
       "url": "https://thetradecalc.com/dynasty/player/rb_jeremiyahlove"
@@ -370,7 +370,7 @@
       "type": "player",
       "position": "QB",
       "team": "HOU",
-      "value": 5501,
+      "value": 5516,
       "rank": 33,
       "positionRank": 11,
       "url": "https://thetradecalc.com/dynasty/player/qb_cjstroud"
@@ -381,21 +381,10 @@
       "type": "player",
       "position": "WR",
       "team": "CAR",
-      "value": 5378,
+      "value": 5423,
       "rank": 34,
       "positionRank": 11,
       "url": "https://thetradecalc.com/dynasty/player/wr_tetairoamcmillan"
-    },
-    {
-      "id": "wr_zayflowers",
-      "name": "Zay Flowers",
-      "type": "player",
-      "position": "WR",
-      "team": "BAL",
-      "value": 5269,
-      "rank": 35,
-      "positionRank": 12,
-      "url": "https://thetradecalc.com/dynasty/player/wr_zayflowers"
     },
     {
       "id": "wr_chrisolave",
@@ -403,9 +392,9 @@
       "type": "player",
       "position": "WR",
       "team": "NO",
-      "value": 5259,
-      "rank": 36,
-      "positionRank": 13,
+      "value": 5274,
+      "rank": 35,
+      "positionRank": 12,
       "url": "https://thetradecalc.com/dynasty/player/wr_chrisolave"
     },
     {
@@ -414,10 +403,21 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 5251,
-      "rank": 37,
+      "value": 5272,
+      "rank": 36,
       "positionRank": 5,
       "url": null
+    },
+    {
+      "id": "wr_zayflowers",
+      "name": "Zay Flowers",
+      "type": "player",
+      "position": "WR",
+      "team": "BAL",
+      "value": 5261,
+      "rank": 37,
+      "positionRank": 13,
+      "url": "https://thetradecalc.com/dynasty/player/wr_zayflowers"
     },
     {
       "id": "wr_christianwatson",
@@ -425,7 +425,7 @@
       "type": "player",
       "position": "WR",
       "team": "GB",
-      "value": 5210,
+      "value": 5217,
       "rank": 38,
       "positionRank": 14,
       "url": "https://thetradecalc.com/dynasty/player/wr_christianwatson"
@@ -436,7 +436,7 @@
       "type": "player",
       "position": "RB",
       "team": "IND",
-      "value": 5168,
+      "value": 5170,
       "rank": 39,
       "positionRank": 7,
       "url": "https://thetradecalc.com/dynasty/player/rb_jonathantaylor"
@@ -447,7 +447,7 @@
       "type": "player",
       "position": "RB",
       "team": "SF",
-      "value": 5164,
+      "value": 5168,
       "rank": 40,
       "positionRank": 8,
       "url": "https://thetradecalc.com/dynasty/player/rb_christianmccaffrey"
@@ -469,7 +469,7 @@
       "type": "player",
       "position": "WR",
       "team": "JAX",
-      "value": 5097,
+      "value": 5100,
       "rank": 42,
       "positionRank": 15,
       "url": "https://thetradecalc.com/dynasty/player/wr_parkerwashington"
@@ -480,7 +480,7 @@
       "type": "player",
       "position": "QB",
       "team": "LV",
-      "value": 5026,
+      "value": 5021,
       "rank": 43,
       "positionRank": 12,
       "url": "https://thetradecalc.com/dynasty/player/qb_fernandomendoza"
@@ -491,7 +491,7 @@
       "type": "player",
       "position": "WR",
       "team": "CHI",
-      "value": 4978,
+      "value": 4980,
       "rank": 44,
       "positionRank": 16,
       "url": "https://thetradecalc.com/dynasty/player/wr_lutherburden"
@@ -502,7 +502,7 @@
       "type": "player",
       "position": "QB",
       "team": "DAL",
-      "value": 4905,
+      "value": 4904,
       "rank": 45,
       "positionRank": 13,
       "url": "https://thetradecalc.com/dynasty/player/qb_dakprescott"
@@ -513,7 +513,7 @@
       "type": "player",
       "position": "TE",
       "team": "CHI",
-      "value": 4888,
+      "value": 4897,
       "rank": 46,
       "positionRank": 3,
       "url": "https://thetradecalc.com/dynasty/player/te_colstonloveland"
@@ -524,7 +524,7 @@
       "type": "player",
       "position": "WR",
       "team": "CIN",
-      "value": 4885,
+      "value": 4894,
       "rank": 47,
       "positionRank": 17,
       "url": "https://thetradecalc.com/dynasty/player/wr_teehiggins"
@@ -535,7 +535,7 @@
       "type": "player",
       "position": "WR",
       "team": "DAL",
-      "value": 4855,
+      "value": 4860,
       "rank": 48,
       "positionRank": 18,
       "url": "https://thetradecalc.com/dynasty/player/wr_georgepickens"
@@ -546,7 +546,7 @@
       "type": "player",
       "position": "WR",
       "team": "HOU",
-      "value": 4844,
+      "value": 4845,
       "rank": 49,
       "positionRank": 19,
       "url": "https://thetradecalc.com/dynasty/player/wr_nicocollins"
@@ -557,32 +557,10 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 4766,
+      "value": 4786,
       "rank": 50,
       "positionRank": 7,
       "url": null
-    },
-    {
-      "id": "p29_early_1st",
-      "name": "2029 Early 1st",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 4684,
-      "rank": 51,
-      "positionRank": 8,
-      "url": null
-    },
-    {
-      "id": "wr_garrettwilson",
-      "name": "Garrett Wilson",
-      "type": "player",
-      "position": "WR",
-      "team": "NYJ",
-      "value": 4684,
-      "rank": 52,
-      "positionRank": 20,
-      "url": "https://thetradecalc.com/dynasty/player/wr_garrettwilson"
     },
     {
       "id": "rb_chubahubbard",
@@ -590,10 +568,32 @@
       "type": "player",
       "position": "RB",
       "team": "CAR",
-      "value": 4680,
-      "rank": 53,
+      "value": 4697,
+      "rank": 51,
       "positionRank": 9,
       "url": "https://thetradecalc.com/dynasty/player/rb_chubahubbard"
+    },
+    {
+      "id": "wr_garrettwilson",
+      "name": "Garrett Wilson",
+      "type": "player",
+      "position": "WR",
+      "team": "NYJ",
+      "value": 4693,
+      "rank": 52,
+      "positionRank": 20,
+      "url": "https://thetradecalc.com/dynasty/player/wr_garrettwilson"
+    },
+    {
+      "id": "p29_early_1st",
+      "name": "2029 Early 1st",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 4679,
+      "rank": 53,
+      "positionRank": 8,
+      "url": null
     },
     {
       "id": "rb_devonachane",
@@ -601,7 +601,7 @@
       "type": "player",
       "position": "RB",
       "team": "MIA",
-      "value": 4649,
+      "value": 4654,
       "rank": 54,
       "positionRank": 10,
       "url": "https://thetradecalc.com/dynasty/player/rb_devonachane"
@@ -612,7 +612,7 @@
       "type": "player",
       "position": "QB",
       "team": "NYG",
-      "value": 4639,
+      "value": 4648,
       "rank": 55,
       "positionRank": 14,
       "url": "https://thetradecalc.com/dynasty/player/qb_jaxsondart"
@@ -623,7 +623,7 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 4608,
+      "value": 4626,
       "rank": 56,
       "positionRank": 9,
       "url": null
@@ -634,7 +634,7 @@
       "type": "player",
       "position": "TE",
       "team": "CLE",
-      "value": 4591,
+      "value": 4594,
       "rank": 57,
       "positionRank": 4,
       "url": "https://thetradecalc.com/dynasty/player/te_haroldfannin"
@@ -645,7 +645,7 @@
       "type": "player",
       "position": "RB",
       "team": "DEN",
-      "value": 4574,
+      "value": 4578,
       "rank": 58,
       "positionRank": 11,
       "url": "https://thetradecalc.com/dynasty/player/rb_jonahcoleman"
@@ -656,7 +656,7 @@
       "type": "player",
       "position": "RB",
       "team": "JAX",
-      "value": 4529,
+      "value": 4530,
       "rank": 59,
       "positionRank": 12,
       "url": "https://thetradecalc.com/dynasty/player/rb_bhayshultuten"
@@ -667,7 +667,7 @@
       "type": "player",
       "position": "RB",
       "team": "TB",
-      "value": 4521,
+      "value": 4515,
       "rank": 60,
       "positionRank": 13,
       "url": "https://thetradecalc.com/dynasty/player/rb_buckyirving"
@@ -678,7 +678,7 @@
       "type": "player",
       "position": "TE",
       "team": "NYG",
-      "value": 4487,
+      "value": 4492,
       "rank": 61,
       "positionRank": 5,
       "url": "https://thetradecalc.com/dynasty/player/te_isaiahlikely"
@@ -689,7 +689,7 @@
       "type": "player",
       "position": "QB",
       "team": "CAR",
-      "value": 4454,
+      "value": 4447,
       "rank": 62,
       "positionRank": 15,
       "url": "https://thetradecalc.com/dynasty/player/qb_bryceyoung"
@@ -700,7 +700,7 @@
       "type": "player",
       "position": "QB",
       "team": "TEN",
-      "value": 4345,
+      "value": 4376,
       "rank": 63,
       "positionRank": 16,
       "url": "https://thetradecalc.com/dynasty/player/qb_camward"
@@ -711,7 +711,7 @@
       "type": "player",
       "position": "TE",
       "team": "IND",
-      "value": 4312,
+      "value": 4313,
       "rank": 64,
       "positionRank": 6,
       "url": "https://thetradecalc.com/dynasty/player/te_tylerwarren"
@@ -722,10 +722,21 @@
       "type": "player",
       "position": "RB",
       "team": "LAC",
-      "value": 4281,
+      "value": 4285,
       "rank": 65,
       "positionRank": 14,
       "url": "https://thetradecalc.com/dynasty/player/rb_omarionhampton"
+    },
+    {
+      "id": "qb_jaredgoff",
+      "name": "Jared Goff",
+      "type": "player",
+      "position": "QB",
+      "team": "DET",
+      "value": 4283,
+      "rank": 66,
+      "positionRank": 17,
+      "url": "https://thetradecalc.com/dynasty/player/qb_jaredgoff"
     },
     {
       "id": "rb_javontewilliams",
@@ -733,8 +744,8 @@
       "type": "player",
       "position": "RB",
       "team": "DAL",
-      "value": 4278,
-      "rank": 66,
+      "value": 4277,
+      "rank": 67,
       "positionRank": 15,
       "url": "https://thetradecalc.com/dynasty/player/rb_javontewilliams"
     },
@@ -744,21 +755,10 @@
       "type": "player",
       "position": "WR",
       "team": "CHI",
-      "value": 4260,
-      "rank": 67,
+      "value": 4265,
+      "rank": 68,
       "positionRank": 21,
       "url": "https://thetradecalc.com/dynasty/player/wr_romeodunze"
-    },
-    {
-      "id": "qb_jaredgoff",
-      "name": "Jared Goff",
-      "type": "player",
-      "position": "QB",
-      "team": "DET",
-      "value": 4258,
-      "rank": 68,
-      "positionRank": 17,
-      "url": "https://thetradecalc.com/dynasty/player/qb_jaredgoff"
     },
     {
       "id": "qb_justinherbert",
@@ -766,7 +766,7 @@
       "type": "player",
       "position": "QB",
       "team": "LAC",
-      "value": 4252,
+      "value": 4256,
       "rank": 69,
       "positionRank": 18,
       "url": "https://thetradecalc.com/dynasty/player/qb_justinherbert"
@@ -777,7 +777,7 @@
       "type": "player",
       "position": "WR",
       "team": "PHI",
-      "value": 4194,
+      "value": 4224,
       "rank": 70,
       "positionRank": 22,
       "url": "https://thetradecalc.com/dynasty/player/wr_devontasmith"
@@ -788,32 +788,10 @@
       "type": "player",
       "position": "QB",
       "team": "DEN",
-      "value": 4193,
+      "value": 4201,
       "rank": 71,
       "positionRank": 19,
       "url": "https://thetradecalc.com/dynasty/player/qb_bonix"
-    },
-    {
-      "id": "wr_jordyntyson",
-      "name": "Jordyn Tyson",
-      "type": "player",
-      "position": "WR",
-      "team": "NO",
-      "value": 4156,
-      "rank": 72,
-      "positionRank": 23,
-      "url": "https://thetradecalc.com/dynasty/player/wr_jordyntyson"
-    },
-    {
-      "id": "p27_mid_1st",
-      "name": "2027 Mid 1st",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 4155,
-      "rank": 73,
-      "positionRank": 10,
-      "url": null
     },
     {
       "id": "p27_1_07",
@@ -821,9 +799,42 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 4145,
-      "rank": 74,
+      "value": 4161,
+      "rank": 72,
+      "positionRank": 10,
+      "url": null
+    },
+    {
+      "id": "p27_mid_1st",
+      "name": "2027 Mid 1st",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 4159,
+      "rank": 73,
       "positionRank": 11,
+      "url": null
+    },
+    {
+      "id": "wr_jordyntyson",
+      "name": "Jordyn Tyson",
+      "type": "player",
+      "position": "WR",
+      "team": "NO",
+      "value": 4157,
+      "rank": 74,
+      "positionRank": 23,
+      "url": "https://thetradecalc.com/dynasty/player/wr_jordyntyson"
+    },
+    {
+      "id": "p27_1_08",
+      "name": "2027 Pick 1.08",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 4045,
+      "rank": 75,
+      "positionRank": 12,
       "url": null
     },
     {
@@ -832,21 +843,10 @@
       "type": "player",
       "position": "RB",
       "team": "NYJ",
-      "value": 4040,
-      "rank": 75,
+      "value": 4037,
+      "rank": 76,
       "positionRank": 16,
       "url": "https://thetradecalc.com/dynasty/player/rb_breecehall"
-    },
-    {
-      "id": "p27_1_08",
-      "name": "2027 Pick 1.08",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 4028,
-      "rank": 76,
-      "positionRank": 12,
-      "url": null
     },
     {
       "id": "wr_kcconcepcion",
@@ -854,7 +854,7 @@
       "type": "player",
       "position": "WR",
       "team": "CLE",
-      "value": 4004,
+      "value": 4007,
       "rank": 77,
       "positionRank": 24,
       "url": "https://thetradecalc.com/dynasty/player/wr_kcconcepcion"
@@ -865,7 +865,7 @@
       "type": "player",
       "position": "TE",
       "team": "DET",
-      "value": 4003,
+      "value": 3999,
       "rank": 78,
       "positionRank": 7,
       "url": "https://thetradecalc.com/dynasty/player/te_samlaporta"
@@ -876,7 +876,7 @@
       "type": "player",
       "position": "RB",
       "team": "CHI",
-      "value": 3939,
+      "value": 3938,
       "rank": 79,
       "positionRank": 17,
       "url": "https://thetradecalc.com/dynasty/player/rb_dandreswift"
@@ -887,7 +887,7 @@
       "type": "player",
       "position": "RB",
       "team": "LAR",
-      "value": 3938,
+      "value": 3935,
       "rank": 80,
       "positionRank": 18,
       "url": "https://thetradecalc.com/dynasty/player/rb_blakecorum"
@@ -898,7 +898,7 @@
       "type": "player",
       "position": "QB",
       "team": "PHI",
-      "value": 3910,
+      "value": 3913,
       "rank": 81,
       "positionRank": 20,
       "url": "https://thetradecalc.com/dynasty/player/qb_jalenhurts"
@@ -909,7 +909,7 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 3886,
+      "value": 3902,
       "rank": 82,
       "positionRank": 13,
       "url": null
@@ -920,21 +920,10 @@
       "type": "player",
       "position": "WR",
       "team": "DET",
-      "value": 3858,
+      "value": 3859,
       "rank": 83,
       "positionRank": 25,
       "url": "https://thetradecalc.com/dynasty/player/wr_jamesonwilliams"
-    },
-    {
-      "id": "wr_emekaegbuka",
-      "name": "Emeka Egbuka",
-      "type": "player",
-      "position": "WR",
-      "team": "TB",
-      "value": 3852,
-      "rank": 84,
-      "positionRank": 26,
-      "url": "https://thetradecalc.com/dynasty/player/wr_emekaegbuka"
     },
     {
       "id": "p27_1_10",
@@ -942,10 +931,21 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 3836,
-      "rank": 85,
+      "value": 3852,
+      "rank": 84,
       "positionRank": 14,
       "url": null
+    },
+    {
+      "id": "wr_emekaegbuka",
+      "name": "Emeka Egbuka",
+      "type": "player",
+      "position": "WR",
+      "team": "TB",
+      "value": 3851,
+      "rank": 85,
+      "positionRank": 26,
+      "url": "https://thetradecalc.com/dynasty/player/wr_emekaegbuka"
     },
     {
       "id": "rb_chasebrown",
@@ -953,7 +953,7 @@
       "type": "player",
       "position": "RB",
       "team": "CIN",
-      "value": 3819,
+      "value": 3824,
       "rank": 86,
       "positionRank": 19,
       "url": "https://thetradecalc.com/dynasty/player/rb_chasebrown"
@@ -964,7 +964,7 @@
       "type": "player",
       "position": "RB",
       "team": "CLE",
-      "value": 3766,
+      "value": 3769,
       "rank": 87,
       "positionRank": 20,
       "url": "https://thetradecalc.com/dynasty/player/rb_quinshonjudkins"
@@ -975,21 +975,10 @@
       "type": "player",
       "position": "WR",
       "team": "LAC",
-      "value": 3760,
+      "value": 3763,
       "rank": 88,
       "positionRank": 27,
       "url": "https://thetradecalc.com/dynasty/player/wr_laddmcconkey"
-    },
-    {
-      "id": "p28_mid_1st",
-      "name": "2028 Mid 1st",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 3719,
-      "rank": 89,
-      "positionRank": 15,
-      "url": null
     },
     {
       "id": "p27_1_11",
@@ -997,7 +986,18 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 3708,
+      "value": 3725,
+      "rank": 89,
+      "positionRank": 15,
+      "url": null
+    },
+    {
+      "id": "p28_mid_1st",
+      "name": "2028 Mid 1st",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 3717,
       "rank": 90,
       "positionRank": 16,
       "url": null
@@ -1008,7 +1008,7 @@
       "type": "player",
       "position": "RB",
       "team": "LAR",
-      "value": 3689,
+      "value": 3684,
       "rank": 91,
       "positionRank": 21,
       "url": "https://thetradecalc.com/dynasty/player/rb_kyrenwilliams"
@@ -1019,21 +1019,10 @@
       "type": "player",
       "position": "TE",
       "team": "SF",
-      "value": 3638,
+      "value": 3643,
       "rank": 92,
       "positionRank": 8,
       "url": "https://thetradecalc.com/dynasty/player/te_georgekittle"
-    },
-    {
-      "id": "wr_rasheerice",
-      "name": "Rashee Rice",
-      "type": "player",
-      "position": "WR",
-      "team": "KC",
-      "value": 3545,
-      "rank": 93,
-      "positionRank": 28,
-      "url": "https://thetradecalc.com/dynasty/player/wr_rasheerice"
     },
     {
       "id": "p27_late_1st",
@@ -1041,10 +1030,21 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 3541,
-      "rank": 94,
+      "value": 3545,
+      "rank": 93,
       "positionRank": 17,
       "url": null
+    },
+    {
+      "id": "wr_rasheerice",
+      "name": "Rashee Rice",
+      "type": "player",
+      "position": "WR",
+      "team": "KC",
+      "value": 3535,
+      "rank": 94,
+      "positionRank": 28,
+      "url": "https://thetradecalc.com/dynasty/player/wr_rasheerice"
     },
     {
       "id": "p27_1_12",
@@ -1052,7 +1052,7 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 3511,
+      "value": 3525,
       "rank": 95,
       "positionRank": 18,
       "url": null
@@ -1063,7 +1063,7 @@
       "type": "player",
       "position": "WR",
       "team": "PHI",
-      "value": 3488,
+      "value": 3482,
       "rank": 96,
       "positionRank": 29,
       "url": "https://thetradecalc.com/dynasty/player/wr_makailemon"
@@ -1074,7 +1074,7 @@
       "type": "player",
       "position": "QB",
       "team": "NO",
-      "value": 3465,
+      "value": 3467,
       "rank": 97,
       "positionRank": 21,
       "url": "https://thetradecalc.com/dynasty/player/qb_tylershough"
@@ -1085,7 +1085,7 @@
       "type": "player",
       "position": "WR",
       "team": "CLE",
-      "value": 3432,
+      "value": 3431,
       "rank": 98,
       "positionRank": 30,
       "url": "https://thetradecalc.com/dynasty/player/wr_denzelboston"
@@ -1096,21 +1096,10 @@
       "type": "player",
       "position": "RB",
       "team": "NYG",
-      "value": 3414,
+      "value": 3401,
       "rank": 99,
       "positionRank": 22,
       "url": "https://thetradecalc.com/dynasty/player/rb_camskattebo"
-    },
-    {
-      "id": "p29_mid_1st",
-      "name": "2029 Mid 1st",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 3390,
-      "rank": 100,
-      "positionRank": 19,
-      "url": null
     },
     {
       "id": "rb_zachcharbonnet",
@@ -1119,9 +1108,20 @@
       "position": "RB",
       "team": "SEA",
       "value": 3388,
-      "rank": 101,
+      "rank": 100,
       "positionRank": 23,
       "url": "https://thetradecalc.com/dynasty/player/rb_zachcharbonnet"
+    },
+    {
+      "id": "p29_mid_1st",
+      "name": "2029 Mid 1st",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 3385,
+      "rank": 101,
+      "positionRank": 19,
+      "url": null
     },
     {
       "id": "rb_emmettjohnson",
@@ -1129,7 +1129,7 @@
       "type": "player",
       "position": "RB",
       "team": "KC",
-      "value": 3303,
+      "value": 3299,
       "rank": 102,
       "positionRank": 24,
       "url": "https://thetradecalc.com/dynasty/player/rb_emmettjohnson"
@@ -1140,7 +1140,7 @@
       "type": "player",
       "position": "RB",
       "team": "PIT",
-      "value": 3296,
+      "value": 3294,
       "rank": 103,
       "positionRank": 25,
       "url": "https://thetradecalc.com/dynasty/player/rb_jaylenwarren"
@@ -1151,7 +1151,7 @@
       "type": "player",
       "position": "WR",
       "team": "NYJ",
-      "value": 3277,
+      "value": 3275,
       "rank": 104,
       "positionRank": 31,
       "url": "https://thetradecalc.com/dynasty/player/wr_omarcooper"
@@ -1162,7 +1162,7 @@
       "type": "player",
       "position": "RB",
       "team": "SEA",
-      "value": 3273,
+      "value": 3272,
       "rank": 105,
       "positionRank": 26,
       "url": "https://thetradecalc.com/dynasty/player/rb_jadarianprice"
@@ -1173,21 +1173,10 @@
       "type": "player",
       "position": "TE",
       "team": "GB",
-      "value": 3272,
+      "value": 3271,
       "rank": 106,
       "positionRank": 9,
       "url": "https://thetradecalc.com/dynasty/player/te_tuckerkraft"
-    },
-    {
-      "id": "rb_derrickhenry",
-      "name": "Derrick Henry",
-      "type": "player",
-      "position": "RB",
-      "team": "BAL",
-      "value": 3250,
-      "rank": 107,
-      "positionRank": 27,
-      "url": "https://thetradecalc.com/dynasty/player/rb_derrickhenry"
     },
     {
       "id": "p27_2_01",
@@ -1195,10 +1184,21 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 3249,
-      "rank": 108,
+      "value": 3262,
+      "rank": 107,
       "positionRank": 20,
       "url": null
+    },
+    {
+      "id": "rb_derrickhenry",
+      "name": "Derrick Henry",
+      "type": "player",
+      "position": "RB",
+      "team": "BAL",
+      "value": 3241,
+      "rank": 108,
+      "positionRank": 27,
+      "url": "https://thetradecalc.com/dynasty/player/rb_derrickhenry"
     },
     {
       "id": "p27_early_2nd",
@@ -1206,7 +1206,7 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 3223,
+      "value": 3219,
       "rank": 109,
       "positionRank": 21,
       "url": null
@@ -1228,10 +1228,21 @@
       "type": "player",
       "position": "RB",
       "team": "PHI",
-      "value": 3187,
+      "value": 3177,
       "rank": 111,
       "positionRank": 29,
       "url": "https://thetradecalc.com/dynasty/player/rb_saquonbarkley"
+    },
+    {
+      "id": "p27_2_02",
+      "name": "2027 Pick 2.02",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 3171,
+      "rank": 112,
+      "positionRank": 22,
+      "url": null
     },
     {
       "id": "p28_late_1st",
@@ -1239,9 +1250,9 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 3169,
-      "rank": 112,
-      "positionRank": 22,
+      "value": 3168,
+      "rank": 113,
+      "positionRank": 23,
       "url": null
     },
     {
@@ -1250,21 +1261,10 @@
       "type": "player",
       "position": "WR",
       "team": "KC",
-      "value": 3161,
-      "rank": 113,
-      "positionRank": 32,
-      "url": "https://thetradecalc.com/dynasty/player/wr_joshdowns"
-    },
-    {
-      "id": "p27_2_02",
-      "name": "2027 Pick 2.02",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
       "value": 3157,
       "rank": 114,
-      "positionRank": 23,
-      "url": null
+      "positionRank": 32,
+      "url": "https://thetradecalc.com/dynasty/player/wr_joshdowns"
     },
     {
       "id": "qb_bakermayfield",
@@ -1283,7 +1283,7 @@
       "type": "player",
       "position": "RB",
       "team": "TEN",
-      "value": 3130,
+      "value": 3145,
       "rank": 116,
       "positionRank": 30,
       "url": "https://thetradecalc.com/dynasty/player/rb_tonypollard"
@@ -1294,21 +1294,10 @@
       "type": "player",
       "position": "WR",
       "team": "ARI",
-      "value": 3089,
+      "value": 3088,
       "rank": 117,
       "positionRank": 33,
       "url": "https://thetradecalc.com/dynasty/player/wr_michaelwilson"
-    },
-    {
-      "id": "qb_samdarnold",
-      "name": "Sam Darnold",
-      "type": "player",
-      "position": "QB",
-      "team": "SEA",
-      "value": 3031,
-      "rank": 118,
-      "positionRank": 23,
-      "url": "https://thetradecalc.com/dynasty/player/qb_samdarnold"
     },
     {
       "id": "p27_2_03",
@@ -1316,10 +1305,32 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 3030,
-      "rank": 119,
+      "value": 3043,
+      "rank": 118,
       "positionRank": 24,
       "url": null
+    },
+    {
+      "id": "qb_samdarnold",
+      "name": "Sam Darnold",
+      "type": "player",
+      "position": "QB",
+      "team": "SEA",
+      "value": 3030,
+      "rank": 119,
+      "positionRank": 23,
+      "url": "https://thetradecalc.com/dynasty/player/qb_samdarnold"
+    },
+    {
+      "id": "wr_djmoore",
+      "name": "D.J. Moore",
+      "type": "player",
+      "position": "WR",
+      "team": "BUF",
+      "value": 3019,
+      "rank": 120,
+      "positionRank": 34,
+      "url": "https://thetradecalc.com/dynasty/player/wr_djmoore"
     },
     {
       "id": "wr_jalencoker",
@@ -1327,9 +1338,9 @@
       "type": "player",
       "position": "WR",
       "team": "CAR",
-      "value": 3017,
-      "rank": 120,
-      "positionRank": 34,
+      "value": 3013,
+      "rank": 121,
+      "positionRank": 35,
       "url": "https://thetradecalc.com/dynasty/player/wr_jalencoker"
     },
     {
@@ -1338,21 +1349,10 @@
       "type": "player",
       "position": "RB",
       "team": "NE",
-      "value": 3017,
-      "rank": 121,
+      "value": 3013,
+      "rank": 122,
       "positionRank": 31,
       "url": "https://thetradecalc.com/dynasty/player/rb_treveyonhenderson"
-    },
-    {
-      "id": "wr_djmoore",
-      "name": "D.J. Moore",
-      "type": "player",
-      "position": "WR",
-      "team": "BUF",
-      "value": 3015,
-      "rank": 122,
-      "positionRank": 35,
-      "url": "https://thetradecalc.com/dynasty/player/wr_djmoore"
     },
     {
       "id": "wr_antoniowilliams",
@@ -1382,7 +1382,7 @@
       "type": "player",
       "position": "TE",
       "team": "BUF",
-      "value": 2961,
+      "value": 2955,
       "rank": 125,
       "positionRank": 11,
       "url": "https://thetradecalc.com/dynasty/player/te_daltonkincaid"
@@ -1404,7 +1404,7 @@
       "type": "player",
       "position": "RB",
       "team": "NO",
-      "value": 2929,
+      "value": 2914,
       "rank": 127,
       "positionRank": 33,
       "url": "https://thetradecalc.com/dynasty/player/rb_travisetienne"
@@ -1415,10 +1415,21 @@
       "type": "player",
       "position": "RB",
       "team": "NYJ",
-      "value": 2905,
+      "value": 2911,
       "rank": 128,
       "positionRank": 34,
       "url": "https://thetradecalc.com/dynasty/player/rb_braelonallen"
+    },
+    {
+      "id": "p27_2_04",
+      "name": "2027 Pick 2.04",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 2891,
+      "rank": 129,
+      "positionRank": 25,
+      "url": null
     },
     {
       "id": "p29_late_1st",
@@ -1426,9 +1437,9 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2888,
-      "rank": 129,
-      "positionRank": 25,
+      "value": 2885,
+      "rank": 130,
+      "positionRank": 26,
       "url": null
     },
     {
@@ -1437,21 +1448,10 @@
       "type": "player",
       "position": "RB",
       "team": "CHI",
-      "value": 2885,
-      "rank": 130,
+      "value": 2884,
+      "rank": 131,
       "positionRank": 35,
       "url": "https://thetradecalc.com/dynasty/player/rb_kylemonangai"
-    },
-    {
-      "id": "p27_2_04",
-      "name": "2027 Pick 2.04",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 2879,
-      "rank": 131,
-      "positionRank": 26,
-      "url": null
     },
     {
       "id": "p28_early_2nd",
@@ -1459,7 +1459,7 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2876,
+      "value": 2871,
       "rank": 132,
       "positionRank": 27,
       "url": null
@@ -1470,10 +1470,21 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2825,
+      "value": 2836,
       "rank": 133,
       "positionRank": 28,
       "url": null
+    },
+    {
+      "id": "wr_patbryant",
+      "name": "Pat Bryant",
+      "type": "player",
+      "position": "WR",
+      "team": "DEN",
+      "value": 2811,
+      "rank": 134,
+      "positionRank": 37,
+      "url": "https://thetradecalc.com/dynasty/player/wr_patbryant"
     },
     {
       "id": "p27_mid_2nd",
@@ -1481,8 +1492,8 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2809,
-      "rank": 134,
+      "value": 2805,
+      "rank": 135,
       "positionRank": 29,
       "url": null
     },
@@ -1492,8 +1503,8 @@
       "type": "player",
       "position": "RB",
       "team": "MIA",
-      "value": 2804,
-      "rank": 135,
+      "value": 2798,
+      "rank": 136,
       "positionRank": 36,
       "url": "https://thetradecalc.com/dynasty/player/rb_olliegordon"
     },
@@ -1503,21 +1514,10 @@
       "type": "player",
       "position": "WR",
       "team": "HOU",
-      "value": 2798,
-      "rank": 136,
-      "positionRank": 37,
-      "url": "https://thetradecalc.com/dynasty/player/wr_marvinharrisonjr"
-    },
-    {
-      "id": "wr_patbryant",
-      "name": "Pat Bryant",
-      "type": "player",
-      "position": "WR",
-      "team": "DEN",
-      "value": 2798,
+      "value": 2795,
       "rank": 137,
       "positionRank": 38,
-      "url": "https://thetradecalc.com/dynasty/player/wr_patbryant"
+      "url": "https://thetradecalc.com/dynasty/player/wr_marvinharrisonjr"
     },
     {
       "id": "wr_jaylenwaddle",
@@ -1525,21 +1525,10 @@
       "type": "player",
       "position": "WR",
       "team": "DEN",
-      "value": 2775,
+      "value": 2769,
       "rank": 138,
       "positionRank": 39,
       "url": "https://thetradecalc.com/dynasty/player/wr_jaylenwaddle"
-    },
-    {
-      "id": "qb_matthewstafford",
-      "name": "Matthew Stafford",
-      "type": "player",
-      "position": "QB",
-      "team": "LAR",
-      "value": 2765,
-      "rank": 139,
-      "positionRank": 24,
-      "url": "https://thetradecalc.com/dynasty/player/qb_matthewstafford"
     },
     {
       "id": "p27_2_06",
@@ -1547,9 +1536,31 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2756,
-      "rank": 140,
+      "value": 2766,
+      "rank": 139,
       "positionRank": 30,
+      "url": null
+    },
+    {
+      "id": "qb_matthewstafford",
+      "name": "Matthew Stafford",
+      "type": "player",
+      "position": "QB",
+      "team": "LAR",
+      "value": 2763,
+      "rank": 140,
+      "positionRank": 24,
+      "url": "https://thetradecalc.com/dynasty/player/qb_matthewstafford"
+    },
+    {
+      "id": "p29_early_2nd",
+      "name": "2029 Early 2nd",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 2759,
+      "rank": 141,
+      "positionRank": 31,
       "url": null
     },
     {
@@ -1558,8 +1569,8 @@
       "type": "player",
       "position": "QB",
       "team": "LAR",
-      "value": 2755,
-      "rank": 141,
+      "value": 2758,
+      "rank": 142,
       "positionRank": 25,
       "url": "https://thetradecalc.com/dynasty/player/qb_tysimpson"
     },
@@ -1569,54 +1580,10 @@
       "type": "player",
       "position": "WR",
       "team": "MIA",
-      "value": 2752,
-      "rank": 142,
-      "positionRank": 40,
-      "url": "https://thetradecalc.com/dynasty/player/wr_calebdouglas"
-    },
-    {
-      "id": "p29_early_2nd",
-      "name": "2029 Early 2nd",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
       "value": 2751,
       "rank": 143,
-      "positionRank": 31,
-      "url": null
-    },
-    {
-      "id": "wr_ajbrown",
-      "name": "A.J. Brown",
-      "type": "player",
-      "position": "WR",
-      "team": "NE",
-      "value": 2726,
-      "rank": 144,
-      "positionRank": 41,
-      "url": "https://thetradecalc.com/dynasty/player/wr_ajbrown"
-    },
-    {
-      "id": "qb_jjmccarthy",
-      "name": "J.J. McCarthy",
-      "type": "player",
-      "position": "QB",
-      "team": "NYG",
-      "value": 2719,
-      "rank": 145,
-      "positionRank": 26,
-      "url": "https://thetradecalc.com/dynasty/player/qb_jjmccarthy"
-    },
-    {
-      "id": "wr_davanteadams",
-      "name": "Davante Adams",
-      "type": "player",
-      "position": "WR",
-      "team": "LAR",
-      "value": 2714,
-      "rank": 146,
-      "positionRank": 42,
-      "url": "https://thetradecalc.com/dynasty/player/wr_davanteadams"
+      "positionRank": 40,
+      "url": "https://thetradecalc.com/dynasty/player/wr_calebdouglas"
     },
     {
       "id": "qb_shedeursanders",
@@ -1624,10 +1591,43 @@
       "type": "player",
       "position": "QB",
       "team": "CLE",
-      "value": 2712,
-      "rank": 147,
-      "positionRank": 27,
+      "value": 2714,
+      "rank": 144,
+      "positionRank": 26,
       "url": "https://thetradecalc.com/dynasty/player/qb_shedeursanders"
+    },
+    {
+      "id": "qb_jjmccarthy",
+      "name": "J.J. McCarthy",
+      "type": "player",
+      "position": "QB",
+      "team": "NYG",
+      "value": 2712,
+      "rank": 145,
+      "positionRank": 27,
+      "url": "https://thetradecalc.com/dynasty/player/qb_jjmccarthy"
+    },
+    {
+      "id": "wr_ajbrown",
+      "name": "A.J. Brown",
+      "type": "player",
+      "position": "WR",
+      "team": "NE",
+      "value": 2706,
+      "rank": 146,
+      "positionRank": 41,
+      "url": "https://thetradecalc.com/dynasty/player/wr_ajbrown"
+    },
+    {
+      "id": "wr_davanteadams",
+      "name": "Davante Adams",
+      "type": "player",
+      "position": "WR",
+      "team": "LAR",
+      "value": 2705,
+      "rank": 147,
+      "positionRank": 42,
+      "url": "https://thetradecalc.com/dynasty/player/wr_davanteadams"
     },
     {
       "id": "wr_mikeevans",
@@ -1646,7 +1646,7 @@
       "type": "player",
       "position": "RB",
       "team": "DEN",
-      "value": 2665,
+      "value": 2655,
       "rank": 149,
       "positionRank": 37,
       "url": "https://thetradecalc.com/dynasty/player/rb_rjharvey"
@@ -1657,7 +1657,7 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2639,
+      "value": 2650,
       "rank": 150,
       "positionRank": 32,
       "url": null
@@ -1668,7 +1668,7 @@
       "type": "player",
       "position": "WR",
       "team": "SF",
-      "value": 2633,
+      "value": 2629,
       "rank": 151,
       "positionRank": 44,
       "url": "https://thetradecalc.com/dynasty/player/wr_dezhaunstribling"
@@ -1679,7 +1679,7 @@
       "type": "player",
       "position": "TE",
       "team": "MIN",
-      "value": 2615,
+      "value": 2623,
       "rank": 152,
       "positionRank": 12,
       "url": "https://thetradecalc.com/dynasty/player/te_tjhockenson"
@@ -1690,10 +1690,21 @@
       "type": "player",
       "position": "TE",
       "team": "ATL",
-      "value": 2612,
+      "value": 2622,
       "rank": 153,
       "positionRank": 13,
       "url": "https://thetradecalc.com/dynasty/player/te_kylepitts"
+    },
+    {
+      "id": "wr_jordanaddison",
+      "name": "Jordan Addison",
+      "type": "player",
+      "position": "WR",
+      "team": "MIN",
+      "value": 2571,
+      "rank": 154,
+      "positionRank": 45,
+      "url": "https://thetradecalc.com/dynasty/player/wr_jordanaddison"
     },
     {
       "id": "qb_anthonyrichardson",
@@ -1701,8 +1712,8 @@
       "type": "player",
       "position": "QB",
       "team": "IND",
-      "value": 2564,
-      "rank": 154,
+      "value": 2563,
+      "rank": 155,
       "positionRank": 28,
       "url": "https://thetradecalc.com/dynasty/player/qb_anthonyrichardson"
     },
@@ -1712,32 +1723,10 @@
       "type": "player",
       "position": "WR",
       "team": "PIT",
-      "value": 2562,
-      "rank": 155,
-      "positionRank": 45,
-      "url": "https://thetradecalc.com/dynasty/player/wr_germiebernard"
-    },
-    {
-      "id": "qb_kirkcousins",
-      "name": "Kirk Cousins",
-      "type": "player",
-      "position": "QB",
-      "team": "MIN",
-      "value": 2546,
+      "value": 2563,
       "rank": 156,
-      "positionRank": 29,
-      "url": "https://thetradecalc.com/dynasty/player/qb_kirkcousins"
-    },
-    {
-      "id": "wr_jordanaddison",
-      "name": "Jordan Addison",
-      "type": "player",
-      "position": "WR",
-      "team": "MIN",
-      "value": 2545,
-      "rank": 157,
       "positionRank": 46,
-      "url": "https://thetradecalc.com/dynasty/player/wr_jordanaddison"
+      "url": "https://thetradecalc.com/dynasty/player/wr_germiebernard"
     },
     {
       "id": "rb_jacorycroskeymerritt",
@@ -1745,10 +1734,21 @@
       "type": "player",
       "position": "RB",
       "team": "WAS",
-      "value": 2542,
-      "rank": 158,
+      "value": 2541,
+      "rank": 157,
       "positionRank": 38,
       "url": "https://thetradecalc.com/dynasty/player/rb_jacorycroskeymerritt"
+    },
+    {
+      "id": "qb_kirkcousins",
+      "name": "Kirk Cousins",
+      "type": "player",
+      "position": "QB",
+      "team": "MIN",
+      "value": 2541,
+      "rank": 158,
+      "positionRank": 29,
+      "url": "https://thetradecalc.com/dynasty/player/qb_kirkcousins"
     },
     {
       "id": "p27_late_2nd",
@@ -1756,7 +1756,7 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2528,
+      "value": 2524,
       "rank": 159,
       "positionRank": 33,
       "url": null
@@ -1767,7 +1767,7 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2512,
+      "value": 2522,
       "rank": 160,
       "positionRank": 34,
       "url": null
@@ -1778,7 +1778,7 @@
       "type": "player",
       "position": "RB",
       "team": "SF",
-      "value": 2508,
+      "value": 2509,
       "rank": 161,
       "positionRank": 39,
       "url": "https://thetradecalc.com/dynasty/player/rb_kaelonblack"
@@ -1789,7 +1789,7 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2506,
+      "value": 2502,
       "rank": 162,
       "positionRank": 35,
       "url": null
@@ -1800,7 +1800,7 @@
       "type": "player",
       "position": "WR",
       "team": "IND",
-      "value": 2501,
+      "value": 2495,
       "rank": 163,
       "positionRank": 47,
       "url": "https://thetradecalc.com/dynasty/player/wr_alecpierce"
@@ -1811,7 +1811,7 @@
       "type": "player",
       "position": "QB",
       "team": "ATL",
-      "value": 2485,
+      "value": 2486,
       "rank": 164,
       "positionRank": 30,
       "url": "https://thetradecalc.com/dynasty/player/qb_michaelpenixjr"
@@ -1822,7 +1822,7 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2472,
+      "value": 2482,
       "rank": 165,
       "positionRank": 36,
       "url": null
@@ -1844,7 +1844,7 @@
       "type": "player",
       "position": "WR",
       "team": "JAX",
-      "value": 2456,
+      "value": 2445,
       "rank": 167,
       "positionRank": 49,
       "url": "https://thetradecalc.com/dynasty/player/wr_brianthomasjr"
@@ -1855,7 +1855,7 @@
       "type": "player",
       "position": "WR",
       "team": "NYG",
-      "value": 2443,
+      "value": 2434,
       "rank": 168,
       "positionRank": 50,
       "url": "https://thetradecalc.com/dynasty/player/wr_malachifields"
@@ -1866,7 +1866,7 @@
       "type": "player",
       "position": "QB",
       "team": "MIA",
-      "value": 2434,
+      "value": 2430,
       "rank": 169,
       "positionRank": 31,
       "url": "https://thetradecalc.com/dynasty/player/qb_malikwillis"
@@ -1877,7 +1877,7 @@
       "type": "player",
       "position": "WR",
       "team": "BUF",
-      "value": 2419,
+      "value": 2420,
       "rank": 170,
       "positionRank": 51,
       "url": "https://thetradecalc.com/dynasty/player/wr_khalilshakir"
@@ -1888,7 +1888,7 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2406,
+      "value": 2415,
       "rank": 171,
       "positionRank": 37,
       "url": null
@@ -1899,9 +1899,20 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2398,
+      "value": 2404,
       "rank": 172,
       "positionRank": 38,
+      "url": null
+    },
+    {
+      "id": "p27_2_11",
+      "name": "2027 Pick 2.11",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 2383,
+      "rank": 173,
+      "positionRank": 39,
       "url": null
     },
     {
@@ -1910,21 +1921,10 @@
       "type": "player",
       "position": "TE",
       "team": "JAX",
-      "value": 2395,
-      "rank": 173,
+      "value": 2381,
+      "rank": 174,
       "positionRank": 14,
       "url": "https://thetradecalc.com/dynasty/player/te_brentonstrange"
-    },
-    {
-      "id": "p27_2_11",
-      "name": "2027 Pick 2.11",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 2374,
-      "rank": 174,
-      "positionRank": 39,
-      "url": null
     },
     {
       "id": "p27_2_12",
@@ -1932,9 +1932,20 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2343,
+      "value": 2352,
       "rank": 175,
       "positionRank": 40,
+      "url": null
+    },
+    {
+      "id": "p27_3_01",
+      "name": "2027 Pick 3.01",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 2321,
+      "rank": 176,
+      "positionRank": 41,
       "url": null
     },
     {
@@ -1943,21 +1954,10 @@
       "type": "player",
       "position": "QB",
       "team": "CLE",
-      "value": 2315,
-      "rank": 176,
+      "value": 2310,
+      "rank": 177,
       "positionRank": 32,
       "url": "https://thetradecalc.com/dynasty/player/qb_deshaunwatson"
-    },
-    {
-      "id": "p27_3_01",
-      "name": "2027 Pick 3.01",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 2313,
-      "rank": 177,
-      "positionRank": 41,
-      "url": null
     },
     {
       "id": "rb_tylerallgeier",
@@ -1965,21 +1965,10 @@
       "type": "player",
       "position": "RB",
       "team": "ARI",
-      "value": 2297,
+      "value": 2294,
       "rank": 178,
       "positionRank": 40,
       "url": "https://thetradecalc.com/dynasty/player/rb_tylerallgeier"
-    },
-    {
-      "id": "te_traviskelce",
-      "name": "Travis Kelce",
-      "type": "player",
-      "position": "TE",
-      "team": "KC",
-      "value": 2287,
-      "rank": 179,
-      "positionRank": 15,
-      "url": "https://thetradecalc.com/dynasty/player/te_traviskelce"
     },
     {
       "id": "p27_3_02",
@@ -1987,10 +1976,21 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2283,
-      "rank": 180,
+      "value": 2292,
+      "rank": 179,
       "positionRank": 42,
       "url": null
+    },
+    {
+      "id": "te_traviskelce",
+      "name": "Travis Kelce",
+      "type": "player",
+      "position": "TE",
+      "team": "KC",
+      "value": 2283,
+      "rank": 180,
+      "positionRank": 15,
+      "url": "https://thetradecalc.com/dynasty/player/te_traviskelce"
     },
     {
       "id": "rb_mikewashington",
@@ -2009,7 +2009,7 @@
       "type": "player",
       "position": "RB",
       "team": "HOU",
-      "value": 2268,
+      "value": 2266,
       "rank": 182,
       "positionRank": 42,
       "url": "https://thetradecalc.com/dynasty/player/rb_woodymarks"
@@ -2020,10 +2020,21 @@
       "type": "player",
       "position": "RB",
       "team": "HOU",
-      "value": 2262,
+      "value": 2261,
       "rank": 183,
       "positionRank": 43,
       "url": "https://thetradecalc.com/dynasty/player/rb_davidmontgomery"
+    },
+    {
+      "id": "wr_stefondiggs",
+      "name": "Stefon Diggs",
+      "type": "player",
+      "position": "WR",
+      "team": "WAS",
+      "value": 2261,
+      "rank": 184,
+      "positionRank": 52,
+      "url": "https://thetradecalc.com/dynasty/player/wr_stefondiggs"
     },
     {
       "id": "te_eliraridon",
@@ -2031,8 +2042,8 @@
       "type": "player",
       "position": "TE",
       "team": "NE",
-      "value": 2261,
-      "rank": 184,
+      "value": 2257,
+      "rank": 185,
       "positionRank": 16,
       "url": "https://thetradecalc.com/dynasty/player/te_eliraridon"
     },
@@ -2042,32 +2053,10 @@
       "type": "player",
       "position": "WR",
       "team": "BAL",
-      "value": 2259,
-      "rank": 185,
-      "positionRank": 52,
-      "url": "https://thetradecalc.com/dynasty/player/wr_jakobilane"
-    },
-    {
-      "id": "p28_late_2nd",
-      "name": "2028 Late 2nd",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
       "value": 2255,
       "rank": 186,
-      "positionRank": 43,
-      "url": null
-    },
-    {
-      "id": "wr_stefondiggs",
-      "name": "Stefon Diggs",
-      "type": "player",
-      "position": "WR",
-      "team": "WAS",
-      "value": 2254,
-      "rank": 187,
       "positionRank": 53,
-      "url": "https://thetradecalc.com/dynasty/player/wr_stefondiggs"
+      "url": "https://thetradecalc.com/dynasty/player/wr_jakobilane"
     },
     {
       "id": "rb_seantucker",
@@ -2075,10 +2064,32 @@
       "type": "player",
       "position": "RB",
       "team": "TB",
-      "value": 2242,
-      "rank": 188,
+      "value": 2254,
+      "rank": 187,
       "positionRank": 44,
       "url": "https://thetradecalc.com/dynasty/player/rb_seantucker"
+    },
+    {
+      "id": "p28_late_2nd",
+      "name": "2028 Late 2nd",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 2252,
+      "rank": 188,
+      "positionRank": 43,
+      "url": null
+    },
+    {
+      "id": "p27_3_03",
+      "name": "2027 Pick 3.03",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 2230,
+      "rank": 189,
+      "positionRank": 44,
+      "url": null
     },
     {
       "id": "qb_joemilton",
@@ -2087,20 +2098,9 @@
       "position": "QB",
       "team": "PHI",
       "value": 2229,
-      "rank": 189,
+      "rank": 190,
       "positionRank": 33,
       "url": "https://thetradecalc.com/dynasty/player/qb_joemilton"
-    },
-    {
-      "id": "p27_3_03",
-      "name": "2027 Pick 3.03",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 2222,
-      "rank": 190,
-      "positionRank": 44,
-      "url": null
     },
     {
       "id": "rb_dylansampson",
@@ -2108,7 +2108,7 @@
       "type": "player",
       "position": "RB",
       "team": "CLE",
-      "value": 2212,
+      "value": 2222,
       "rank": 191,
       "positionRank": 45,
       "url": "https://thetradecalc.com/dynasty/player/rb_dylansampson"
@@ -2119,21 +2119,10 @@
       "type": "player",
       "position": "RB",
       "team": "CAR",
-      "value": 2205,
+      "value": 2206,
       "rank": 192,
       "positionRank": 46,
       "url": "https://thetradecalc.com/dynasty/player/rb_jonathonbrooks"
-    },
-    {
-      "id": "wr_jakobimeyers",
-      "name": "Jakobi Meyers",
-      "type": "player",
-      "position": "WR",
-      "team": "JAX",
-      "value": 2194,
-      "rank": 193,
-      "positionRank": 54,
-      "url": "https://thetradecalc.com/dynasty/player/wr_jakobimeyers"
     },
     {
       "id": "p27_3_04",
@@ -2141,10 +2130,21 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2193,
-      "rank": 194,
+      "value": 2201,
+      "rank": 193,
       "positionRank": 45,
       "url": null
+    },
+    {
+      "id": "wr_jakobimeyers",
+      "name": "Jakobi Meyers",
+      "type": "player",
+      "position": "WR",
+      "team": "JAX",
+      "value": 2193,
+      "rank": 194,
+      "positionRank": 54,
+      "url": "https://thetradecalc.com/dynasty/player/wr_jakobimeyers"
     },
     {
       "id": "qb_genosmith",
@@ -2152,7 +2152,7 @@
       "type": "player",
       "position": "QB",
       "team": "NYJ",
-      "value": 2189,
+      "value": 2186,
       "rank": 195,
       "positionRank": 34,
       "url": "https://thetradecalc.com/dynasty/player/qb_genosmith"
@@ -2185,7 +2185,7 @@
       "type": "player",
       "position": "RB",
       "team": "MIN",
-      "value": 2179,
+      "value": 2180,
       "rank": 198,
       "positionRank": 47,
       "url": "https://thetradecalc.com/dynasty/player/rb_jordanmason"
@@ -2196,7 +2196,7 @@
       "type": "player",
       "position": "WR",
       "team": "TB",
-      "value": 2173,
+      "value": 2176,
       "rank": 199,
       "positionRank": 57,
       "url": "https://thetradecalc.com/dynasty/player/wr_tedhurst"
@@ -2207,20 +2207,9 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2164,
+      "value": 2172,
       "rank": 200,
       "positionRank": 46,
-      "url": null
-    },
-    {
-      "id": "p27_early_3rd",
-      "name": "2027 Early 3rd",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 2159,
-      "rank": 201,
-      "positionRank": 47,
       "url": null
     },
     {
@@ -2229,7 +2218,18 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2158,
+      "value": 2163,
+      "rank": 201,
+      "positionRank": 47,
+      "url": null
+    },
+    {
+      "id": "p27_early_3rd",
+      "name": "2027 Early 3rd",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 2162,
       "rank": 202,
       "positionRank": 48,
       "url": null
@@ -2240,7 +2240,7 @@
       "type": "player",
       "position": "QB",
       "team": "ATL",
-      "value": 2153,
+      "value": 2156,
       "rank": 203,
       "positionRank": 35,
       "url": "https://thetradecalc.com/dynasty/player/qb_danieljones"
@@ -2251,21 +2251,10 @@
       "type": "player",
       "position": "WR",
       "team": "NYJ",
-      "value": 2149,
+      "value": 2148,
       "rank": 204,
       "positionRank": 58,
       "url": "https://thetradecalc.com/dynasty/player/wr_adonaimitchell"
-    },
-    {
-      "id": "qb_macjones",
-      "name": "Mac Jones",
-      "type": "player",
-      "position": "QB",
-      "team": "SF",
-      "value": 2145,
-      "rank": 205,
-      "positionRank": 36,
-      "url": "https://thetradecalc.com/dynasty/player/qb_macjones"
     },
     {
       "id": "p27_3_06",
@@ -2273,10 +2262,32 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2136,
-      "rank": 206,
+      "value": 2144,
+      "rank": 205,
       "positionRank": 49,
       "url": null
+    },
+    {
+      "id": "qb_macjones",
+      "name": "Mac Jones",
+      "type": "player",
+      "position": "QB",
+      "team": "SF",
+      "value": 2144,
+      "rank": 206,
+      "positionRank": 36,
+      "url": "https://thetradecalc.com/dynasty/player/qb_macjones"
+    },
+    {
+      "id": "wr_tretucker",
+      "name": "Tre Tucker",
+      "type": "player",
+      "position": "WR",
+      "team": "LV",
+      "value": 2141,
+      "rank": 207,
+      "positionRank": 59,
+      "url": "https://thetradecalc.com/dynasty/player/wr_tretucker"
     },
     {
       "id": "te_terranceferguson",
@@ -2284,32 +2295,21 @@
       "type": "player",
       "position": "TE",
       "team": "LAR",
-      "value": 2131,
-      "rank": 207,
+      "value": 2125,
+      "rank": 208,
       "positionRank": 17,
       "url": "https://thetradecalc.com/dynasty/player/te_terranceferguson"
     },
     {
-      "id": "wr_chrisbell",
-      "name": "Chris Bell",
-      "type": "player",
-      "position": "WR",
-      "team": "MIA",
-      "value": 2124,
-      "rank": 208,
-      "positionRank": 59,
-      "url": "https://thetradecalc.com/dynasty/player/wr_chrisbell"
-    },
-    {
-      "id": "qb_carsonbeck",
-      "name": "Carson Beck",
-      "type": "player",
-      "position": "QB",
-      "team": "ARI",
-      "value": 2117,
+      "id": "p27_3_07",
+      "name": "2027 Pick 3.07",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 2116,
       "rank": 209,
-      "positionRank": 37,
-      "url": "https://thetradecalc.com/dynasty/player/qb_carsonbeck"
+      "positionRank": 50,
+      "url": null
     },
     {
       "id": "te_elistowers",
@@ -2323,15 +2323,15 @@
       "url": "https://thetradecalc.com/dynasty/player/te_elistowers"
     },
     {
-      "id": "wr_tretucker",
-      "name": "Tre Tucker",
+      "id": "wr_chrisbell",
+      "name": "Chris Bell",
       "type": "player",
       "position": "WR",
-      "team": "LV",
-      "value": 2112,
+      "team": "MIA",
+      "value": 2114,
       "rank": 211,
       "positionRank": 60,
-      "url": "https://thetradecalc.com/dynasty/player/wr_tretucker"
+      "url": "https://thetradecalc.com/dynasty/player/wr_chrisbell"
     },
     {
       "id": "wr_quentinjohnston",
@@ -2345,15 +2345,15 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_quentinjohnston"
     },
     {
-      "id": "p27_3_07",
-      "name": "2027 Pick 3.07",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 2108,
+      "id": "qb_carsonbeck",
+      "name": "Carson Beck",
+      "type": "player",
+      "position": "QB",
+      "team": "ARI",
+      "value": 2107,
       "rank": 213,
-      "positionRank": 50,
-      "url": null
+      "positionRank": 37,
+      "url": "https://thetradecalc.com/dynasty/player/qb_carsonbeck"
     },
     {
       "id": "wr_tankdell",
@@ -2361,21 +2361,10 @@
       "type": "player",
       "position": "WR",
       "team": "HOU",
-      "value": 2093,
+      "value": 2094,
       "rank": 214,
       "positionRank": 62,
       "url": "https://thetradecalc.com/dynasty/player/wr_tankdell"
-    },
-    {
-      "id": "wr_terrymclaurin",
-      "name": "Terry McLaurin",
-      "type": "player",
-      "position": "WR",
-      "team": "WAS",
-      "value": 2087,
-      "rank": 215,
-      "positionRank": 63,
-      "url": "https://thetradecalc.com/dynasty/player/wr_terrymclaurin"
     },
     {
       "id": "p27_3_08",
@@ -2383,10 +2372,21 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2080,
-      "rank": 216,
+      "value": 2088,
+      "rank": 215,
       "positionRank": 51,
       "url": null
+    },
+    {
+      "id": "wr_terrymclaurin",
+      "name": "Terry McLaurin",
+      "type": "player",
+      "position": "WR",
+      "team": "WAS",
+      "value": 2088,
+      "rank": 216,
+      "positionRank": 63,
+      "url": "https://thetradecalc.com/dynasty/player/wr_terrymclaurin"
     },
     {
       "id": "rb_chrisrodriguez",
@@ -2394,21 +2394,10 @@
       "type": "player",
       "position": "RB",
       "team": "JAX",
-      "value": 2075,
+      "value": 2073,
       "rank": 217,
       "positionRank": 48,
       "url": "https://thetradecalc.com/dynasty/player/rb_chrisrodriguez"
-    },
-    {
-      "id": "wr_wandalerobinson",
-      "name": "Wan'Dale Robinson",
-      "type": "player",
-      "position": "WR",
-      "team": "TEN",
-      "value": 2074,
-      "rank": 218,
-      "positionRank": 64,
-      "url": "https://thetradecalc.com/dynasty/player/wr_wandalerobinson"
     },
     {
       "id": "rb_aaronjones",
@@ -2417,9 +2406,20 @@
       "position": "RB",
       "team": "MIN",
       "value": 2067,
-      "rank": 219,
+      "rank": 218,
       "positionRank": 49,
       "url": "https://thetradecalc.com/dynasty/player/rb_aaronjones"
+    },
+    {
+      "id": "wr_wandalerobinson",
+      "name": "Wan'Dale Robinson",
+      "type": "player",
+      "position": "WR",
+      "team": "TEN",
+      "value": 2067,
+      "rank": 219,
+      "positionRank": 64,
+      "url": "https://thetradecalc.com/dynasty/player/wr_wandalerobinson"
     },
     {
       "id": "te_chigokonkwo",
@@ -2449,20 +2449,9 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2047,
+      "value": 2056,
       "rank": 222,
       "positionRank": 52,
-      "url": null
-    },
-    {
-      "id": "p28_early_3rd",
-      "name": "2028 Early 3rd",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 2041,
-      "rank": 223,
-      "positionRank": 53,
       "url": null
     },
     {
@@ -2471,7 +2460,18 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 2040,
+      "value": 2042,
+      "rank": 223,
+      "positionRank": 53,
+      "url": null
+    },
+    {
+      "id": "p28_early_3rd",
+      "name": "2028 Early 3rd",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 2039,
       "rank": 224,
       "positionRank": 54,
       "url": null
@@ -2488,14 +2488,36 @@
       "url": "https://thetradecalc.com/dynasty/player/te_michaelmayer"
     },
     {
+      "id": "p27_3_10",
+      "name": "2027 Pick 3.10",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 2026,
+      "rank": 226,
+      "positionRank": 55,
+      "url": null
+    },
+    {
+      "id": "rb_brianrobinson",
+      "name": "Brian Robinson",
+      "type": "player",
+      "position": "RB",
+      "team": "ATL",
+      "value": 2026,
+      "rank": 227,
+      "positionRank": 50,
+      "url": "https://thetradecalc.com/dynasty/player/rb_brianrobinson"
+    },
+    {
       "id": "rb_ricodowdle",
       "name": "Rico Dowdle",
       "type": "player",
       "position": "RB",
       "team": "PIT",
       "value": 2022,
-      "rank": 226,
-      "positionRank": 50,
+      "rank": 228,
+      "positionRank": 51,
       "url": "https://thetradecalc.com/dynasty/player/rb_ricodowdle"
     },
     {
@@ -2504,21 +2526,10 @@
       "type": "player",
       "position": "WR",
       "team": "JAX",
-      "value": 2020,
-      "rank": 227,
+      "value": 2019,
+      "rank": 229,
       "positionRank": 65,
       "url": "https://thetradecalc.com/dynasty/player/wr_travishunter"
-    },
-    {
-      "id": "p27_3_10",
-      "name": "2027 Pick 3.10",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 2017,
-      "rank": 228,
-      "positionRank": 55,
-      "url": null
     },
     {
       "id": "wr_rickypearsall",
@@ -2526,10 +2537,21 @@
       "type": "player",
       "position": "WR",
       "team": "SF",
-      "value": 2006,
-      "rank": 229,
+      "value": 2005,
+      "rank": 230,
       "positionRank": 66,
       "url": "https://thetradecalc.com/dynasty/player/wr_rickypearsall"
+    },
+    {
+      "id": "p27_3_11",
+      "name": "2027 Pick 3.11",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 2001,
+      "rank": 231,
+      "positionRank": 56,
+      "url": null
     },
     {
       "id": "wr_romeodoubs",
@@ -2538,20 +2560,9 @@
       "position": "WR",
       "team": "NE",
       "value": 1993,
-      "rank": 230,
+      "rank": 232,
       "positionRank": 67,
       "url": "https://thetradecalc.com/dynasty/player/wr_romeodoubs"
-    },
-    {
-      "id": "p27_3_11",
-      "name": "2027 Pick 3.11",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 1991,
-      "rank": 231,
-      "positionRank": 56,
-      "url": null
     },
     {
       "id": "rb_sethmcgowan",
@@ -2559,21 +2570,21 @@
       "type": "player",
       "position": "RB",
       "team": "IND",
-      "value": 1990,
-      "rank": 232,
-      "positionRank": 51,
+      "value": 1993,
+      "rank": 233,
+      "positionRank": 52,
       "url": "https://thetradecalc.com/dynasty/player/rb_sethmcgowan"
     },
     {
-      "id": "rb_brianrobinson",
-      "name": "Brian Robinson",
-      "type": "player",
-      "position": "RB",
-      "team": "ATL",
-      "value": 1989,
-      "rank": 233,
-      "positionRank": 52,
-      "url": "https://thetradecalc.com/dynasty/player/rb_brianrobinson"
+      "id": "p27_3_12",
+      "name": "2027 Pick 3.12",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 1975,
+      "rank": 234,
+      "positionRank": 57,
+      "url": null
     },
     {
       "id": "te_hunterhenry",
@@ -2582,20 +2593,9 @@
       "position": "TE",
       "team": "NE",
       "value": 1971,
-      "rank": 234,
+      "rank": 235,
       "positionRank": 21,
       "url": "https://thetradecalc.com/dynasty/player/te_hunterhenry"
-    },
-    {
-      "id": "p29_early_3rd",
-      "name": "2029 Early 3rd",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 1970,
-      "rank": 235,
-      "positionRank": 57,
-      "url": null
     },
     {
       "id": "wr_brandonaiyuk",
@@ -2609,15 +2609,15 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_brandonaiyuk"
     },
     {
-      "id": "rb_kennethgainwell",
-      "name": "Kenny Gainwell",
-      "type": "player",
-      "position": "RB",
-      "team": "TB",
-      "value": 1968,
+      "id": "p29_early_3rd",
+      "name": "2029 Early 3rd",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 1967,
       "rank": 237,
-      "positionRank": 53,
-      "url": "https://thetradecalc.com/dynasty/player/rb_kennethgainwell"
+      "positionRank": 58,
+      "url": null
     },
     {
       "id": "te_patfreiermuth",
@@ -2625,21 +2625,21 @@
       "type": "player",
       "position": "TE",
       "team": "PIT",
-      "value": 1968,
+      "value": 1967,
       "rank": 238,
       "positionRank": 22,
       "url": "https://thetradecalc.com/dynasty/player/te_patfreiermuth"
     },
     {
-      "id": "p27_3_12",
-      "name": "2027 Pick 3.12",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 1965,
+      "id": "wr_jaydenreed",
+      "name": "Jayden Reed",
+      "type": "player",
+      "position": "WR",
+      "team": "GB",
+      "value": 1960,
       "rank": 239,
-      "positionRank": 58,
-      "url": null
+      "positionRank": 69,
+      "url": "https://thetradecalc.com/dynasty/player/wr_jaydenreed"
     },
     {
       "id": "wr_xavierworthy",
@@ -2647,21 +2647,21 @@
       "type": "player",
       "position": "WR",
       "team": "KC",
-      "value": 1960,
+      "value": 1959,
       "rank": 240,
-      "positionRank": 69,
+      "positionRank": 70,
       "url": "https://thetradecalc.com/dynasty/player/wr_xavierworthy"
     },
     {
-      "id": "wr_ryanflournoy",
-      "name": "Ryan Flournoy",
+      "id": "rb_kennethgainwell",
+      "name": "Kenny Gainwell",
       "type": "player",
-      "position": "WR",
-      "team": "DAL",
-      "value": 1955,
+      "position": "RB",
+      "team": "TB",
+      "value": 1956,
       "rank": 241,
-      "positionRank": 70,
-      "url": "https://thetradecalc.com/dynasty/player/wr_ryanflournoy"
+      "positionRank": 53,
+      "url": "https://thetradecalc.com/dynasty/player/rb_kennethgainwell"
     },
     {
       "id": "qb_kylermurray",
@@ -2669,7 +2669,7 @@
       "type": "player",
       "position": "QB",
       "team": "MIN",
-      "value": 1952,
+      "value": 1951,
       "rank": 242,
       "positionRank": 39,
       "url": "https://thetradecalc.com/dynasty/player/qb_kylermurray"
@@ -2680,10 +2680,21 @@
       "type": "player",
       "position": "WR",
       "team": "BUF",
-      "value": 1948,
+      "value": 1947,
       "rank": 243,
       "positionRank": 71,
       "url": "https://thetradecalc.com/dynasty/player/wr_keoncoleman"
+    },
+    {
+      "id": "wr_ryanflournoy",
+      "name": "Ryan Flournoy",
+      "type": "player",
+      "position": "WR",
+      "team": "DAL",
+      "value": 1944,
+      "rank": 244,
+      "positionRank": 72,
+      "url": "https://thetradecalc.com/dynasty/player/wr_ryanflournoy"
     },
     {
       "id": "qb_aaronrodgers",
@@ -2692,20 +2703,9 @@
       "position": "QB",
       "team": null,
       "value": 1938,
-      "rank": 244,
+      "rank": 245,
       "positionRank": 40,
       "url": "https://thetradecalc.com/dynasty/player/qb_aaronrodgers"
-    },
-    {
-      "id": "wr_jaydenreed",
-      "name": "Jayden Reed",
-      "type": "player",
-      "position": "WR",
-      "team": "GB",
-      "value": 1938,
-      "rank": 245,
-      "positionRank": 72,
-      "url": "https://thetradecalc.com/dynasty/player/wr_jaydenreed"
     },
     {
       "id": "te_ajbarner",
@@ -2713,21 +2713,10 @@
       "type": "player",
       "position": "TE",
       "team": "SEA",
-      "value": 1937,
+      "value": 1936,
       "rank": 246,
       "positionRank": 23,
       "url": "https://thetradecalc.com/dynasty/player/te_ajbarner"
-    },
-    {
-      "id": "wr_michaelpittman",
-      "name": "Michael Pittman",
-      "type": "player",
-      "position": "WR",
-      "team": "PIT",
-      "value": 1929,
-      "rank": 247,
-      "positionRank": 73,
-      "url": "https://thetradecalc.com/dynasty/player/wr_michaelpittman"
     },
     {
       "id": "p28_mid_3rd",
@@ -2735,21 +2724,32 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 1928,
-      "rank": 248,
+      "value": 1927,
+      "rank": 247,
       "positionRank": 59,
       "url": null
     },
     {
-      "id": "wr_treharris",
-      "name": "Tre Harris",
+      "id": "wr_michaelpittman",
+      "name": "Michael Pittman",
       "type": "player",
       "position": "WR",
-      "team": "LAC",
-      "value": 1922,
+      "team": "PIT",
+      "value": 1927,
+      "rank": 248,
+      "positionRank": 73,
+      "url": "https://thetradecalc.com/dynasty/player/wr_michaelpittman"
+    },
+    {
+      "id": "wr_elicayomanor",
+      "name": "Elic Ayomanor",
+      "type": "player",
+      "position": "WR",
+      "team": "TEN",
+      "value": 1923,
       "rank": 249,
       "positionRank": 74,
-      "url": "https://thetradecalc.com/dynasty/player/wr_treharris"
+      "url": "https://thetradecalc.com/dynasty/player/wr_elicayomanor"
     },
     {
       "id": "wr_malikwashington",
@@ -2757,10 +2757,21 @@
       "type": "player",
       "position": "WR",
       "team": "MIA",
-      "value": 1917,
+      "value": 1918,
       "rank": 250,
       "positionRank": 75,
       "url": "https://thetradecalc.com/dynasty/player/wr_malikwashington"
+    },
+    {
+      "id": "wr_treharris",
+      "name": "Tre Harris",
+      "type": "player",
+      "position": "WR",
+      "team": "LAC",
+      "value": 1918,
+      "rank": 251,
+      "positionRank": 76,
+      "url": "https://thetradecalc.com/dynasty/player/wr_treharris"
     },
     {
       "id": "p27_late_3rd",
@@ -2768,8 +2779,8 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 1911,
-      "rank": 251,
+      "value": 1913,
+      "rank": 252,
       "positionRank": 60,
       "url": null
     },
@@ -2779,21 +2790,32 @@
       "type": "player",
       "position": "RB",
       "team": "PHI",
-      "value": 1906,
-      "rank": 252,
+      "value": 1908,
+      "rank": 253,
       "positionRank": 54,
       "url": "https://thetradecalc.com/dynasty/player/rb_tankbigsby"
     },
     {
-      "id": "te_jakeferguson",
-      "name": "Jake Ferguson",
+      "id": "wr_jaylinnoel",
+      "name": "Jaylin Noel",
       "type": "player",
-      "position": "TE",
-      "team": "DAL",
-      "value": 1904,
-      "rank": 253,
-      "positionRank": 24,
-      "url": "https://thetradecalc.com/dynasty/player/te_jakeferguson"
+      "position": "WR",
+      "team": "HOU",
+      "value": 1903,
+      "rank": 254,
+      "positionRank": 77,
+      "url": "https://thetradecalc.com/dynasty/player/wr_jaylinnoel"
+    },
+    {
+      "id": "wr_zachariahbranch",
+      "name": "Zachariah Branch",
+      "type": "player",
+      "position": "WR",
+      "team": "ATL",
+      "value": 1903,
+      "rank": 255,
+      "positionRank": 78,
+      "url": "https://thetradecalc.com/dynasty/player/wr_zachariahbranch"
     },
     {
       "id": "rb_rachaadwhite",
@@ -2802,31 +2824,31 @@
       "position": "RB",
       "team": "WAS",
       "value": 1902,
-      "rank": 254,
+      "rank": 256,
       "positionRank": 55,
       "url": "https://thetradecalc.com/dynasty/player/rb_rachaadwhite"
     },
     {
-      "id": "wr_zachariahbranch",
-      "name": "Zachariah Branch",
+      "id": "wr_harrisonwallace",
+      "name": "Harrison Wallace",
       "type": "player",
       "position": "WR",
-      "team": "ATL",
-      "value": 1902,
-      "rank": 255,
-      "positionRank": 76,
-      "url": "https://thetradecalc.com/dynasty/player/wr_zachariahbranch"
+      "team": "ARI",
+      "value": 1900,
+      "rank": 257,
+      "positionRank": 79,
+      "url": "https://thetradecalc.com/dynasty/player/wr_harrisonwallace"
     },
     {
-      "id": "wr_jaylinnoel",
-      "name": "Jaylin Noel",
+      "id": "te_jakeferguson",
+      "name": "Jake Ferguson",
       "type": "player",
-      "position": "WR",
-      "team": "HOU",
-      "value": 1901,
-      "rank": 256,
-      "positionRank": 77,
-      "url": "https://thetradecalc.com/dynasty/player/wr_jaylinnoel"
+      "position": "TE",
+      "team": "DAL",
+      "value": 1895,
+      "rank": 258,
+      "positionRank": 24,
+      "url": "https://thetradecalc.com/dynasty/player/te_jakeferguson"
     },
     {
       "id": "te_markandrews",
@@ -2834,32 +2856,10 @@
       "type": "player",
       "position": "TE",
       "team": "BAL",
-      "value": 1895,
-      "rank": 257,
+      "value": 1894,
+      "rank": 259,
       "positionRank": 25,
       "url": "https://thetradecalc.com/dynasty/player/te_markandrews"
-    },
-    {
-      "id": "wr_elicayomanor",
-      "name": "Elic Ayomanor",
-      "type": "player",
-      "position": "WR",
-      "team": "TEN",
-      "value": 1894,
-      "rank": 258,
-      "positionRank": 78,
-      "url": "https://thetradecalc.com/dynasty/player/wr_elicayomanor"
-    },
-    {
-      "id": "wr_devaughnvele",
-      "name": "Devaughn Vele",
-      "type": "player",
-      "position": "WR",
-      "team": "NO",
-      "value": 1889,
-      "rank": 259,
-      "positionRank": 79,
-      "url": "https://thetradecalc.com/dynasty/player/wr_devaughnvele"
     },
     {
       "id": "rb_jkdobbins",
@@ -2873,15 +2873,26 @@
       "url": "https://thetradecalc.com/dynasty/player/rb_jkdobbins"
     },
     {
-      "id": "wr_harrisonwallace",
-      "name": "Harrison Wallace",
+      "id": "wr_devaughnvele",
+      "name": "Devaughn Vele",
       "type": "player",
       "position": "WR",
-      "team": "ARI",
-      "value": 1886,
+      "team": "NO",
+      "value": 1881,
       "rank": 261,
       "positionRank": 80,
-      "url": "https://thetradecalc.com/dynasty/player/wr_harrisonwallace"
+      "url": "https://thetradecalc.com/dynasty/player/wr_devaughnvele"
+    },
+    {
+      "id": "te_orondegadsden",
+      "name": "Oronde Gadsden",
+      "type": "player",
+      "position": "TE",
+      "team": "LAC",
+      "value": 1877,
+      "rank": 262,
+      "positionRank": 26,
+      "url": "https://thetradecalc.com/dynasty/player/te_orondegadsden"
     },
     {
       "id": "wr_konatamumpfield",
@@ -2889,8 +2900,8 @@
       "type": "player",
       "position": "WR",
       "team": "LAR",
-      "value": 1874,
-      "rank": 262,
+      "value": 1873,
+      "rank": 263,
       "positionRank": 81,
       "url": "https://thetradecalc.com/dynasty/player/wr_konatamumpfield"
     },
@@ -2901,9 +2912,20 @@
       "position": "TE",
       "team": "PHI",
       "value": 1870,
-      "rank": 263,
-      "positionRank": 26,
+      "rank": 264,
+      "positionRank": 27,
       "url": "https://thetradecalc.com/dynasty/player/te_dallasgoedert"
+    },
+    {
+      "id": "rb_emanuelwilson",
+      "name": "Emanuel Wilson",
+      "type": "player",
+      "position": "RB",
+      "team": "SEA",
+      "value": 1863,
+      "rank": 265,
+      "positionRank": 57,
+      "url": "https://thetradecalc.com/dynasty/player/rb_emanuelwilson"
     },
     {
       "id": "rb_isiahpacheco",
@@ -2911,21 +2933,10 @@
       "type": "player",
       "position": "RB",
       "team": "DET",
-      "value": 1866,
-      "rank": 264,
-      "positionRank": 57,
+      "value": 1863,
+      "rank": 266,
+      "positionRank": 58,
       "url": "https://thetradecalc.com/dynasty/player/rb_isiahpacheco"
-    },
-    {
-      "id": "te_orondegadsden",
-      "name": "Oronde Gadsden",
-      "type": "player",
-      "position": "TE",
-      "team": "LAC",
-      "value": 1865,
-      "rank": 265,
-      "positionRank": 27,
-      "url": "https://thetradecalc.com/dynasty/player/te_orondegadsden"
     },
     {
       "id": "p29_mid_3rd",
@@ -2933,8 +2944,8 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 1861,
-      "rank": 266,
+      "value": 1858,
+      "rank": 267,
       "positionRank": 61,
       "url": null
     },
@@ -2944,43 +2955,21 @@
       "type": "player",
       "position": "RB",
       "team": "BAL",
-      "value": 1857,
-      "rank": 267,
-      "positionRank": 58,
+      "value": 1855,
+      "rank": 268,
+      "positionRank": 59,
       "url": "https://thetradecalc.com/dynasty/player/rb_justicehill"
     },
     {
-      "id": "rb_kalebjohnson",
-      "name": "Kaleb Johnson",
+      "id": "rb_raheimsanders",
+      "name": "Raheim Sanders",
       "type": "player",
       "position": "RB",
-      "team": "GB",
-      "value": 1857,
-      "rank": 268,
-      "positionRank": 59,
-      "url": "https://thetradecalc.com/dynasty/player/rb_kalebjohnson"
-    },
-    {
-      "id": "rb_nicholassingleton",
-      "name": "Nicholas Singleton",
-      "type": "player",
-      "position": "RB",
-      "team": "TEN",
-      "value": 1857,
+      "team": "CLE",
+      "value": 1853,
       "rank": 269,
       "positionRank": 60,
-      "url": "https://thetradecalc.com/dynasty/player/rb_nicholassingleton"
-    },
-    {
-      "id": "rb_emanuelwilson",
-      "name": "Emanuel Wilson",
-      "type": "player",
-      "position": "RB",
-      "team": "SEA",
-      "value": 1853,
-      "rank": 270,
-      "positionRank": 61,
-      "url": "https://thetradecalc.com/dynasty/player/rb_emanuelwilson"
+      "url": "https://thetradecalc.com/dynasty/player/rb_raheimsanders"
     },
     {
       "id": "wr_chimeredike",
@@ -2989,20 +2978,31 @@
       "position": "WR",
       "team": "TEN",
       "value": 1852,
-      "rank": 271,
+      "rank": 270,
       "positionRank": 82,
       "url": "https://thetradecalc.com/dynasty/player/wr_chimeredike"
     },
     {
-      "id": "rb_raheimsanders",
-      "name": "Raheim Sanders",
+      "id": "rb_nicholassingleton",
+      "name": "Nicholas Singleton",
       "type": "player",
       "position": "RB",
-      "team": "CLE",
+      "team": "TEN",
+      "value": 1852,
+      "rank": 271,
+      "positionRank": 61,
+      "url": "https://thetradecalc.com/dynasty/player/rb_nicholassingleton"
+    },
+    {
+      "id": "rb_kalebjohnson",
+      "name": "Kaleb Johnson",
+      "type": "player",
+      "position": "RB",
+      "team": "GB",
       "value": 1850,
       "rank": 272,
       "positionRank": 62,
-      "url": "https://thetradecalc.com/dynasty/player/rb_raheimsanders"
+      "url": "https://thetradecalc.com/dynasty/player/rb_kalebjohnson"
     },
     {
       "id": "rb_tyronetracy",
@@ -3010,21 +3010,10 @@
       "type": "player",
       "position": "RB",
       "team": "NYG",
-      "value": 1850,
+      "value": 1848,
       "rank": 273,
       "positionRank": 63,
       "url": "https://thetradecalc.com/dynasty/player/rb_tyronetracy"
-    },
-    {
-      "id": "wr_joshcameron",
-      "name": "Josh Cameron",
-      "type": "player",
-      "position": "WR",
-      "team": "JAX",
-      "value": 1849,
-      "rank": 274,
-      "positionRank": 83,
-      "url": "https://thetradecalc.com/dynasty/player/wr_joshcameron"
     },
     {
       "id": "wr_jackbech",
@@ -3032,10 +3021,21 @@
       "type": "player",
       "position": "WR",
       "team": "LV",
-      "value": 1844,
+      "value": 1842,
+      "rank": 274,
+      "positionRank": 83,
+      "url": "https://thetradecalc.com/dynasty/player/wr_jackbech"
+    },
+    {
+      "id": "wr_joshcameron",
+      "name": "Josh Cameron",
+      "type": "player",
+      "position": "WR",
+      "team": "JAX",
+      "value": 1841,
       "rank": 275,
       "positionRank": 84,
-      "url": "https://thetradecalc.com/dynasty/player/wr_jackbech"
+      "url": "https://thetradecalc.com/dynasty/player/wr_joshcameron"
     },
     {
       "id": "wr_keenanallen",
@@ -3043,7 +3043,7 @@
       "type": "player",
       "position": "WR",
       "team": "SF",
-      "value": 1844,
+      "value": 1840,
       "rank": 276,
       "positionRank": 85,
       "url": "https://thetradecalc.com/dynasty/player/wr_keenanallen"
@@ -3054,7 +3054,7 @@
       "type": "player",
       "position": "WR",
       "team": "TB",
-      "value": 1829,
+      "value": 1831,
       "rank": 277,
       "positionRank": 86,
       "url": "https://thetradecalc.com/dynasty/player/wr_jalenmcmillan"
@@ -3065,7 +3065,7 @@
       "type": "player",
       "position": "RB",
       "team": "DET",
-      "value": 1825,
+      "value": 1824,
       "rank": 278,
       "positionRank": 64,
       "url": "https://thetradecalc.com/dynasty/player/rb_sionevaki"
@@ -3076,7 +3076,7 @@
       "type": "player",
       "position": "WR",
       "team": "HOU",
-      "value": 1824,
+      "value": 1823,
       "rank": 279,
       "positionRank": 87,
       "url": "https://thetradecalc.com/dynasty/player/wr_xavierhutchinson"
@@ -3087,7 +3087,7 @@
       "type": "player",
       "position": "QB",
       "team": "NO",
-      "value": 1821,
+      "value": 1822,
       "rank": 280,
       "positionRank": 41,
       "url": "https://thetradecalc.com/dynasty/player/qb_spencerrattler"
@@ -3098,7 +3098,7 @@
       "type": "player",
       "position": "WR",
       "team": "NE",
-      "value": 1816,
+      "value": 1814,
       "rank": 281,
       "positionRank": 88,
       "url": "https://thetradecalc.com/dynasty/player/wr_demariodouglas"
@@ -3109,21 +3109,21 @@
       "type": "player",
       "position": "QB",
       "team": "SEA",
-      "value": 1813,
+      "value": 1814,
       "rank": 282,
       "positionRank": 42,
       "url": "https://thetradecalc.com/dynasty/player/qb_drewlock"
     },
     {
-      "id": "qb_kedonslovis",
-      "name": "Kedon Slovis",
-      "type": "player",
-      "position": "QB",
-      "team": "ARI",
-      "value": 1807,
+      "id": "p27_4_01",
+      "name": "2027 Pick 4.01",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 1809,
       "rank": 283,
-      "positionRank": 43,
-      "url": "https://thetradecalc.com/dynasty/player/qb_kedonslovis"
+      "positionRank": 62,
+      "url": null
     },
     {
       "id": "p28_late_3rd",
@@ -3133,19 +3133,19 @@
       "team": null,
       "value": 1806,
       "rank": 284,
-      "positionRank": 62,
+      "positionRank": 63,
       "url": null
     },
     {
-      "id": "p27_4_01",
-      "name": "2027 Pick 4.01",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 1803,
+      "id": "qb_kedonslovis",
+      "name": "Kedon Slovis",
+      "type": "player",
+      "position": "QB",
+      "team": "ARI",
+      "value": 1805,
       "rank": 285,
-      "positionRank": 63,
-      "url": null
+      "positionRank": 43,
+      "url": "https://thetradecalc.com/dynasty/player/qb_kedonslovis"
     },
     {
       "id": "p27_early_4th",
@@ -3153,21 +3153,10 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 1801,
+      "value": 1797,
       "rank": 286,
       "positionRank": 64,
       "url": null
-    },
-    {
-      "id": "wr_courtlandsutton",
-      "name": "Courtland Sutton",
-      "type": "player",
-      "position": "WR",
-      "team": "DEN",
-      "value": 1800,
-      "rank": 287,
-      "positionRank": 89,
-      "url": "https://thetradecalc.com/dynasty/player/wr_courtlandsutton"
     },
     {
       "id": "wr_chrisgodwin",
@@ -3176,8 +3165,8 @@
       "position": "WR",
       "team": "TB",
       "value": 1797,
-      "rank": 288,
-      "positionRank": 90,
+      "rank": 287,
+      "positionRank": 89,
       "url": "https://thetradecalc.com/dynasty/player/wr_chrisgodwin"
     },
     {
@@ -3186,21 +3175,32 @@
       "type": "player",
       "position": "RB",
       "team": "MIA",
-      "value": 1795,
-      "rank": 289,
+      "value": 1797,
+      "rank": 288,
       "positionRank": 65,
       "url": "https://thetradecalc.com/dynasty/player/rb_jaylenwright"
     },
     {
-      "id": "p28_early_4th",
-      "name": "2028 Early 4th",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 1791,
+      "id": "wr_courtlandsutton",
+      "name": "Courtland Sutton",
+      "type": "player",
+      "position": "WR",
+      "team": "DEN",
+      "value": 1795,
+      "rank": 289,
+      "positionRank": 90,
+      "url": "https://thetradecalc.com/dynasty/player/wr_courtlandsutton"
+    },
+    {
+      "id": "te_juwanjohnson",
+      "name": "Juwan Johnson",
+      "type": "player",
+      "position": "TE",
+      "team": "NO",
+      "value": 1795,
       "rank": 290,
-      "positionRank": 65,
-      "url": null
+      "positionRank": 28,
+      "url": "https://thetradecalc.com/dynasty/player/te_juwanjohnson"
     },
     {
       "id": "rb_kimanividal",
@@ -3208,10 +3208,21 @@
       "type": "player",
       "position": "RB",
       "team": "LAC",
-      "value": 1791,
+      "value": 1794,
       "rank": 291,
       "positionRank": 66,
       "url": "https://thetradecalc.com/dynasty/player/rb_kimanividal"
+    },
+    {
+      "id": "p28_early_4th",
+      "name": "2028 Early 4th",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 1786,
+      "rank": 292,
+      "positionRank": 65,
+      "url": null
     },
     {
       "id": "qb_tannermckee",
@@ -3219,8 +3230,8 @@
       "type": "player",
       "position": "QB",
       "team": "PHI",
-      "value": 1785,
-      "rank": 292,
+      "value": 1786,
+      "rank": 293,
       "positionRank": 44,
       "url": "https://thetradecalc.com/dynasty/player/qb_tannermckee"
     },
@@ -3230,21 +3241,10 @@
       "type": "player",
       "position": "TE",
       "team": "TB",
-      "value": 1779,
-      "rank": 293,
-      "positionRank": 28,
-      "url": "https://thetradecalc.com/dynasty/player/te_cadeotton"
-    },
-    {
-      "id": "qb_drewallar",
-      "name": "Drew Allar",
-      "type": "player",
-      "position": "QB",
-      "team": "PIT",
-      "value": 1776,
+      "value": 1775,
       "rank": 294,
-      "positionRank": 45,
-      "url": "https://thetradecalc.com/dynasty/player/qb_drewallar"
+      "positionRank": 29,
+      "url": "https://thetradecalc.com/dynasty/player/te_cadeotton"
     },
     {
       "id": "wr_dontayvionwicks",
@@ -3258,15 +3258,15 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_dontayvionwicks"
     },
     {
-      "id": "te_juwanjohnson",
-      "name": "Juwan Johnson",
+      "id": "qb_drewallar",
+      "name": "Drew Allar",
       "type": "player",
-      "position": "TE",
-      "team": "NO",
+      "position": "QB",
+      "team": "PIT",
       "value": 1775,
       "rank": 296,
-      "positionRank": 29,
-      "url": "https://thetradecalc.com/dynasty/player/te_juwanjohnson"
+      "positionRank": 45,
+      "url": "https://thetradecalc.com/dynasty/player/qb_drewallar"
     },
     {
       "id": "qb_masonrudolph",
@@ -3274,32 +3274,10 @@
       "type": "player",
       "position": "QB",
       "team": "PIT",
-      "value": 1767,
+      "value": 1765,
       "rank": 297,
       "positionRank": 46,
       "url": "https://thetradecalc.com/dynasty/player/qb_masonrudolph"
-    },
-    {
-      "id": "wr_chrisbrazzell",
-      "name": "Chris Brazzell",
-      "type": "player",
-      "position": "WR",
-      "team": "CAR",
-      "value": 1760,
-      "rank": 298,
-      "positionRank": 92,
-      "url": "https://thetradecalc.com/dynasty/player/wr_chrisbrazzell"
-    },
-    {
-      "id": "wr_kayshonboutte",
-      "name": "Kayshon Boutte",
-      "type": "player",
-      "position": "WR",
-      "team": "HOU",
-      "value": 1760,
-      "rank": 299,
-      "positionRank": 93,
-      "url": "https://thetradecalc.com/dynasty/player/wr_kayshonboutte"
     },
     {
       "id": "p27_4_02",
@@ -3307,10 +3285,32 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 1755,
-      "rank": 300,
+      "value": 1763,
+      "rank": 298,
       "positionRank": 66,
       "url": null
+    },
+    {
+      "id": "wr_kayshonboutte",
+      "name": "Kayshon Boutte",
+      "type": "player",
+      "position": "WR",
+      "team": "HOU",
+      "value": 1761,
+      "rank": 299,
+      "positionRank": 92,
+      "url": "https://thetradecalc.com/dynasty/player/wr_kayshonboutte"
+    },
+    {
+      "id": "wr_chrisbrazzell",
+      "name": "Chris Brazzell",
+      "type": "player",
+      "position": "WR",
+      "team": "CAR",
+      "value": 1757,
+      "rank": 300,
+      "positionRank": 93,
+      "url": "https://thetradecalc.com/dynasty/player/wr_chrisbrazzell"
     },
     {
       "id": "qb_jalondaniels",
@@ -3324,37 +3324,26 @@
       "url": "https://thetradecalc.com/dynasty/player/qb_jalondaniels"
     },
     {
-      "id": "wr_cooperkupp",
-      "name": "Cooper Kupp",
-      "type": "player",
-      "position": "WR",
-      "team": "SEA",
-      "value": 1748,
-      "rank": 302,
-      "positionRank": 94,
-      "url": "https://thetradecalc.com/dynasty/player/wr_cooperkupp"
-    },
-    {
       "id": "qb_gardnerminshew",
       "name": "Gardner Minshew",
       "type": "player",
       "position": "QB",
       "team": "ARI",
       "value": 1748,
-      "rank": 303,
+      "rank": 302,
       "positionRank": 48,
       "url": "https://thetradecalc.com/dynasty/player/qb_gardnerminshew"
     },
     {
-      "id": "te_mikegesicki",
-      "name": "Mike Gesicki",
+      "id": "wr_cooperkupp",
+      "name": "Cooper Kupp",
       "type": "player",
-      "position": "TE",
-      "team": "CIN",
-      "value": 1748,
-      "rank": 304,
-      "positionRank": 30,
-      "url": "https://thetradecalc.com/dynasty/player/te_mikegesicki"
+      "position": "WR",
+      "team": "SEA",
+      "value": 1747,
+      "rank": 303,
+      "positionRank": 94,
+      "url": "https://thetradecalc.com/dynasty/player/wr_cooperkupp"
     },
     {
       "id": "te_gunnarhelm",
@@ -3362,9 +3351,9 @@
       "type": "player",
       "position": "TE",
       "team": "TEN",
-      "value": 1746,
-      "rank": 305,
-      "positionRank": 31,
+      "value": 1742,
+      "rank": 304,
+      "positionRank": 30,
       "url": "https://thetradecalc.com/dynasty/player/te_gunnarhelm"
     },
     {
@@ -3373,21 +3362,21 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 1742,
-      "rank": 306,
+      "value": 1741,
+      "rank": 305,
       "positionRank": 67,
       "url": null
     },
     {
-      "id": "te_masontaylor",
-      "name": "Mason Taylor",
-      "type": "player",
-      "position": "TE",
-      "team": "NYJ",
-      "value": 1742,
-      "rank": 307,
-      "positionRank": 32,
-      "url": "https://thetradecalc.com/dynasty/player/te_masontaylor"
+      "id": "p27_4_03",
+      "name": "2027 Pick 4.03",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 1740,
+      "rank": 306,
+      "positionRank": 68,
+      "url": null
     },
     {
       "id": "p29_early_4th",
@@ -3395,21 +3384,10 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 1741,
-      "rank": 308,
-      "positionRank": 68,
-      "url": null
-    },
-    {
-      "id": "wr_isaacteslaa",
-      "name": "Isaac TeSlaa",
-      "type": "player",
-      "position": "WR",
-      "team": "DET",
       "value": 1740,
-      "rank": 309,
-      "positionRank": 95,
-      "url": "https://thetradecalc.com/dynasty/player/wr_isaacteslaa"
+      "rank": 307,
+      "positionRank": 69,
+      "url": null
     },
     {
       "id": "wr_cyrusallen",
@@ -3417,10 +3395,43 @@
       "type": "player",
       "position": "WR",
       "team": "KC",
+      "value": 1740,
+      "rank": 308,
+      "positionRank": 95,
+      "url": "https://thetradecalc.com/dynasty/player/wr_cyrusallen"
+    },
+    {
+      "id": "qb_willhoward",
+      "name": "Will Howard",
+      "type": "player",
+      "position": "QB",
+      "team": "PIT",
+      "value": 1740,
+      "rank": 309,
+      "positionRank": 49,
+      "url": "https://thetradecalc.com/dynasty/player/qb_willhoward"
+    },
+    {
+      "id": "wr_isaacteslaa",
+      "name": "Isaac TeSlaa",
+      "type": "player",
+      "position": "WR",
+      "team": "DET",
       "value": 1739,
       "rank": 310,
       "positionRank": 96,
-      "url": "https://thetradecalc.com/dynasty/player/wr_cyrusallen"
+      "url": "https://thetradecalc.com/dynasty/player/wr_isaacteslaa"
+    },
+    {
+      "id": "te_masontaylor",
+      "name": "Mason Taylor",
+      "type": "player",
+      "position": "TE",
+      "team": "NYJ",
+      "value": 1738,
+      "rank": 311,
+      "positionRank": 31,
+      "url": "https://thetradecalc.com/dynasty/player/te_masontaylor"
     },
     {
       "id": "wr_romanwilson",
@@ -3429,42 +3440,9 @@
       "position": "WR",
       "team": "PIT",
       "value": 1735,
-      "rank": 311,
+      "rank": 312,
       "positionRank": 97,
       "url": "https://thetradecalc.com/dynasty/player/wr_romanwilson"
-    },
-    {
-      "id": "rb_adamrandall",
-      "name": "Adam Randall",
-      "type": "player",
-      "position": "RB",
-      "team": "BAL",
-      "value": 1734,
-      "rank": 312,
-      "positionRank": 67,
-      "url": "https://thetradecalc.com/dynasty/player/rb_adamrandall"
-    },
-    {
-      "id": "rb_alvinkamara",
-      "name": "Alvin Kamara",
-      "type": "player",
-      "position": "RB",
-      "team": "NO",
-      "value": 1733,
-      "rank": 313,
-      "positionRank": 68,
-      "url": "https://thetradecalc.com/dynasty/player/rb_alvinkamara"
-    },
-    {
-      "id": "p27_4_03",
-      "name": "2027 Pick 4.03",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 1732,
-      "rank": 314,
-      "positionRank": 69,
-      "url": null
     },
     {
       "id": "rb_tyjaespears",
@@ -3472,10 +3450,21 @@
       "type": "player",
       "position": "RB",
       "team": "TEN",
-      "value": 1732,
-      "rank": 315,
-      "positionRank": 69,
+      "value": 1733,
+      "rank": 313,
+      "positionRank": 67,
       "url": "https://thetradecalc.com/dynasty/player/rb_tyjaespears"
+    },
+    {
+      "id": "rb_alvinkamara",
+      "name": "Alvin Kamara",
+      "type": "player",
+      "position": "RB",
+      "team": "NO",
+      "value": 1732,
+      "rank": 314,
+      "positionRank": 68,
+      "url": "https://thetradecalc.com/dynasty/player/rb_alvinkamara"
     },
     {
       "id": "wr_rashidshaheed",
@@ -3483,21 +3472,32 @@
       "type": "player",
       "position": "WR",
       "team": "SEA",
-      "value": 1730,
-      "rank": 316,
+      "value": 1731,
+      "rank": 315,
       "positionRank": 98,
       "url": "https://thetradecalc.com/dynasty/player/wr_rashidshaheed"
     },
     {
-      "id": "rb_devinsingletary",
-      "name": "Devin Singletary",
+      "id": "rb_samajeperine",
+      "name": "Samaje Perine",
       "type": "player",
       "position": "RB",
-      "team": "NYG",
-      "value": 1720,
+      "team": "CIN",
+      "value": 1731,
+      "rank": 316,
+      "positionRank": 69,
+      "url": "https://thetradecalc.com/dynasty/player/rb_samajeperine"
+    },
+    {
+      "id": "rb_adamrandall",
+      "name": "Adam Randall",
+      "type": "player",
+      "position": "RB",
+      "team": "BAL",
+      "value": 1724,
       "rank": 317,
       "positionRank": 70,
-      "url": "https://thetradecalc.com/dynasty/player/rb_devinsingletary"
+      "url": "https://thetradecalc.com/dynasty/player/rb_adamrandall"
     },
     {
       "id": "wr_jerryjeudy",
@@ -3505,7 +3505,7 @@
       "type": "player",
       "position": "WR",
       "team": "CLE",
-      "value": 1720,
+      "value": 1723,
       "rank": 318,
       "positionRank": 99,
       "url": "https://thetradecalc.com/dynasty/player/wr_jerryjeudy"
@@ -3516,7 +3516,7 @@
       "type": "player",
       "position": "RB",
       "team": "GB",
-      "value": 1718,
+      "value": 1720,
       "rank": 319,
       "positionRank": 71,
       "url": "https://thetradecalc.com/dynasty/player/rb_marshawnlloyd"
@@ -3527,10 +3527,21 @@
       "type": "player",
       "position": "QB",
       "team": "NE",
-      "value": 1718,
+      "value": 1720,
       "rank": 320,
-      "positionRank": 49,
+      "positionRank": 50,
       "url": "https://thetradecalc.com/dynasty/player/qb_tommydevito"
+    },
+    {
+      "id": "rb_devinsingletary",
+      "name": "Devin Singletary",
+      "type": "player",
+      "position": "RB",
+      "team": "NYG",
+      "value": 1719,
+      "rank": 321,
+      "positionRank": 72,
+      "url": "https://thetradecalc.com/dynasty/player/rb_devinsingletary"
     },
     {
       "id": "rb_raydavis",
@@ -3538,21 +3549,10 @@
       "type": "player",
       "position": "RB",
       "team": "BUF",
-      "value": 1716,
-      "rank": 321,
-      "positionRank": 72,
-      "url": "https://thetradecalc.com/dynasty/player/rb_raydavis"
-    },
-    {
-      "id": "rb_samajeperine",
-      "name": "Samaje Perine",
-      "type": "player",
-      "position": "RB",
-      "team": "CIN",
-      "value": 1716,
+      "value": 1717,
       "rank": 322,
       "positionRank": 73,
-      "url": "https://thetradecalc.com/dynasty/player/rb_samajeperine"
+      "url": "https://thetradecalc.com/dynasty/player/rb_raydavis"
     },
     {
       "id": "p27_4_04",
@@ -3560,7 +3560,7 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 1709,
+      "value": 1716,
       "rank": 323,
       "positionRank": 70,
       "url": null
@@ -3571,21 +3571,10 @@
       "type": "player",
       "position": "RB",
       "team": "LAC",
-      "value": 1705,
+      "value": 1706,
       "rank": 324,
       "positionRank": 74,
       "url": "https://thetradecalc.com/dynasty/player/rb_keatonmitchell"
-    },
-    {
-      "id": "qb_marcusmariota",
-      "name": "Marcus Mariota",
-      "type": "player",
-      "position": "QB",
-      "team": "WAS",
-      "value": 1705,
-      "rank": 325,
-      "positionRank": 50,
-      "url": "https://thetradecalc.com/dynasty/player/qb_marcusmariota"
     },
     {
       "id": "rb_trevoretienne",
@@ -3593,10 +3582,21 @@
       "type": "player",
       "position": "RB",
       "team": "CAR",
-      "value": 1703,
-      "rank": 326,
+      "value": 1705,
+      "rank": 325,
       "positionRank": 75,
       "url": "https://thetradecalc.com/dynasty/player/rb_trevoretienne"
+    },
+    {
+      "id": "qb_marcusmariota",
+      "name": "Marcus Mariota",
+      "type": "player",
+      "position": "QB",
+      "team": "WAS",
+      "value": 1704,
+      "rank": 326,
+      "positionRank": 51,
+      "url": "https://thetradecalc.com/dynasty/player/qb_marcusmariota"
     },
     {
       "id": "wr_tyquanthornton",
@@ -3621,26 +3621,26 @@
       "url": null
     },
     {
+      "id": "te_mikegesicki",
+      "name": "Mike Gesicki",
+      "type": "player",
+      "position": "TE",
+      "team": "CIN",
+      "value": 1699,
+      "rank": 329,
+      "positionRank": 32,
+      "url": "https://thetradecalc.com/dynasty/player/te_mikegesicki"
+    },
+    {
       "id": "qb_tysonbagent",
       "name": "Tyson Bagent",
       "type": "player",
       "position": "QB",
       "team": "CHI",
       "value": 1698,
-      "rank": 329,
-      "positionRank": 51,
-      "url": "https://thetradecalc.com/dynasty/player/qb_tysonbagent"
-    },
-    {
-      "id": "rb_coreykiner",
-      "name": "Corey Kiner",
-      "type": "player",
-      "position": "RB",
-      "team": "NE",
-      "value": 1695,
       "rank": 330,
-      "positionRank": 76,
-      "url": "https://thetradecalc.com/dynasty/player/rb_coreykiner"
+      "positionRank": 52,
+      "url": "https://thetradecalc.com/dynasty/player/qb_tysonbagent"
     },
     {
       "id": "rb_jamesconner",
@@ -3648,10 +3648,21 @@
       "type": "player",
       "position": "RB",
       "team": "ARI",
-      "value": 1695,
+      "value": 1697,
       "rank": 331,
-      "positionRank": 77,
+      "positionRank": 76,
       "url": "https://thetradecalc.com/dynasty/player/rb_jamesconner"
+    },
+    {
+      "id": "qb_justinfields",
+      "name": "Justin Fields",
+      "type": "player",
+      "position": "QB",
+      "team": "KC",
+      "value": 1697,
+      "rank": 332,
+      "positionRank": 53,
+      "url": "https://thetradecalc.com/dynasty/player/qb_justinfields"
     },
     {
       "id": "wr_tyreekhill",
@@ -3660,9 +3671,20 @@
       "position": "WR",
       "team": null,
       "value": 1695,
-      "rank": 332,
+      "rank": 333,
       "positionRank": 101,
       "url": "https://thetradecalc.com/dynasty/player/wr_tyreekhill"
+    },
+    {
+      "id": "p27_4_05",
+      "name": "2027 Pick 4.05",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 1694,
+      "rank": 334,
+      "positionRank": 72,
+      "url": null
     },
     {
       "id": "qb_carsonwentz",
@@ -3671,20 +3693,20 @@
       "position": "QB",
       "team": "MIN",
       "value": 1692,
-      "rank": 333,
-      "positionRank": 52,
+      "rank": 335,
+      "positionRank": 54,
       "url": "https://thetradecalc.com/dynasty/player/qb_carsonwentz"
     },
     {
-      "id": "qb_justinfields",
-      "name": "Justin Fields",
+      "id": "rb_coreykiner",
+      "name": "Corey Kiner",
       "type": "player",
-      "position": "QB",
-      "team": "KC",
-      "value": 1690,
-      "rank": 334,
-      "positionRank": 53,
-      "url": "https://thetradecalc.com/dynasty/player/qb_justinfields"
+      "position": "RB",
+      "team": "NE",
+      "value": 1692,
+      "rank": 336,
+      "positionRank": 77,
+      "url": "https://thetradecalc.com/dynasty/player/rb_coreykiner"
     },
     {
       "id": "qb_quinnewers",
@@ -3693,8 +3715,8 @@
       "position": "QB",
       "team": "JAX",
       "value": 1689,
-      "rank": 335,
-      "positionRank": 54,
+      "rank": 337,
+      "positionRank": 55,
       "url": "https://thetradecalc.com/dynasty/player/qb_quinnewers"
     },
     {
@@ -3703,21 +3725,10 @@
       "type": "player",
       "position": "QB",
       "team": "NYJ",
-      "value": 1688,
-      "rank": 336,
-      "positionRank": 55,
+      "value": 1685,
+      "rank": 338,
+      "positionRank": 56,
       "url": "https://thetradecalc.com/dynasty/player/qb_cadeklubnik"
-    },
-    {
-      "id": "p27_4_05",
-      "name": "2027 Pick 4.05",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 1687,
-      "rank": 337,
-      "positionRank": 72,
-      "url": null
     },
     {
       "id": "qb_jameiswinston",
@@ -3725,21 +3736,10 @@
       "type": "player",
       "position": "QB",
       "team": "NYG",
-      "value": 1683,
-      "rank": 338,
-      "positionRank": 56,
-      "url": "https://thetradecalc.com/dynasty/player/qb_jameiswinston"
-    },
-    {
-      "id": "p27_mid_4th",
-      "name": "2027 Mid 4th",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 1681,
+      "value": 1684,
       "rank": 339,
-      "positionRank": 73,
-      "url": null
+      "positionRank": 57,
+      "url": "https://thetradecalc.com/dynasty/player/qb_jameiswinston"
     },
     {
       "id": "wr_troyfranklin",
@@ -3753,14 +3753,14 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_troyfranklin"
     },
     {
-      "id": "p28_mid_4th",
-      "name": "2028 Mid 4th",
+      "id": "p27_mid_4th",
+      "name": "2027 Mid 4th",
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 1671,
+      "value": 1676,
       "rank": 341,
-      "positionRank": 74,
+      "positionRank": 73,
       "url": null
     },
     {
@@ -3769,7 +3769,7 @@
       "type": "player",
       "position": "WR",
       "team": null,
-      "value": 1671,
+      "value": 1675,
       "rank": 342,
       "positionRank": 103,
       "url": "https://thetradecalc.com/dynasty/player/wr_jauanjennings"
@@ -3786,15 +3786,26 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_kalifraymond"
     },
     {
-      "id": "rb_kendremiller",
-      "name": "Kendre Miller",
-      "type": "player",
-      "position": "RB",
-      "team": "DAL",
-      "value": 1664,
+      "id": "p27_4_06",
+      "name": "2027 Pick 4.06",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 1667,
       "rank": 344,
-      "positionRank": 78,
-      "url": "https://thetradecalc.com/dynasty/player/rb_kendremiller"
+      "positionRank": 74,
+      "url": null
+    },
+    {
+      "id": "p28_mid_4th",
+      "name": "2028 Mid 4th",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 1667,
+      "rank": 345,
+      "positionRank": 75,
+      "url": null
     },
     {
       "id": "qb_tylerhuntley",
@@ -3802,32 +3813,21 @@
       "type": "player",
       "position": "QB",
       "team": "BAL",
-      "value": 1664,
-      "rank": 345,
-      "positionRank": 57,
+      "value": 1666,
+      "rank": 346,
+      "positionRank": 58,
       "url": "https://thetradecalc.com/dynasty/player/qb_tylerhuntley"
     },
     {
-      "id": "qb_willhoward",
-      "name": "Will Howard",
+      "id": "rb_kendremiller",
+      "name": "Kendre Miller",
       "type": "player",
-      "position": "QB",
-      "team": "PIT",
+      "position": "RB",
+      "team": "DAL",
       "value": 1664,
-      "rank": 346,
-      "positionRank": 58,
-      "url": "https://thetradecalc.com/dynasty/player/qb_willhoward"
-    },
-    {
-      "id": "p27_4_06",
-      "name": "2027 Pick 4.06",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 1660,
       "rank": 347,
-      "positionRank": 75,
-      "url": null
+      "positionRank": 78,
+      "url": "https://thetradecalc.com/dynasty/player/rb_kendremiller"
     },
     {
       "id": "wr_toryhorton",
@@ -3835,7 +3835,7 @@
       "type": "player",
       "position": "WR",
       "team": "SEA",
-      "value": 1660,
+      "value": 1661,
       "rank": 348,
       "positionRank": 105,
       "url": "https://thetradecalc.com/dynasty/player/wr_toryhorton"
@@ -3857,7 +3857,7 @@
       "type": "player",
       "position": "QB",
       "team": "SEA",
-      "value": 1656,
+      "value": 1657,
       "rank": 350,
       "positionRank": 59,
       "url": "https://thetradecalc.com/dynasty/player/qb_jalenmilroe"
@@ -3868,7 +3868,7 @@
       "type": "player",
       "position": "RB",
       "team": "NO",
-      "value": 1650,
+      "value": 1656,
       "rank": 351,
       "positionRank": 79,
       "url": "https://thetradecalc.com/dynasty/player/rb_audricestime"
@@ -3879,21 +3879,10 @@
       "type": "player",
       "position": "TE",
       "team": "CAR",
-      "value": 1649,
+      "value": 1647,
       "rank": 352,
       "positionRank": 33,
       "url": "https://thetradecalc.com/dynasty/player/te_tommytremble"
-    },
-    {
-      "id": "rb_willshipley",
-      "name": "Will Shipley",
-      "type": "player",
-      "position": "RB",
-      "team": "PHI",
-      "value": 1649,
-      "rank": 353,
-      "positionRank": 80,
-      "url": "https://thetradecalc.com/dynasty/player/rb_willshipley"
     },
     {
       "id": "te_gregdulcich",
@@ -3901,10 +3890,21 @@
       "type": "player",
       "position": "TE",
       "team": "MIA",
-      "value": 1647,
-      "rank": 354,
+      "value": 1646,
+      "rank": 353,
       "positionRank": 34,
       "url": "https://thetradecalc.com/dynasty/player/te_gregdulcich"
+    },
+    {
+      "id": "wr_isaiahbond",
+      "name": "Isaiah Bond",
+      "type": "player",
+      "position": "WR",
+      "team": "CLE",
+      "value": 1645,
+      "rank": 354,
+      "positionRank": 107,
+      "url": "https://thetradecalc.com/dynasty/player/wr_isaiahbond"
     },
     {
       "id": "te_daltonschultz",
@@ -3918,26 +3918,26 @@
       "url": "https://thetradecalc.com/dynasty/player/te_daltonschultz"
     },
     {
-      "id": "wr_isaiahbond",
-      "name": "Isaiah Bond",
-      "type": "player",
-      "position": "WR",
-      "team": "CLE",
-      "value": 1643,
-      "rank": 356,
-      "positionRank": 107,
-      "url": "https://thetradecalc.com/dynasty/player/wr_isaiahbond"
-    },
-    {
       "id": "wr_taifelton",
       "name": "Tai Felton",
       "type": "player",
       "position": "WR",
       "team": "MIN",
-      "value": 1643,
-      "rank": 357,
+      "value": 1642,
+      "rank": 356,
       "positionRank": 108,
       "url": "https://thetradecalc.com/dynasty/player/wr_taifelton"
+    },
+    {
+      "id": "rb_willshipley",
+      "name": "Will Shipley",
+      "type": "player",
+      "position": "RB",
+      "team": "PHI",
+      "value": 1640,
+      "rank": 357,
+      "positionRank": 80,
+      "url": "https://thetradecalc.com/dynasty/player/rb_willshipley"
     },
     {
       "id": "qb_kylemccord",
@@ -3945,21 +3945,10 @@
       "type": "player",
       "position": "QB",
       "team": "MIA",
-      "value": 1636,
+      "value": 1634,
       "rank": 358,
       "positionRank": 60,
       "url": "https://thetradecalc.com/dynasty/player/qb_kylemccord"
-    },
-    {
-      "id": "wr_zavionthomas",
-      "name": "Zavion Thomas",
-      "type": "player",
-      "position": "WR",
-      "team": "CHI",
-      "value": 1628,
-      "rank": 359,
-      "positionRank": 109,
-      "url": "https://thetradecalc.com/dynasty/player/wr_zavionthomas"
     },
     {
       "id": "rb_eliheidenreich",
@@ -3967,32 +3956,21 @@
       "type": "player",
       "position": "RB",
       "team": "PIT",
-      "value": 1627,
-      "rank": 360,
+      "value": 1628,
+      "rank": 359,
       "positionRank": 81,
       "url": "https://thetradecalc.com/dynasty/player/rb_eliheidenreich"
     },
     {
-      "id": "rb_tyjohnson",
-      "name": "Ty Johnson",
+      "id": "wr_zavionthomas",
+      "name": "Zavion Thomas",
       "type": "player",
-      "position": "RB",
-      "team": "BUF",
-      "value": 1624,
-      "rank": 361,
-      "positionRank": 82,
-      "url": "https://thetradecalc.com/dynasty/player/rb_tyjohnson"
-    },
-    {
-      "id": "qb_tuatagovailoa",
-      "name": "Tua Tagovailoa",
-      "type": "player",
-      "position": "QB",
-      "team": null,
-      "value": 1622,
-      "rank": 362,
-      "positionRank": 61,
-      "url": "https://thetradecalc.com/dynasty/player/qb_tuatagovailoa"
+      "position": "WR",
+      "team": "CHI",
+      "value": 1626,
+      "rank": 360,
+      "positionRank": 109,
+      "url": "https://thetradecalc.com/dynasty/player/wr_zavionthomas"
     },
     {
       "id": "p27_4_07",
@@ -4000,10 +3978,32 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 1619,
-      "rank": 363,
+      "value": 1625,
+      "rank": 361,
       "positionRank": 76,
       "url": null
+    },
+    {
+      "id": "qb_tuatagovailoa",
+      "name": "Tua Tagovailoa",
+      "type": "player",
+      "position": "QB",
+      "team": null,
+      "value": 1625,
+      "rank": 362,
+      "positionRank": 61,
+      "url": "https://thetradecalc.com/dynasty/player/qb_tuatagovailoa"
+    },
+    {
+      "id": "rb_tyjohnson",
+      "name": "Ty Johnson",
+      "type": "player",
+      "position": "RB",
+      "team": "BUF",
+      "value": 1625,
+      "rank": 363,
+      "positionRank": 82,
+      "url": "https://thetradecalc.com/dynasty/player/rb_tyjohnson"
     },
     {
       "id": "wr_rashodbateman",
@@ -4011,7 +4011,7 @@
       "type": "player",
       "position": "WR",
       "team": "BAL",
-      "value": 1618,
+      "value": 1620,
       "rank": 364,
       "positionRank": 110,
       "url": "https://thetradecalc.com/dynasty/player/wr_rashodbateman"
@@ -4039,26 +4039,26 @@
       "url": "https://thetradecalc.com/dynasty/player/rb_austinekeler"
     },
     {
-      "id": "rb_kaytronallen",
-      "name": "Kaytron Allen",
-      "type": "player",
-      "position": "RB",
-      "team": "MIA",
-      "value": 1601,
-      "rank": 367,
-      "positionRank": 85,
-      "url": "https://thetradecalc.com/dynasty/player/rb_kaytronallen"
-    },
-    {
       "id": "rb_djgiddens",
       "name": "DJ Giddens",
       "type": "player",
       "position": "RB",
       "team": "IND",
-      "value": 1600,
+      "value": 1601,
+      "rank": 367,
+      "positionRank": 85,
+      "url": "https://thetradecalc.com/dynasty/player/rb_djgiddens"
+    },
+    {
+      "id": "rb_kaytronallen",
+      "name": "Kaytron Allen",
+      "type": "player",
+      "position": "RB",
+      "team": "MIA",
+      "value": 1595,
       "rank": 368,
       "positionRank": 86,
-      "url": "https://thetradecalc.com/dynasty/player/rb_djgiddens"
+      "url": "https://thetradecalc.com/dynasty/player/rb_kaytronallen"
     },
     {
       "id": "qb_andydalton",
@@ -4066,7 +4066,7 @@
       "type": "player",
       "position": "QB",
       "team": "ATL",
-      "value": 1593,
+      "value": 1590,
       "rank": 369,
       "positionRank": 62,
       "url": "https://thetradecalc.com/dynasty/player/qb_andydalton"
@@ -4077,7 +4077,7 @@
       "type": "player",
       "position": "RB",
       "team": "MIN",
-      "value": 1591,
+      "value": 1590,
       "rank": 370,
       "positionRank": 87,
       "url": "https://thetradecalc.com/dynasty/player/rb_demondclaiborne"
@@ -4094,37 +4094,26 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_mackhollins"
     },
     {
-      "id": "rb_zonovanknight",
-      "name": "Zonovan Knight",
-      "type": "player",
-      "position": "RB",
-      "team": "ARI",
-      "value": 1588,
-      "rank": 372,
-      "positionRank": 88,
-      "url": "https://thetradecalc.com/dynasty/player/rb_zonovanknight"
-    },
-    {
       "id": "te_darnellwashington",
       "name": "Darnell Washington",
       "type": "player",
       "position": "TE",
       "team": "PIT",
-      "value": 1586,
-      "rank": 373,
+      "value": 1587,
+      "rank": 372,
       "positionRank": 36,
       "url": "https://thetradecalc.com/dynasty/player/te_darnellwashington"
     },
     {
-      "id": "wr_kevincoleman",
-      "name": "Kevin Coleman",
+      "id": "rb_zonovanknight",
+      "name": "Zonovan Knight",
       "type": "player",
-      "position": "WR",
-      "team": "MIA",
-      "value": 1579,
-      "rank": 374,
-      "positionRank": 112,
-      "url": "https://thetradecalc.com/dynasty/player/wr_kevincoleman"
+      "position": "RB",
+      "team": "ARI",
+      "value": 1587,
+      "rank": 373,
+      "positionRank": 88,
+      "url": "https://thetradecalc.com/dynasty/player/rb_zonovanknight"
     },
     {
       "id": "wr_treylonburks",
@@ -4132,9 +4121,9 @@
       "type": "player",
       "position": "WR",
       "team": "WAS",
-      "value": 1571,
-      "rank": 375,
-      "positionRank": 113,
+      "value": 1570,
+      "rank": 374,
+      "positionRank": 112,
       "url": "https://thetradecalc.com/dynasty/player/wr_treylonburks"
     },
     {
@@ -4143,9 +4132,20 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
+      "value": 1568,
+      "rank": 375,
+      "positionRank": 77,
+      "url": null
+    },
+    {
+      "id": "p27_4_08",
+      "name": "2027 Pick 4.08",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
       "value": 1567,
       "rank": 376,
-      "positionRank": 77,
+      "positionRank": 78,
       "url": null
     },
     {
@@ -4156,7 +4156,7 @@
       "team": "DAL",
       "value": 1567,
       "rank": 377,
-      "positionRank": 114,
+      "positionRank": 113,
       "url": "https://thetradecalc.com/dynasty/player/wr_kavontaeturpin"
     },
     {
@@ -4171,15 +4171,15 @@
       "url": "https://thetradecalc.com/dynasty/player/qb_joeflacco"
     },
     {
-      "id": "p27_4_08",
-      "name": "2027 Pick 4.08",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 1562,
+      "id": "wr_kevincoleman",
+      "name": "Kevin Coleman",
+      "type": "player",
+      "position": "WR",
+      "team": "MIA",
+      "value": 1564,
       "rank": 379,
-      "positionRank": 78,
-      "url": null
+      "positionRank": 114,
+      "url": "https://thetradecalc.com/dynasty/player/wr_kevincoleman"
     },
     {
       "id": "rb_lequintallen",
@@ -4187,7 +4187,7 @@
       "type": "player",
       "position": "RB",
       "team": "JAX",
-      "value": 1562,
+      "value": 1564,
       "rank": 380,
       "positionRank": 89,
       "url": "https://thetradecalc.com/dynasty/player/rb_lequintallen"
@@ -4198,7 +4198,7 @@
       "type": "player",
       "position": "WR",
       "team": "NE",
-      "value": 1559,
+      "value": 1560,
       "rank": 381,
       "positionRank": 115,
       "url": "https://thetradecalc.com/dynasty/player/wr_kylewilliams"
@@ -4220,7 +4220,7 @@
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 1551,
+      "value": 1546,
       "rank": 383,
       "positionRank": 79,
       "url": null
@@ -4237,12 +4237,12 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_cjdaniels"
     },
     {
-      "id": "p28_late_4th",
-      "name": "2028 Late 4th",
+      "id": "p27_4_09",
+      "name": "2027 Pick 4.09",
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 1541,
+      "value": 1542,
       "rank": 385,
       "positionRank": 80,
       "url": null
@@ -4259,15 +4259,15 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_dariuscooper"
     },
     {
-      "id": "te_darrenwaller",
-      "name": "Darren Waller",
-      "type": "player",
-      "position": "TE",
-      "team": "CAR",
-      "value": 1539,
+      "id": "p28_late_4th",
+      "name": "2028 Late 4th",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 1538,
       "rank": 387,
-      "positionRank": 37,
-      "url": "https://thetradecalc.com/dynasty/player/te_darrenwaller"
+      "positionRank": 81,
+      "url": null
     },
     {
       "id": "wr_savionwilliams",
@@ -4275,21 +4275,10 @@
       "type": "player",
       "position": "WR",
       "team": "GB",
-      "value": 1539,
+      "value": 1538,
       "rank": 388,
       "positionRank": 119,
       "url": "https://thetradecalc.com/dynasty/player/wr_savionwilliams"
-    },
-    {
-      "id": "p27_4_09",
-      "name": "2027 Pick 4.09",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 1536,
-      "rank": 389,
-      "positionRank": 81,
-      "url": null
     },
     {
       "id": "wr_skylerbell",
@@ -4298,9 +4287,20 @@
       "position": "WR",
       "team": "BUF",
       "value": 1536,
-      "rank": 390,
+      "rank": 389,
       "positionRank": 120,
       "url": "https://thetradecalc.com/dynasty/player/wr_skylerbell"
+    },
+    {
+      "id": "te_darrenwaller",
+      "name": "Darren Waller",
+      "type": "player",
+      "position": "TE",
+      "team": "CAR",
+      "value": 1533,
+      "rank": 390,
+      "positionRank": 37,
+      "url": "https://thetradecalc.com/dynasty/player/te_darrenwaller"
     },
     {
       "id": "wr_brenenthompson",
@@ -4308,10 +4308,21 @@
       "type": "player",
       "position": "WR",
       "team": "LAC",
-      "value": 1520,
+      "value": 1522,
       "rank": 391,
       "positionRank": 121,
       "url": "https://thetradecalc.com/dynasty/player/wr_brenenthompson"
+    },
+    {
+      "id": "p27_4_10",
+      "name": "2027 Pick 4.10",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 1517,
+      "rank": 392,
+      "positionRank": 82,
+      "url": null
     },
     {
       "id": "wr_eftonchism",
@@ -4320,20 +4331,20 @@
       "position": "WR",
       "team": "NE",
       "value": 1512,
-      "rank": 392,
+      "rank": 393,
       "positionRank": 122,
       "url": "https://thetradecalc.com/dynasty/player/wr_eftonchism"
     },
     {
-      "id": "p27_4_10",
-      "name": "2027 Pick 4.10",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 1510,
-      "rank": 393,
-      "positionRank": 82,
-      "url": null
+      "id": "te_maxklare",
+      "name": "Max Klare",
+      "type": "player",
+      "position": "TE",
+      "team": "LAR",
+      "value": 1512,
+      "rank": 394,
+      "positionRank": 38,
+      "url": "https://thetradecalc.com/dynasty/player/te_maxklare"
     },
     {
       "id": "wr_barionbrown",
@@ -4342,20 +4353,9 @@
       "position": "WR",
       "team": "NO",
       "value": 1510,
-      "rank": 394,
+      "rank": 395,
       "positionRank": 123,
       "url": "https://thetradecalc.com/dynasty/player/wr_barionbrown"
-    },
-    {
-      "id": "te_maxklare",
-      "name": "Max Klare",
-      "type": "player",
-      "position": "TE",
-      "team": "LAR",
-      "value": 1510,
-      "rank": 395,
-      "positionRank": 38,
-      "url": "https://thetradecalc.com/dynasty/player/te_maxklare"
     },
     {
       "id": "wr_jalennailor",
@@ -4374,7 +4374,7 @@
       "type": "player",
       "position": "RB",
       "team": "TB",
-      "value": 1507,
+      "value": 1506,
       "rank": 397,
       "positionRank": 90,
       "url": "https://thetradecalc.com/dynasty/player/rb_joshwilliams"
@@ -4391,37 +4391,37 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_brycelance"
     },
     {
-      "id": "te_davidnjoku",
-      "name": "David Njoku",
-      "type": "player",
-      "position": "TE",
-      "team": "LAC",
-      "value": 1500,
-      "rank": 399,
-      "positionRank": 39,
-      "url": "https://thetradecalc.com/dynasty/player/te_davidnjoku"
-    },
-    {
       "id": "wr_colbieyoung",
       "name": "Colbie Young",
       "type": "player",
       "position": "WR",
       "team": "CIN",
-      "value": 1496,
-      "rank": 400,
+      "value": 1499,
+      "rank": 399,
       "positionRank": 126,
       "url": "https://thetradecalc.com/dynasty/player/wr_colbieyoung"
     },
     {
-      "id": "wr_jahandotson",
-      "name": "Jahan Dotson",
+      "id": "te_davidnjoku",
+      "name": "David Njoku",
       "type": "player",
-      "position": "WR",
-      "team": "ATL",
-      "value": 1496,
+      "position": "TE",
+      "team": "LAC",
+      "value": 1499,
+      "rank": 400,
+      "positionRank": 39,
+      "url": "https://thetradecalc.com/dynasty/player/te_davidnjoku"
+    },
+    {
+      "id": "p27_4_11",
+      "name": "2027 Pick 4.11",
+      "type": "pick",
+      "position": "PICK",
+      "team": null,
+      "value": 1497,
       "rank": 401,
-      "positionRank": 127,
-      "url": "https://thetradecalc.com/dynasty/player/wr_jahandotson"
+      "positionRank": 83,
+      "url": null
     },
     {
       "id": "te_samroush",
@@ -4435,14 +4435,25 @@
       "url": "https://thetradecalc.com/dynasty/player/te_samroush"
     },
     {
-      "id": "p27_4_11",
-      "name": "2027 Pick 4.11",
+      "id": "wr_jahandotson",
+      "name": "Jahan Dotson",
+      "type": "player",
+      "position": "WR",
+      "team": "ATL",
+      "value": 1488,
+      "rank": 403,
+      "positionRank": 127,
+      "url": "https://thetradecalc.com/dynasty/player/wr_jahandotson"
+    },
+    {
+      "id": "p27_4_12",
+      "name": "2027 Pick 4.12",
       "type": "pick",
       "position": "PICK",
       "team": null,
-      "value": 1490,
-      "rank": 403,
-      "positionRank": 83,
+      "value": 1477,
+      "rank": 404,
+      "positionRank": 84,
       "url": null
     },
     {
@@ -4452,7 +4463,7 @@
       "position": "TE",
       "team": "LAR",
       "value": 1476,
-      "rank": 404,
+      "rank": 405,
       "positionRank": 41,
       "url": "https://thetradecalc.com/dynasty/player/te_tylerhigbee"
     },
@@ -4462,21 +4473,10 @@
       "type": "player",
       "position": "TE",
       "team": "LAR",
-      "value": 1474,
-      "rank": 405,
+      "value": 1464,
+      "rank": 406,
       "positionRank": 42,
       "url": "https://thetradecalc.com/dynasty/player/te_colbyparkinson"
-    },
-    {
-      "id": "p27_4_12",
-      "name": "2027 Pick 4.12",
-      "type": "pick",
-      "position": "PICK",
-      "team": null,
-      "value": 1471,
-      "rank": 406,
-      "positionRank": 84,
-      "url": null
     },
     {
       "id": "wr_marvinmims",
@@ -4484,7 +4484,7 @@
       "type": "player",
       "position": "WR",
       "team": "DEN",
-      "value": 1459,
+      "value": 1462,
       "rank": 407,
       "positionRank": 128,
       "url": "https://thetradecalc.com/dynasty/player/wr_marvinmims"
@@ -4506,7 +4506,7 @@
       "type": "player",
       "position": "WR",
       "team": "TEN",
-      "value": 1459,
+      "value": 1458,
       "rank": 409,
       "positionRank": 130,
       "url": "https://thetradecalc.com/dynasty/player/wr_xavierrestrepo"
@@ -4539,10 +4539,21 @@
       "type": "player",
       "position": "TE",
       "team": "SF",
-      "value": 1447,
+      "value": 1448,
       "rank": 412,
       "positionRank": 44,
       "url": "https://thetradecalc.com/dynasty/player/te_jaketonges"
+    },
+    {
+      "id": "te_noahgray",
+      "name": "Noah Gray",
+      "type": "player",
+      "position": "TE",
+      "team": "KC",
+      "value": 1446,
+      "rank": 413,
+      "positionRank": 45,
+      "url": "https://thetradecalc.com/dynasty/player/te_noahgray"
     },
     {
       "id": "wr_darnellmooney",
@@ -4551,20 +4562,9 @@
       "position": "WR",
       "team": "NYG",
       "value": 1444,
-      "rank": 413,
+      "rank": 414,
       "positionRank": 132,
       "url": "https://thetradecalc.com/dynasty/player/wr_darnellmooney"
-    },
-    {
-      "id": "te_noahgray",
-      "name": "Noah Gray",
-      "type": "player",
-      "position": "TE",
-      "team": "KC",
-      "value": 1444,
-      "rank": 414,
-      "positionRank": 45,
-      "url": "https://thetradecalc.com/dynasty/player/te_noahgray"
     },
     {
       "id": "te_oscardelp",
@@ -4572,7 +4572,7 @@
       "type": "player",
       "position": "TE",
       "team": "NO",
-      "value": 1444,
+      "value": 1436,
       "rank": 415,
       "positionRank": 46,
       "url": "https://thetradecalc.com/dynasty/player/te_oscardelp"
@@ -4583,7 +4583,7 @@
       "type": "player",
       "position": "TE",
       "team": "SEA",
-      "value": 1436,
+      "value": 1435,
       "rank": 416,
       "positionRank": 47,
       "url": "https://thetradecalc.com/dynasty/player/te_elijaharroyo"
@@ -4605,7 +4605,7 @@
       "type": "player",
       "position": "RB",
       "team": "HOU",
-      "value": 1423,
+      "value": 1425,
       "rank": 418,
       "positionRank": 91,
       "url": "https://thetradecalc.com/dynasty/player/rb_emaridemercado"
@@ -4616,7 +4616,7 @@
       "type": "player",
       "position": "TE",
       "team": "DEN",
-      "value": 1421,
+      "value": 1419,
       "rank": 419,
       "positionRank": 48,
       "url": "https://thetradecalc.com/dynasty/player/te_evanengram"
@@ -4627,7 +4627,7 @@
       "type": "player",
       "position": "WR",
       "team": "KC",
-      "value": 1410,
+      "value": 1413,
       "rank": 420,
       "positionRank": 134,
       "url": "https://thetradecalc.com/dynasty/player/wr_jalenroyals"
@@ -4671,7 +4671,7 @@
       "type": "player",
       "position": "QB",
       "team": "IND",
-      "value": 1385,
+      "value": 1386,
       "rank": 424,
       "positionRank": 64,
       "url": "https://thetradecalc.com/dynasty/player/qb_rileyleonard"
@@ -4682,7 +4682,7 @@
       "type": "player",
       "position": "RB",
       "team": "SF",
-      "value": 1374,
+      "value": 1375,
       "rank": 425,
       "positionRank": 93,
       "url": "https://thetradecalc.com/dynasty/player/rb_jordanjames"
@@ -4693,7 +4693,7 @@
       "type": "player",
       "position": "WR",
       "team": "LAR",
-      "value": 1368,
+      "value": 1369,
       "rank": 426,
       "positionRank": 136,
       "url": "https://thetradecalc.com/dynasty/player/wr_tutuatwell"
@@ -4704,21 +4704,10 @@
       "type": "player",
       "position": "TE",
       "team": "GB",
-      "value": 1356,
+      "value": 1355,
       "rank": 427,
       "positionRank": 50,
       "url": "https://thetradecalc.com/dynasty/player/te_jonnusmith"
-    },
-    {
-      "id": "te_marlinklein",
-      "name": "Marlin Klein",
-      "type": "player",
-      "position": "TE",
-      "team": "HOU",
-      "value": 1351,
-      "rank": 428,
-      "positionRank": 51,
-      "url": "https://thetradecalc.com/dynasty/player/te_marlinklein"
     },
     {
       "id": "rb_isaiahdavis",
@@ -4726,10 +4715,21 @@
       "type": "player",
       "position": "RB",
       "team": "NYJ",
-      "value": 1347,
-      "rank": 429,
+      "value": 1349,
+      "rank": 428,
       "positionRank": 94,
       "url": "https://thetradecalc.com/dynasty/player/rb_isaiahdavis"
+    },
+    {
+      "id": "te_marlinklein",
+      "name": "Marlin Klein",
+      "type": "player",
+      "position": "TE",
+      "team": "HOU",
+      "value": 1349,
+      "rank": 429,
+      "positionRank": 51,
+      "url": "https://thetradecalc.com/dynasty/player/te_marlinklein"
     },
     {
       "id": "rb_joemixon",
@@ -4748,21 +4748,10 @@
       "type": "player",
       "position": "QB",
       "team": "CLE",
-      "value": 1328,
+      "value": 1330,
       "rank": 431,
       "positionRank": 65,
       "url": "https://thetradecalc.com/dynasty/player/qb_taylengreen"
-    },
-    {
-      "id": "te_matthibner",
-      "name": "Matt Hibner",
-      "type": "player",
-      "position": "TE",
-      "team": "BAL",
-      "value": 1318,
-      "rank": 432,
-      "positionRank": 52,
-      "url": "https://thetradecalc.com/dynasty/player/te_matthibner"
     },
     {
       "id": "te_colekmet",
@@ -4770,10 +4759,21 @@
       "type": "player",
       "position": "TE",
       "team": "CHI",
-      "value": 1313,
+      "value": 1315,
+      "rank": 432,
+      "positionRank": 52,
+      "url": "https://thetradecalc.com/dynasty/player/te_colekmet"
+    },
+    {
+      "id": "te_matthibner",
+      "name": "Matt Hibner",
+      "type": "player",
+      "position": "TE",
+      "team": "BAL",
+      "value": 1311,
       "rank": 433,
       "positionRank": 53,
-      "url": "https://thetradecalc.com/dynasty/player/te_colekmet"
+      "url": "https://thetradecalc.com/dynasty/player/te_matthibner"
     },
     {
       "id": "wr_simifehoko",
@@ -4781,7 +4781,7 @@
       "type": "player",
       "position": "WR",
       "team": "ARI",
-      "value": 1302,
+      "value": 1304,
       "rank": 434,
       "positionRank": 137,
       "url": "https://thetradecalc.com/dynasty/player/wr_simifehoko"
@@ -4803,7 +4803,7 @@
       "type": "player",
       "position": "WR",
       "team": "WAS",
-      "value": 1245,
+      "value": 1246,
       "rank": 436,
       "positionRank": 138,
       "url": "https://thetradecalc.com/dynasty/player/wr_jaylinlane"
@@ -4814,10 +4814,21 @@
       "type": "player",
       "position": "QB",
       "team": "DAL",
-      "value": 1236,
+      "value": 1240,
       "rank": 437,
       "positionRank": 66,
       "url": "https://thetradecalc.com/dynasty/player/qb_samhowell"
+    },
+    {
+      "id": "rb_roschonjohnson",
+      "name": "Roschon Johnson",
+      "type": "player",
+      "position": "RB",
+      "team": "CHI",
+      "value": 1217,
+      "rank": 438,
+      "positionRank": 96,
+      "url": "https://thetradecalc.com/dynasty/player/rb_roschonjohnson"
     },
     {
       "id": "te_willkacmarek",
@@ -4826,20 +4837,9 @@
       "position": "TE",
       "team": "MIA",
       "value": 1217,
-      "rank": 438,
+      "rank": 439,
       "positionRank": 55,
       "url": "https://thetradecalc.com/dynasty/player/te_willkacmarek"
-    },
-    {
-      "id": "rb_roschonjohnson",
-      "name": "Roschon Johnson",
-      "type": "player",
-      "position": "RB",
-      "team": "CHI",
-      "value": 1214,
-      "rank": 439,
-      "positionRank": 96,
-      "url": "https://thetradecalc.com/dynasty/player/rb_roschonjohnson"
     },
     {
       "id": "wr_kendrickbourne",
@@ -4858,7 +4858,7 @@
       "type": "player",
       "position": "QB",
       "team": "PHI",
-      "value": 1193,
+      "value": 1196,
       "rank": 441,
       "positionRank": 67,
       "url": "https://thetradecalc.com/dynasty/player/qb_colepayton"
@@ -4880,10 +4880,21 @@
       "type": "player",
       "position": "QB",
       "team": "ATL",
-      "value": 1191,
+      "value": 1192,
       "rank": 443,
       "positionRank": 68,
       "url": "https://thetradecalc.com/dynasty/player/qb_jackstrand"
+    },
+    {
+      "id": "te_mitchellevans",
+      "name": "Mitchell Evans",
+      "type": "player",
+      "position": "TE",
+      "team": "CAR",
+      "value": 1173,
+      "rank": 444,
+      "positionRank": 56,
+      "url": "https://thetradecalc.com/dynasty/player/te_mitchellevans"
     },
     {
       "id": "te_tannerkoziol",
@@ -4891,9 +4902,9 @@
       "type": "player",
       "position": "TE",
       "team": "JAX",
-      "value": 1168,
-      "rank": 444,
-      "positionRank": 56,
+      "value": 1172,
+      "rank": 445,
+      "positionRank": 57,
       "url": "https://thetradecalc.com/dynasty/player/te_tannerkoziol"
     },
     {
@@ -4902,21 +4913,10 @@
       "type": "player",
       "position": "WR",
       "team": "IND",
-      "value": 1150,
-      "rank": 445,
+      "value": 1151,
+      "rank": 446,
       "positionRank": 141,
       "url": "https://thetradecalc.com/dynasty/player/wr_laquontreadwell"
-    },
-    {
-      "id": "te_mitchellevans",
-      "name": "Mitchell Evans",
-      "type": "player",
-      "position": "TE",
-      "team": "CAR",
-      "value": 1144,
-      "rank": 446,
-      "positionRank": 57,
-      "url": "https://thetradecalc.com/dynasty/player/te_mitchellevans"
     },
     {
       "id": "te_elijahhiggins",
@@ -4924,10 +4924,21 @@
       "type": "player",
       "position": "TE",
       "team": "ARI",
-      "value": 1141,
+      "value": 1142,
       "rank": 447,
       "positionRank": 58,
       "url": "https://thetradecalc.com/dynasty/player/te_elijahhiggins"
+    },
+    {
+      "id": "rb_jaydonblue",
+      "name": "Jaydon Blue",
+      "type": "player",
+      "position": "RB",
+      "team": "NO",
+      "value": 1131,
+      "rank": 448,
+      "positionRank": 97,
+      "url": "https://thetradecalc.com/dynasty/player/rb_jaydonblue"
     },
     {
       "id": "qb_davismills",
@@ -4935,8 +4946,8 @@
       "type": "player",
       "position": "QB",
       "team": "HOU",
-      "value": 1117,
-      "rank": 448,
+      "value": 1119,
+      "rank": 449,
       "positionRank": 69,
       "url": "https://thetradecalc.com/dynasty/player/qb_davismills"
     },
@@ -4947,8 +4958,8 @@
       "position": "RB",
       "team": "NO",
       "value": 1078,
-      "rank": 449,
-      "positionRank": 97,
+      "rank": 450,
+      "positionRank": 98,
       "url": "https://thetradecalc.com/dynasty/player/rb_cjdonaldson"
     },
     {
@@ -4957,9 +4968,9 @@
       "type": "player",
       "position": "RB",
       "team": "CHI",
-      "value": 1062,
-      "rank": 450,
-      "positionRank": 98,
+      "value": 1063,
+      "rank": 451,
+      "positionRank": 99,
       "url": "https://thetradecalc.com/dynasty/player/rb_dameonpierce"
     },
     {
@@ -4969,7 +4980,7 @@
       "position": "TE",
       "team": "GB",
       "value": 1058,
-      "rank": 451,
+      "rank": 452,
       "positionRank": 59,
       "url": "https://thetradecalc.com/dynasty/player/te_lukemusgrave"
     },
@@ -4979,8 +4990,8 @@
       "type": "player",
       "position": "TE",
       "team": "BUF",
-      "value": 1044,
-      "rank": 452,
+      "value": 1048,
+      "rank": 453,
       "positionRank": 60,
       "url": "https://thetradecalc.com/dynasty/player/te_dawsonknox"
     },
@@ -4990,21 +5001,10 @@
       "type": "player",
       "position": "RB",
       "team": "GB",
-      "value": 1034,
-      "rank": 453,
-      "positionRank": 99,
-      "url": "https://thetradecalc.com/dynasty/player/rb_chrisbrooks"
-    },
-    {
-      "id": "rb_jaydonblue",
-      "name": "Jaydon Blue",
-      "type": "player",
-      "position": "RB",
-      "team": "NO",
-      "value": 1023,
+      "value": 1038,
       "rank": 454,
       "positionRank": 100,
-      "url": "https://thetradecalc.com/dynasty/player/rb_jaydonblue"
+      "url": "https://thetradecalc.com/dynasty/player/rb_chrisbrooks"
     },
     {
       "id": "te_noahfant",
@@ -5012,7 +5012,7 @@
       "type": "player",
       "position": "TE",
       "team": "NO",
-      "value": 1023,
+      "value": 1025,
       "rank": 455,
       "positionRank": 61,
       "url": "https://thetradecalc.com/dynasty/player/te_noahfant"
@@ -5023,7 +5023,7 @@
       "type": "player",
       "position": "WR",
       "team": "SF",
-      "value": 1015,
+      "value": 1018,
       "rank": 456,
       "positionRank": 142,
       "url": "https://thetradecalc.com/dynasty/player/wr_christiankirk"
@@ -5034,7 +5034,7 @@
       "type": "player",
       "position": "TE",
       "team": "DAL",
-      "value": 1001,
+      "value": 1000,
       "rank": 457,
       "positionRank": 62,
       "url": "https://thetradecalc.com/dynasty/player/te_brevynspannford"
@@ -5045,7 +5045,7 @@
       "type": "player",
       "position": "QB",
       "team": "KC",
-      "value": 961,
+      "value": 964,
       "rank": 458,
       "positionRank": 70,
       "url": "https://thetradecalc.com/dynasty/player/qb_garrettnussmeier"
@@ -5056,7 +5056,7 @@
       "type": "player",
       "position": "RB",
       "team": "SEA",
-      "value": 943,
+      "value": 946,
       "rank": 459,
       "positionRank": 101,
       "url": "https://thetradecalc.com/dynasty/player/rb_georgeholani"
@@ -5073,24 +5073,13 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_johnmetchie"
     },
     {
-      "id": "te_michaeltrigg",
-      "name": "Michael Trigg",
-      "type": "player",
-      "position": "TE",
-      "team": "DAL",
-      "value": 909,
-      "rank": 461,
-      "positionRank": 63,
-      "url": "https://thetradecalc.com/dynasty/player/te_michaeltrigg"
-    },
-    {
       "id": "rb_najeeharris",
       "name": "Najee Harris",
       "type": "player",
       "position": "RB",
       "team": null,
-      "value": 909,
-      "rank": 462,
+      "value": 910,
+      "rank": 461,
       "positionRank": 102,
       "url": "https://thetradecalc.com/dynasty/player/rb_najeeharris"
     },
@@ -5100,8 +5089,8 @@
       "type": "player",
       "position": "WR",
       "team": "LV",
-      "value": 906,
-      "rank": 463,
+      "value": 909,
+      "rank": 462,
       "positionRank": 144,
       "url": "https://thetradecalc.com/dynasty/player/wr_dontethornton"
     },
@@ -5111,10 +5100,21 @@
       "type": "player",
       "position": "WR",
       "team": "LV",
-      "value": 906,
-      "rank": 464,
+      "value": 909,
+      "rank": 463,
       "positionRank": 145,
       "url": "https://thetradecalc.com/dynasty/player/wr_malikbenson"
+    },
+    {
+      "id": "te_michaeltrigg",
+      "name": "Michael Trigg",
+      "type": "player",
+      "position": "TE",
+      "team": "DAL",
+      "value": 907,
+      "rank": 464,
+      "positionRank": 63,
+      "url": "https://thetradecalc.com/dynasty/player/te_michaeltrigg"
     },
     {
       "id": "rb_malikdavis",
@@ -5122,7 +5122,7 @@
       "type": "player",
       "position": "RB",
       "team": "DAL",
-      "value": 897,
+      "value": 899,
       "rank": 465,
       "positionRank": 103,
       "url": "https://thetradecalc.com/dynasty/player/rb_malikdavis"
@@ -5133,7 +5133,7 @@
       "type": "player",
       "position": "TE",
       "team": "PHI",
-      "value": 893,
+      "value": 894,
       "rank": 466,
       "positionRank": 64,
       "url": "https://thetradecalc.com/dynasty/player/te_zachertz"
@@ -5144,7 +5144,7 @@
       "type": "player",
       "position": "TE",
       "team": "WAS",
-      "value": 856,
+      "value": 858,
       "rank": 467,
       "positionRank": 65,
       "url": "https://thetradecalc.com/dynasty/player/te_bensinnott"
@@ -5155,7 +5155,7 @@
       "type": "player",
       "position": "WR",
       "team": "SF",
-      "value": 818,
+      "value": 819,
       "rank": 468,
       "positionRank": 146,
       "url": "https://thetradecalc.com/dynasty/player/wr_demarcusrobinson"
@@ -5177,7 +5177,7 @@
       "type": "player",
       "position": "RB",
       "team": "ATL",
-      "value": 792,
+      "value": 794,
       "rank": 470,
       "positionRank": 105,
       "url": "https://thetradecalc.com/dynasty/player/rb_jammiller"
@@ -5188,7 +5188,7 @@
       "type": "player",
       "position": "WR",
       "team": "CIN",
-      "value": 762,
+      "value": 761,
       "rank": 471,
       "positionRank": 147,
       "url": "https://thetradecalc.com/dynasty/player/wr_dohntemeyers"
@@ -5199,7 +5199,7 @@
       "type": "player",
       "position": "RB",
       "team": "JAX",
-      "value": 748,
+      "value": 749,
       "rank": 472,
       "positionRank": 106,
       "url": "https://thetradecalc.com/dynasty/player/rb_jmaritaylor"
@@ -5210,7 +5210,7 @@
       "type": "player",
       "position": "WR",
       "team": "NYJ",
-      "value": 743,
+      "value": 746,
       "rank": 473,
       "positionRank": 148,
       "url": "https://thetradecalc.com/dynasty/player/wr_isaiahwilliams"
@@ -5221,7 +5221,7 @@
       "type": "player",
       "position": "QB",
       "team": "CLE",
-      "value": 739,
+      "value": 741,
       "rank": 474,
       "positionRank": 71,
       "url": "https://thetradecalc.com/dynasty/player/qb_dillongabriel"
@@ -5309,7 +5309,7 @@
       "type": "player",
       "position": "RB",
       "team": "SF",
-      "value": 508,
+      "value": 511,
       "rank": 482,
       "positionRank": 108,
       "url": "https://thetradecalc.com/dynasty/player/rb_isaacguerendo"
@@ -5320,7 +5320,7 @@
       "type": "player",
       "position": "WR",
       "team": "WAS",
-      "value": 505,
+      "value": 506,
       "rank": 483,
       "positionRank": 153,
       "url": "https://thetradecalc.com/dynasty/player/wr_vanjefferson"
@@ -5331,7 +5331,7 @@
       "type": "player",
       "position": "WR",
       "team": "CHI",
-      "value": 502,
+      "value": 505,
       "rank": 484,
       "positionRank": 154,
       "url": "https://thetradecalc.com/dynasty/player/wr_jahdaewalker"
@@ -5342,7 +5342,7 @@
       "type": "player",
       "position": "TE",
       "team": "LAC",
-      "value": 458,
+      "value": 463,
       "rank": 485,
       "positionRank": 67,
       "url": "https://thetradecalc.com/dynasty/player/te_charliekolar"
@@ -5353,7 +5353,7 @@
       "type": "player",
       "position": "TE",
       "team": "CAR",
-      "value": 449,
+      "value": 451,
       "rank": 486,
       "positionRank": 68,
       "url": "https://thetradecalc.com/dynasty/player/te_jatavionsanders"
@@ -5364,7 +5364,7 @@
       "type": "player",
       "position": "WR",
       "team": "ARI",
-      "value": 439,
+      "value": 442,
       "rank": 487,
       "positionRank": 155,
       "url": "https://thetradecalc.com/dynasty/player/wr_reggievirgil"
@@ -5375,7 +5375,7 @@
       "type": "player",
       "position": "WR",
       "team": "MIN",
-      "value": 430,
+      "value": 427,
       "rank": 488,
       "positionRank": 156,
       "url": "https://thetradecalc.com/dynasty/player/wr_mylesprice"
@@ -5386,7 +5386,7 @@
       "type": "player",
       "position": "WR",
       "team": null,
-      "value": 427,
+      "value": 426,
       "rank": 489,
       "positionRank": 157,
       "url": "https://thetradecalc.com/dynasty/player/wr_marquisebrown"
@@ -5397,7 +5397,7 @@
       "type": "player",
       "position": "WR",
       "team": "WAS",
-      "value": 414,
+      "value": 415,
       "rank": 490,
       "positionRank": 158,
       "url": "https://thetradecalc.com/dynasty/player/wr_lukemccaffrey"
@@ -5430,7 +5430,7 @@
       "type": "player",
       "position": "WR",
       "team": "IND",
-      "value": 393,
+      "value": 396,
       "rank": 493,
       "positionRank": 159,
       "url": "https://thetradecalc.com/dynasty/player/wr_anthonygould"
@@ -5463,7 +5463,7 @@
       "type": "player",
       "position": "RB",
       "team": null,
-      "value": 347,
+      "value": 344,
       "rank": 496,
       "positionRank": 111,
       "url": "https://thetradecalc.com/dynasty/player/rb_jarquezhunter"
@@ -5496,7 +5496,7 @@
       "type": "player",
       "position": "QB",
       "team": "CAR",
-      "value": 316,
+      "value": 318,
       "rank": 499,
       "positionRank": 73,
       "url": "https://thetradecalc.com/dynasty/player/qb_kennypickett"
@@ -5507,7 +5507,7 @@
       "type": "player",
       "position": "QB",
       "team": "NE",
-      "value": 309,
+      "value": 310,
       "rank": 500,
       "positionRank": 74,
       "url": "https://thetradecalc.com/dynasty/player/qb_behrenmorton"
@@ -5518,7 +5518,7 @@
       "type": "player",
       "position": "WR",
       "team": "NYG",
-      "value": 304,
+      "value": 307,
       "rank": 501,
       "positionRank": 160,
       "url": "https://thetradecalc.com/dynasty/player/wr_calvinaustiniii"
@@ -5529,7 +5529,7 @@
       "type": "player",
       "position": "TE",
       "team": "TEN",
-      "value": 304,
+      "value": 305,
       "rank": 502,
       "positionRank": 73,
       "url": "https://thetradecalc.com/dynasty/player/te_danielbellinger"
@@ -5551,7 +5551,7 @@
       "type": "player",
       "position": "QB",
       "team": "GB",
-      "value": 304,
+      "value": 301,
       "rank": 504,
       "positionRank": 76,
       "url": "https://thetradecalc.com/dynasty/player/qb_tyrodtaylor"
@@ -5584,7 +5584,7 @@
       "type": "player",
       "position": "RB",
       "team": "DAL",
-      "value": 282,
+      "value": 278,
       "rank": 507,
       "positionRank": 114,
       "url": "https://thetradecalc.com/dynasty/player/rb_israelabanikanda"
@@ -5606,7 +5606,7 @@
       "type": "player",
       "position": "QB",
       "team": "LAC",
-      "value": 266,
+      "value": 267,
       "rank": 509,
       "positionRank": 77,
       "url": "https://thetradecalc.com/dynasty/player/qb_djuiagalelei"
@@ -5623,26 +5623,26 @@
       "url": "https://thetradecalc.com/dynasty/player/qb_willlevis"
     },
     {
+      "id": "wr_gregdortch",
+      "name": "Greg Dortch",
+      "type": "player",
+      "position": "WR",
+      "team": "BUF",
+      "value": 246,
+      "rank": 511,
+      "positionRank": 161,
+      "url": "https://thetradecalc.com/dynasty/player/wr_gregdortch"
+    },
+    {
       "id": "qb_joshjohnson",
       "name": "Josh Johnson",
       "type": "player",
       "position": "QB",
       "team": "ARI",
       "value": 246,
-      "rank": 511,
+      "rank": 512,
       "positionRank": 79,
       "url": "https://thetradecalc.com/dynasty/player/qb_joshjohnson"
-    },
-    {
-      "id": "wr_gregdortch",
-      "name": "Greg Dortch",
-      "type": "player",
-      "position": "WR",
-      "team": "BUF",
-      "value": 243,
-      "rank": 512,
-      "positionRank": 161,
-      "url": "https://thetradecalc.com/dynasty/player/wr_gregdortch"
     },
     {
       "id": "te_joeroyer",
@@ -5667,26 +5667,26 @@
       "url": "https://thetradecalc.com/dynasty/player/rb_rasheenali"
     },
     {
-      "id": "te_brendenbates",
-      "name": "Brenden Bates",
-      "type": "player",
-      "position": "TE",
-      "team": "JAX",
-      "value": 211,
-      "rank": 515,
-      "positionRank": 75,
-      "url": "https://thetradecalc.com/dynasty/player/te_brendenbates"
-    },
-    {
       "id": "te_taysomhill",
       "name": "Taysom Hill",
       "type": "player",
       "position": "TE",
       "team": null,
-      "value": 211,
+      "value": 213,
+      "rank": 515,
+      "positionRank": 75,
+      "url": "https://thetradecalc.com/dynasty/player/te_taysomhill"
+    },
+    {
+      "id": "te_brendenbates",
+      "name": "Brenden Bates",
+      "type": "player",
+      "position": "TE",
+      "team": "JAX",
+      "value": 210,
       "rank": 516,
       "positionRank": 76,
-      "url": "https://thetradecalc.com/dynasty/player/te_taysomhill"
+      "url": "https://thetradecalc.com/dynasty/player/te_brendenbates"
     },
     {
       "id": "wr_camdenbrown",
@@ -5700,24 +5700,13 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_camdenbrown"
     },
     {
-      "id": "qb_mitchelltrubisky",
-      "name": "Mitchell Trubisky",
-      "type": "player",
-      "position": "QB",
-      "team": "TEN",
-      "value": 189,
-      "rank": 518,
-      "positionRank": 80,
-      "url": "https://thetradecalc.com/dynasty/player/qb_mitchelltrubisky"
-    },
-    {
       "id": "rb_damienmartinez",
       "name": "Damien Martinez",
       "type": "player",
       "position": "RB",
       "team": null,
-      "value": 186,
-      "rank": 519,
+      "value": 189,
+      "rank": 518,
       "positionRank": 117,
       "url": "https://thetradecalc.com/dynasty/player/rb_damienmartinez"
     },
@@ -5727,10 +5716,21 @@
       "type": "player",
       "position": "RB",
       "team": null,
-      "value": 182,
-      "rank": 520,
+      "value": 186,
+      "rank": 519,
       "positionRank": 118,
       "url": "https://thetradecalc.com/dynasty/player/rb_nickchubb"
+    },
+    {
+      "id": "qb_mitchelltrubisky",
+      "name": "Mitchell Trubisky",
+      "type": "player",
+      "position": "QB",
+      "team": "TEN",
+      "value": 184,
+      "rank": 520,
+      "positionRank": 80,
+      "url": "https://thetradecalc.com/dynasty/player/qb_mitchelltrubisky"
     },
     {
       "id": "wr_ashtondulin",
@@ -5755,25 +5755,14 @@
       "url": "https://thetradecalc.com/dynasty/player/rb_tylergoodson"
     },
     {
-      "id": "rb_devinneal",
-      "name": "Devin Neal",
-      "type": "player",
-      "position": "RB",
-      "team": "WAS",
-      "value": 167,
-      "rank": 523,
-      "positionRank": 120,
-      "url": "https://thetradecalc.com/dynasty/player/rb_devinneal"
-    },
-    {
       "id": "rb_michaelcarter",
       "name": "Michael Carter",
       "type": "player",
       "position": "RB",
       "team": "TEN",
       "value": 167,
-      "rank": 524,
-      "positionRank": 121,
+      "rank": 523,
+      "positionRank": 120,
       "url": "https://thetradecalc.com/dynasty/player/rb_michaelcarter"
     },
     {
@@ -5782,10 +5771,21 @@
       "type": "player",
       "position": "WR",
       "team": "MIA",
-      "value": 160,
-      "rank": 525,
+      "value": 163,
+      "rank": 524,
       "positionRank": 164,
       "url": "https://thetradecalc.com/dynasty/player/wr_jalentolbert"
+    },
+    {
+      "id": "rb_devinneal",
+      "name": "Devin Neal",
+      "type": "player",
+      "position": "RB",
+      "team": "WAS",
+      "value": 162,
+      "rank": 525,
+      "positionRank": 121,
+      "url": "https://thetradecalc.com/dynasty/player/rb_devinneal"
     },
     {
       "id": "wr_brandincooks",
@@ -5804,7 +5804,7 @@
       "type": "player",
       "position": "WR",
       "team": "NO",
-      "value": 151,
+      "value": 147,
       "rank": 527,
       "positionRank": 166,
       "url": "https://thetradecalc.com/dynasty/player/wr_cedrictillman"
@@ -5825,7 +5825,7 @@
       "name": "Darius Slayton",
       "type": "player",
       "position": "WR",
-      "team": null,
+      "team": "MIN",
       "value": 137,
       "rank": 529,
       "positionRank": 168,
@@ -5898,24 +5898,13 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_nickwestbrookikhine"
     },
     {
-      "id": "te_cadestover",
-      "name": "Cade Stover",
-      "type": "player",
-      "position": "TE",
-      "team": "HOU",
-      "value": 105,
-      "rank": 536,
-      "positionRank": 77,
-      "url": "https://thetradecalc.com/dynasty/player/te_cadestover"
-    },
-    {
       "id": "wr_jacobcowing",
       "name": "Jacob Cowing",
       "type": "player",
       "position": "WR",
       "team": "SF",
       "value": 103,
-      "rank": 537,
+      "rank": 536,
       "positionRank": 170,
       "url": "https://thetradecalc.com/dynasty/player/wr_jacobcowing"
     },
@@ -5926,7 +5915,7 @@
       "position": "WR",
       "team": "CLE",
       "value": 103,
-      "rank": 538,
+      "rank": 537,
       "positionRank": 171,
       "url": "https://thetradecalc.com/dynasty/player/wr_jimmyhorn"
     },
@@ -5937,7 +5926,7 @@
       "position": "RB",
       "team": "NE",
       "value": 99,
-      "rank": 539,
+      "rank": 538,
       "positionRank": 125,
       "url": "https://thetradecalc.com/dynasty/player/rb_lanlarison"
     },
@@ -5948,7 +5937,7 @@
       "position": "RB",
       "team": "DEN",
       "value": 99,
-      "rank": 540,
+      "rank": 539,
       "positionRank": 126,
       "url": "https://thetradecalc.com/dynasty/player/rb_tylerbadie"
     },
@@ -5959,7 +5948,7 @@
       "position": "QB",
       "team": null,
       "value": 95,
-      "rank": 541,
+      "rank": 540,
       "positionRank": 83,
       "url": "https://thetradecalc.com/dynasty/player/qb_jimmygaroppolo"
     },
@@ -5970,7 +5959,7 @@
       "position": "WR",
       "team": null,
       "value": 94,
-      "rank": 542,
+      "rank": 541,
       "positionRank": 172,
       "url": "https://thetradecalc.com/dynasty/player/wr_jermaineburton"
     },
@@ -5981,8 +5970,8 @@
       "position": "TE",
       "team": "CIN",
       "value": 92,
-      "rank": 543,
-      "positionRank": 78,
+      "rank": 542,
+      "positionRank": 77,
       "url": "https://thetradecalc.com/dynasty/player/te_drewsample"
     },
     {
@@ -5992,9 +5981,20 @@
       "position": "TE",
       "team": "BUF",
       "value": 92,
-      "rank": 544,
-      "positionRank": 79,
+      "rank": 543,
+      "positionRank": 78,
       "url": "https://thetradecalc.com/dynasty/player/te_jacksonhawes"
+    },
+    {
+      "id": "rb_roberthenry",
+      "name": "Robert Henry",
+      "type": "player",
+      "position": "RB",
+      "team": "WAS",
+      "value": 88,
+      "rank": 544,
+      "positionRank": 127,
+      "url": "https://thetradecalc.com/dynasty/player/rb_roberthenry"
     },
     {
       "id": "wr_jalinhyatt",
@@ -6019,35 +6019,13 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_jeffcaldwell"
     },
     {
-      "id": "rb_roberthenry",
-      "name": "Robert Henry",
-      "type": "player",
-      "position": "RB",
-      "team": "WAS",
-      "value": 82,
-      "rank": 547,
-      "positionRank": 127,
-      "url": "https://thetradecalc.com/dynasty/player/rb_roberthenry"
-    },
-    {
-      "id": "qb_kyleallen",
-      "name": "Kyle Allen",
-      "type": "player",
-      "position": "QB",
-      "team": "BUF",
-      "value": 80,
-      "rank": 548,
-      "positionRank": 84,
-      "url": "https://thetradecalc.com/dynasty/player/qb_kyleallen"
-    },
-    {
       "id": "wr_dyamibrown",
       "name": "Dyami Brown",
       "type": "player",
       "position": "WR",
       "team": "WAS",
-      "value": 74,
-      "rank": 549,
+      "value": 80,
+      "rank": 547,
       "positionRank": 175,
       "url": "https://thetradecalc.com/dynasty/player/wr_dyamibrown"
     },
@@ -6057,10 +6035,21 @@
       "type": "player",
       "position": "WR",
       "team": "PHI",
-      "value": 74,
-      "rank": 550,
+      "value": 80,
+      "rank": 548,
       "positionRank": 176,
       "url": "https://thetradecalc.com/dynasty/player/wr_elijahmoore"
+    },
+    {
+      "id": "qb_kyleallen",
+      "name": "Kyle Allen",
+      "type": "player",
+      "position": "QB",
+      "team": "BUF",
+      "value": 80,
+      "rank": 549,
+      "positionRank": 84,
+      "url": "https://thetradecalc.com/dynasty/player/qb_kyleallen"
     },
     {
       "id": "qb_jakebrowning",
@@ -6069,9 +6058,20 @@
       "position": "QB",
       "team": "LAC",
       "value": 72,
-      "rank": 551,
+      "rank": 550,
       "positionRank": 85,
       "url": "https://thetradecalc.com/dynasty/player/qb_jakebrowning"
+    },
+    {
+      "id": "te_cadestover",
+      "name": "Cade Stover",
+      "type": "player",
+      "position": "TE",
+      "team": "HOU",
+      "value": 70,
+      "rank": 551,
+      "positionRank": 79,
+      "url": "https://thetradecalc.com/dynasty/player/te_cadestover"
     },
     {
       "id": "te_johnbates",
@@ -6140,24 +6140,13 @@
       "url": "https://thetradecalc.com/dynasty/player/wr_jalynnpolk"
     },
     {
-      "id": "wr_tyrellshavers",
-      "name": "Tyrell Shavers",
-      "type": "player",
-      "position": "WR",
-      "team": "BUF",
-      "value": 57,
-      "rank": 558,
-      "positionRank": 179,
-      "url": "https://thetradecalc.com/dynasty/player/wr_tyrellshavers"
-    },
-    {
       "id": "qb_casekeenum",
       "name": "Case Keenum",
       "type": "player",
       "position": "QB",
       "team": "CHI",
       "value": 53,
-      "rank": 559,
+      "rank": 558,
       "positionRank": 86,
       "url": "https://thetradecalc.com/dynasty/player/qb_casekeenum"
     },
@@ -6168,8 +6157,8 @@
       "position": "WR",
       "team": null,
       "value": 51,
-      "rank": 560,
-      "positionRank": 180,
+      "rank": 559,
+      "positionRank": 179,
       "url": "https://thetradecalc.com/dynasty/player/wr_deandrehopkins"
     },
     {
@@ -6179,7 +6168,7 @@
       "position": "RB",
       "team": "ARI",
       "value": 51,
-      "rank": 561,
+      "rank": 560,
       "positionRank": 129,
       "url": "https://thetradecalc.com/dynasty/player/rb_jeromeford"
     },
@@ -6190,9 +6179,20 @@
       "position": "WR",
       "team": "GB",
       "value": 51,
+      "rank": 561,
+      "positionRank": 180,
+      "url": "https://thetradecalc.com/dynasty/player/wr_skyymoore"
+    },
+    {
+      "id": "wr_tyrellshavers",
+      "name": "Tyrell Shavers",
+      "type": "player",
+      "position": "WR",
+      "team": "BUF",
+      "value": 51,
       "rank": 562,
       "positionRank": 181,
-      "url": "https://thetradecalc.com/dynasty/player/wr_skyymoore"
+      "url": "https://thetradecalc.com/dynasty/player/wr_tyrellshavers"
     },
     {
       "id": "qb_aidanoconnell",
@@ -6672,7 +6672,7 @@
       "name": "Eric Gray",
       "type": "player",
       "position": "RB",
-      "team": "IND",
+      "team": null,
       "value": 18,
       "rank": 606,
       "positionRank": 151,
