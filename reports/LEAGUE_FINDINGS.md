@@ -1,6 +1,6 @@
 # Verified league findings
 
-Source snapshot: 2026-12-29T20:14:01.815Z; SHA-256 content fingerprint: 7bbc7f44ec1c1020e373424c308e7892010b3f490e88cb17d0e5d5f911c0224b. These are source observations, not advice.
+Source snapshot: 2026-12-30T19:46:13.425Z; SHA-256 content fingerprint: f9ed43836b02dcee2be92434cb84eaec60a26d78dce3dbdfe15e30ff324fc223. These are source observations, not advice.
 
 ## 1. What are the actual rules?
 
@@ -39,4 +39,4 @@ Source: current league /rosters; reproducible model inputs and output in reports
 
 ## Integrity caveat
 
-All 384 completed team-week submitted-starter totals reconcile to the weekly source. 1 season-total discrepancy is retained: [{"season":"2025","roster":2,"weeklySumPF":1630,"officialRosterPF":1629.99,"pfDifference":0.01,"weeklySumPA":1526.82,"officialRosterPA":1526.82}]. We do not invent a reason for this one-cent source difference. Standings use the official roster PF; audits expose the weekly sum separately. NFL box-score formulas cannot be independently verified without a permitted raw-stat provider.
+All 396 completed team-week submitted-starter totals reconcile to the weekly source. 1 season-total discrepancy is retained: [{"season":"2025","roster":2,"weeklySumPF":1630,"officialRosterPF":1629.99,"pfDifference":0.01,"weeklySumPA":1526.82,"officialRosterPA":1526.82}]. We do not invent a reason for this one-cent source difference. Standings use the official roster PF; audits expose the weekly sum separately. NFL box-score formulas cannot be independently verified without a permitted raw-stat provider.
